@@ -63,24 +63,91 @@ export function LancsLogo({ variant = 'light', compact = false }: LancsLogoProps
   );
 }
 
+/**
+ * Geometric monogram and wordmark for Công ty TNHH Công nghệ DSOFT.
+ */
+export function DsoftLogo({ variant = 'light', compact = false }: LancsLogoProps) {
+  const uid = React.useId();
+  const textColor = variant === 'dark' ? '#E2E8F0' : '#1E293B';
+  const width = compact ? 52 : 66;
+  const height = compact ? 42 : 52;
+
+  return (
+    <div className="inline-flex flex-col items-center select-none shrink-0">
+      <svg
+        width={width}
+        height={height}
+        viewBox="0 0 88 68"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="DSOFT"
+      >
+        <defs>
+          <linearGradient id={`${uid}-shield`} x1="16" y1="8" x2="72" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#14B8A6" />
+            <stop offset="55%" stopColor="#0EA5E9" />
+            <stop offset="100%" stopColor="#1D4ED8" />
+          </linearGradient>
+          <linearGradient id={`${uid}-inner`} x1="28" y1="18" x2="60" y2="52" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#5EEAD4" />
+            <stop offset="100%" stopColor="#38BDF8" />
+          </linearGradient>
+        </defs>
+        {/* Outer Hex-Shield */}
+        <path
+          d="M44 5L74 17V36.5C74 49.5 61.5 59.5 44 64C26.5 59.5 14 49.5 14 36.5V17L44 5Z"
+          fill={`url(#${uid}-shield)`}
+        />
+        {/* Inner Stylized D Cutout */}
+        <path
+          d="M32 20H45.5C54.2 20 60 25.4 60 34C60 42.6 54.2 48 45.5 48H32V20ZM40 27.2V40.8H45.2C49.6 40.8 52 38.3 52 34C52 29.7 49.6 27.2 45.2 27.2H40Z"
+          fill="#FFFFFF"
+        />
+        {/* Tech Accent Node */}
+        <circle cx="44" cy="34" r="3.4" fill={`url(#${uid}-inner)`} />
+      </svg>
+      <span
+        style={{
+          color: textColor,
+          fontSize: compact ? '7.5px' : '8.5px',
+          letterSpacing: '0.12em',
+          lineHeight: 1.1,
+          marginTop: '2px',
+          fontWeight: 800,
+        }}
+      >
+        DSOFT
+      </span>
+    </div>
+  );
+}
+
 interface SlideFrameLightProps {
   title: string;
   subtitle?: string;
   footerLeft?: string;
   footerRight?: string;
+  brand?: 'lancs' | 'dsoft';
   children: React.ReactNode;
 }
 
 /**
- * Canonical 1280x720 light slide master matching the LANCS PMS deck.
+ * Canonical 1280x720 light slide master shared across product decks with brand switching.
  */
 export function SlideFrameLight({
   title,
   subtitle,
-  footerLeft = 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật',
+  footerLeft,
   footerRight = '',
+  brand = 'lancs',
   children,
 }: SlideFrameLightProps) {
+  const resolvedFooterLeft =
+    footerLeft ??
+    (brand === 'dsoft'
+      ? 'Công ty TNHH Công nghệ DSOFT · DOmniGuard · Tài liệu Giải pháp Kỹ thuật'
+      : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
+
   return (
     <div
       className="slide-canvas flex flex-col justify-between"
@@ -121,7 +188,7 @@ export function SlideFrameLight({
             )}
           </div>
           <div className="-mt-2 shrink-0">
-            <LancsLogo variant="light" />
+            {brand === 'dsoft' ? <DsoftLogo variant="light" /> : <LancsLogo variant="light" />}
           </div>
         </div>
         {/* Hairline Divider */}
@@ -148,7 +215,7 @@ export function SlideFrameLight({
           color: '#64748B',
         }}
       >
-        <span>{footerLeft}</span>
+        <span>{resolvedFooterLeft}</span>
         <span className="tabular-nums">{footerRight}</span>
       </div>
     </div>
@@ -158,6 +225,7 @@ export function SlideFrameLight({
 interface SlideFrameDarkProps {
   children: React.ReactNode;
   showTopBrand?: boolean;
+  brand?: 'lancs' | 'dsoft';
   rightPanel?: React.ReactNode;
 }
 
@@ -167,8 +235,14 @@ interface SlideFrameDarkProps {
 export function SlideFrameDark({
   children,
   showTopBrand = true,
+  brand = 'lancs',
   rightPanel,
 }: SlideFrameDarkProps) {
+  const companyName =
+    brand === 'dsoft'
+      ? 'Công ty TNHH Công nghệ DSOFT'
+      : 'Công ty CP Công nghệ mạng Lancs Việt Nam';
+
   return (
     <div
       className="slide-canvas relative flex"
@@ -223,7 +297,11 @@ export function SlideFrameDark({
       <div className="relative z-10 flex-1 flex flex-col min-w-0">
         {showTopBrand && (
           <div className="flex items-center gap-3 px-6 pt-5">
-            <LancsLogo variant="dark" compact />
+            {brand === 'dsoft' ? (
+              <DsoftLogo variant="dark" compact />
+            ) : (
+              <LancsLogo variant="dark" compact />
+            )}
             <div className="flex flex-col gap-1.5">
               <span
                 style={{
@@ -233,7 +311,7 @@ export function SlideFrameDark({
                   letterSpacing: '0.01em',
                 }}
               >
-                Công ty CP Công nghệ mạng Lancs Việt Nam
+                {companyName}
               </span>
               <div className="flex items-center gap-1.5" aria-hidden="true">
                 {['#6084D8', '#5B88E5', '#519DF0', '#48BCEE', '#2A5985', '#1B3A5C'].map((c, i) => (
@@ -255,7 +333,7 @@ export function SlideFrameDark({
         <div className="flex-1 flex flex-col justify-center min-h-0">{children}</div>
       </div>
 
-      {/* Optional Right Panel (Slide 29) */}
+      {/* Optional Right Panel (Closing Slide) */}
       {rightPanel && <div className="relative z-10 shrink-0">{rightPanel}</div>}
     </div>
   );
