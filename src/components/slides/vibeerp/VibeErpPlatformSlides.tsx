@@ -2,68 +2,74 @@ import React from 'react';
 import { SlideFrameDark, SlideFrameLight, UseCaseSection } from '../SlidePrimitives';
 
 /**
- * VibeERP Slide 11: Trợ lý AI chỉ thấy đúng phần dữ liệu người đăng nhập được xem
+ * VibeERP Slide 10: Trợ lý AI hỏi số liệu và nhập liệu trong đúng quyền người dùng
  */
-export function VeSlide11PermissionAwareAi() {
-  const toolGroups = [
-    { name: 'Tìm kiếm', desc: 'Truy vấn bản ghi theo điều kiện & bộ lọc quyền dòng' },
-    { name: 'Tổng hợp', desc: 'Nhóm theo tiêu chí, theo tháng, lũy kế & cây tài khoản' },
-    { name: 'Xem chi tiết', desc: 'Đọc hồ sơ chứng từ, ẩn các trường không có quyền' },
-    { name: 'Tạo mới', desc: 'Lập phiếu/đối tượng theo đúng quy tắc kiểm tra' },
-    { name: 'Chỉnh sửa', desc: 'Cập nhật trường được phép kèm ghi diff audit' },
-    { name: 'Chạy hành động', desc: 'Kích hoạt quy trình nghiệp vụ đúng quyền nút bấm' },
+export function VeSlide10DailyAiAssistant() {
+  const capabilities = [
+    {
+      num: '01',
+      title: 'Hỏi bằng tiếng Việt, nhận bảng & biểu đồ',
+      desc: 'Đặt câu hỏi nghiệp vụ tự nhiên bằng tiếng Việt, hệ thống tổng hợp và trả về bảng số liệu cùng biểu đồ trực quan.',
+      accent: '#1D4ED8',
+    },
+    {
+      num: '02',
+      title: 'Tổng hợp theo nhóm, theo tháng, có lũy kế',
+      desc: 'Phân tích nhanh doanh thu, chi phí, công nợ theo nhóm đối tượng, từng tháng và theo dõi lũy kế tức thời.',
+      accent: '#0284C7',
+    },
+    {
+      num: '03',
+      title: 'Tạo và sửa bản ghi theo quyền từng người',
+      desc: 'Hỗ trợ nhập liệu, tạo phiếu và chỉnh sửa chứng từ hằng ngày nằm gọn trong phạm vi quyền được cấp.',
+      accent: '#0D9488',
+    },
+    {
+      num: '04',
+      title: 'Mỗi khóa gắn một người, thu hồi cắt quyền ngay',
+      desc: 'AI dùng khóa cá nhân gắn với tài khoản từng nhân sự — không thấy dữ liệu ngoài phạm vi, quản trị thu hồi khóa là ngắt tức thì.',
+      accent: '#EA580C',
+    },
   ];
 
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Trợ lý AI chỉ thấy đúng phần dữ liệu người đăng nhập được xem"
-      subtitle="84 đối tượng mở sẵn công cụ AI đi xuyên qua đúng lớp phân quyền hệ thống — Không có quyền thì không có tool"
-      footerRight="11 / 15"
+      title="Trợ lý AI hỏi số liệu và nhập liệu trong đúng quyền người dùng"
+      subtitle="Trợ lý làm việc hằng ngày — Khóa cá nhân gắn đúng phạm vi dữ liệu của từng nhân sự"
+      footerRight="10 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
-        {/* Left: Auto-generated 6 AI Tool Categories */}
-        <div className="col-span-7 flex flex-col gap-4">
-          <div className="grid grid-cols-2 gap-3.5">
-            {toolGroups.map((t, i) => (
+        {/* Left: 4 Daily AI Capabilities */}
+        <div className="col-span-7 space-y-3.5">
+          {capabilities.map((c) => (
+            <div
+              key={c.num}
+              className="rounded-2xl bg-white px-5 py-4 flex items-start gap-4"
+              style={{
+                border: '1px solid #CBD5E1',
+                boxShadow: '0 4px 12px rgba(15, 23, 42, 0.04)',
+              }}
+            >
               <div
-                key={t.name}
-                className="rounded-xl bg-white px-4 py-3.5 flex items-start gap-3"
-                style={{
-                  border: '1px solid #CBD5E1',
-                  boxShadow: '0 4px 10px rgba(15, 23, 42, 0.04)',
-                }}
+                className="w-10 h-10 rounded-xl text-white font-mono font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5"
+                style={{ backgroundColor: c.accent }}
               >
-                <span
-                  className="w-7 h-7 rounded-lg font-mono text-xs font-extrabold text-white flex items-center justify-center shrink-0 mt-0.5"
-                  style={{ backgroundColor: i < 3 ? '#0284C7' : '#0D9488' }}
-                >
-                  0{i + 1}
-                </span>
-                <div>
-                  <div style={{ fontSize: '15px', fontWeight: 800, color: '#0F172A' }}>{t.name}</div>
-                  <div style={{ fontSize: '12.8px', color: '#475569', marginTop: '2px', lineHeight: 1.38 }}>
-                    {t.desc}
-                  </div>
-                </div>
+                {c.num}
               </div>
-            ))}
-          </div>
-
-          <div
-            className="rounded-xl bg-slate-950 text-slate-200 px-5 py-3.5 font-mono text-[12px] flex items-center justify-between gap-4"
-            style={{ border: '1px solid #334155' }}
-          >
-            <div>
-              <span className="text-sky-400">User: Nhân viên kinh doanh</span>
-              <span className="text-slate-500"> → </span>
-              <span className="text-emerald-300">"Doanh số tháng này?"</span>
+              <div className="min-w-0">
+                <h3 style={{ fontSize: '16px', fontWeight: 800, color: '#0F172A', lineHeight: 1.25 }}>
+                  {c.title}
+                </h3>
+                <p style={{ fontSize: '13.8px', color: '#475569', marginTop: '4px', lineHeight: 1.42 }}>
+                  {c.desc}
+                </p>
+              </div>
             </div>
-            <span className="text-amber-300 shrink-0">Chỉ trả về số của chính mình</span>
-          </div>
+          ))}
         </div>
 
-        {/* Right: AI Governance & Schema Approval Queue */}
+        {/* Right: Scoped Personal Key & Live Query Illustration */}
         <div className="col-span-5 h-full flex items-center">
           <div
             className="relative w-full rounded-2xl overflow-hidden"
@@ -71,7 +77,7 @@ export function VeSlide11PermissionAwareAi() {
               backgroundColor: '#F3F6FA',
               border: '1px solid #93C5FD',
               boxShadow: '0 6px 20px rgba(30, 58, 138, 0.06)',
-              minHeight: '410px',
+              minHeight: '420px',
               display: 'flex',
               flexDirection: 'column',
             }}
@@ -94,7 +100,7 @@ export function VeSlide11PermissionAwareAi() {
                     textTransform: 'uppercase',
                   }}
                 >
-                  AI NHÚNG SÂU &amp; DUYỆT SCHEMA CÓ KIỂM SOÁT
+                  TRỢ LÝ VẬN HÀNH HẰNG NGÀY
                 </h2>
                 <p
                   style={{
@@ -105,22 +111,28 @@ export function VeSlide11PermissionAwareAi() {
                     fontWeight: 500,
                   }}
                 >
-                  Không phải ô chat gắn thêm bên ngoài
+                  Độc lập với phần dựng đối tượng trong Studio
                 </p>
+
+                <div className="mt-5 rounded-xl bg-slate-950 text-slate-100 p-4 font-mono text-[11.8px] space-y-2">
+                  <div className="text-sky-400 font-bold">Key: nv_kinhdoanh_04 (Scoped)</div>
+                  <div className="text-slate-200">
+                    Hỏi: &ldquo;Tổng hợp doanh số theo tháng và lũy kế quý này?&rdquo;
+                  </div>
+                  <div className="text-emerald-400">
+                    → Trả bảng &amp; biểu đồ riêng của nv_kinhdoanh_04
+                  </div>
+                  <div className="text-amber-300">
+                    → Chặn truy cập số liệu toàn công ty
+                  </div>
+                </div>
 
                 <div className="mt-5">
                   <UseCaseSection
-                    title="Công cụ hiện theo quyền từng người"
+                    title="Kiểm soát tập trung theo khóa cá nhân"
                     bullets={[
-                      'Người dùng không có quyền trên đối tượng nào thì công cụ đó không xuất hiện cho AI',
-                      'Hỗ trợ tổng hợp đa chiều theo nhóm, tháng, lũy kế và cây tài khoản',
-                    ]}
-                  />
-                  <UseCaseSection
-                    title="AI hỗ trợ thiết kế Schema"
-                    bullets={[
-                      'AI đề xuất cấu trúc đối tượng mới vào hàng đợi phê duyệt',
-                      'Quản trị viên rà soát và bấm duyệt trước khi áp dụng vào hệ thống',
+                      'Mỗi nhân sự dùng khóa riêng gắn đúng quyền tài khoản',
+                      'Quản trị viên bấm thu hồi khóa là cắt quyền truy cập AI ngay lập tức',
                     ]}
                   />
                 </div>
@@ -136,7 +148,7 @@ export function VeSlide11PermissionAwareAi() {
                   fontWeight: 700,
                 }}
               >
-                An toàn dữ liệu tuyệt đối · Con người giữ quyền phê duyệt cuối
+                An toàn dữ liệu · Đúng người, đúng số liệu, đúng quyền
               </div>
             </div>
           </div>
@@ -147,9 +159,9 @@ export function VeSlide11PermissionAwareAi() {
 }
 
 /**
- * VibeERP Slide 12: Triển khai trên cloud của VibeERP hoặc trên server của anh chị, cùng một bản
+ * VibeERP Slide 11: Triển khai trên cloud của VibeERP hoặc trên server của anh chị, cùng một bản
  */
-export function VeSlide12Deployment() {
+export function VeSlide11Deployment() {
   const models = [
     {
       title: 'TRIỂN KHAI CLOUD VIBEERP',
@@ -174,7 +186,7 @@ export function VeSlide12Deployment() {
         'Đóng gói chuẩn Docker Compose, cài đặt gọn trên server nội bộ',
         'Xác thực license lúc khởi động bằng kết nối ra ngoài',
         'Không cần mở cổng inbound từ Internet vào mạng công ty',
-        'Cùng một mã nguồn, đầy đủ tính năng và cách dựng đối tượng như Cloud',
+        'Cùng một bản phần mềm, đầy đủ tính năng và cách dựng đối tượng như Cloud',
       ],
     },
   ];
@@ -199,7 +211,7 @@ export function VeSlide12Deployment() {
       brand="vibeerp"
       title="Triển khai trên cloud của VibeERP hoặc trên server của anh chị, cùng một bản"
       subtitle="Khác biệt duy nhất là ai giữ máy chủ — Toàn bộ tính năng và khả năng tùy biến giống hệt nhau"
-      footerRight="12 / 15"
+      footerRight="11 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
         <div className="grid grid-cols-2 gap-7">
@@ -272,9 +284,9 @@ export function VeSlide12Deployment() {
 }
 
 /**
- * VibeERP Slide 13: Gói nhỏ nhất 490 nghìn một tháng, ba tháng đầu dùng miễn phí
+ * VibeERP Slide 12: Gói nhỏ nhất 490 nghìn một tháng, ba tháng đầu dùng miễn phí
  */
-export function VeSlide13Pricing() {
+export function VeSlide12Pricing() {
   const rows = [
     {
       plan: 'Cloud Free',
@@ -286,23 +298,23 @@ export function VeSlide13Pricing() {
     },
     {
       plan: 'Cloud Starter',
-      price: '490.000đ / tháng',
+      price: '490.000đ/tháng',
       users: '15',
-      infra: '1 vCPU · 2 GB RAM · 40 GB SSD',
+      infra: '1 vCPU · 2 GB · 40 GB',
       type: 'cloud',
     },
     {
       plan: 'Cloud Business',
-      price: '1.290.000đ / tháng',
+      price: '1.290.000đ/tháng',
       users: '50',
-      infra: '2 vCPU · 4 GB RAM · 80 GB SSD',
+      infra: '2 vCPU · 4 GB · 80 GB',
       type: 'cloud',
     },
     {
       plan: 'Cloud Enterprise',
-      price: '2.990.000đ / tháng',
+      price: '2.990.000đ/tháng',
       users: '500',
-      infra: '4 vCPU · 8 GB RAM · 160 GB SSD · SLA & Backup ngày',
+      infra: '4 vCPU · 8 GB · 160 GB · SLA & Sao lưu ngày',
       type: 'cloud',
     },
     {
@@ -326,7 +338,7 @@ export function VeSlide13Pricing() {
       brand="vibeerp"
       title="Gói nhỏ nhất 490 nghìn một tháng, ba tháng đầu dùng miễn phí"
       subtitle="Linh hoạt giữa thuê bao Cloud hàng tháng hoặc mua đứt license On-Premise trả một lần"
-      footerRight="13 / 15"
+      footerRight="12 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
         <div
@@ -344,10 +356,10 @@ export function VeSlide13Pricing() {
               fontSize: '15px',
             }}
           >
-            <div className="col-span-3">Gói dịch vụ</div>
-            <div className="col-span-3">Chi phí</div>
+            <div className="col-span-3">Gói</div>
+            <div className="col-span-3">Giá</div>
             <div className="col-span-2 text-center">Người dùng</div>
-            <div className="col-span-4">Hạ tầng &amp; Phạm vi</div>
+            <div className="col-span-4">Hạ tầng</div>
           </div>
 
           <div className="divide-y divide-slate-200">
@@ -422,37 +434,37 @@ export function VeSlide13Pricing() {
 }
 
 /**
- * VibeERP Slide 14: Vài thứ chưa có, nói trước để anh chị tính đường
+ * VibeERP Slide 13: Vài thứ chưa có, nói trước để anh chị tính đường
  */
-export function VeSlide14HonestGaps() {
+export function VeSlide13HonestGaps() {
   const gaps = [
     {
       num: '01',
-      title: 'Đánh giá lại chênh lệch tỷ giá cuối kỳ',
+      title: 'Chưa tự động đánh giá lại chênh lệch tỷ giá cuối kỳ',
       status: 'Chưa tự động',
       detail:
-        'Hệ thống đã có bảng tỷ giá và trường nguyên tệ trên bút toán, nhưng bước tự động đánh giá lại cuối kỳ chưa hoàn thiện.',
+        'Đã có bảng tỷ giá và trường nguyên tệ trên bút toán, nhưng bước tự động đánh giá lại cuối kỳ chưa hoàn thiện.',
     },
     {
       num: '02',
-      title: 'Kết nối Hóa đơn điện tử, HTKK & Chữ ký số',
-      status: 'Cần viết Adapter',
+      title: 'Chưa nối hóa đơn điện tử, HTKK và chữ ký số',
+      status: 'Cần viết kết nối',
       detail:
-        'Chưa tích hợp sẵn trực tiếp; cần xây dựng adapter theo đúng nhà cung cấp hóa đơn điện tử và chữ ký số doanh nghiệp đang dùng.',
+        'Cần viết thêm kết nối theo đúng nhà cung cấp hóa đơn điện tử và chữ ký số mà doanh nghiệp đang sử dụng.',
     },
     {
       num: '03',
-      title: 'Năm tài chính lệch tháng Một',
+      title: 'Năm tài chính lệch tháng Một chưa hỗ trợ khi nhóm theo kỳ',
       status: 'Đang mở rộng',
       detail:
-        'Chưa hỗ trợ đầy đủ trường hợp năm tài chính không bắt đầu từ tháng 01 khi thực hiện nhóm báo cáo theo kỳ.',
+        'Trường hợp năm tài chính không bắt đầu từ tháng 01 hiện chưa hỗ trợ đầy đủ ở phép nhóm báo cáo theo kỳ.',
     },
     {
       num: '04',
-      title: 'Quyền vượt khóa sổ',
+      title: 'Quyền vượt khóa sổ đang chờ chốt chính sách',
       status: 'Chờ chốt chính sách',
       detail:
-        'Cơ chế cấp quyền đặc biệt cho phép vượt khóa sổ trong tình huống ngoại lệ đang chờ thống nhất quy chuẩn kiểm toán.',
+        'Cơ chế cấp quyền đặc biệt vượt khóa sổ cho trường hợp ngoại lệ đang chờ thống nhất quy chuẩn kiểm toán.',
     },
   ];
 
@@ -460,8 +472,8 @@ export function VeSlide14HonestGaps() {
     <SlideFrameLight
       brand="vibeerp"
       title="Vài thứ chưa có, nói trước để anh chị tính đường"
-      subtitle="Minh bạch danh sách nợ kỹ thuật hiện tại ở bản v1.0.8 để chủ động lập kế hoạch triển khai"
-      footerRight="14 / 15"
+      subtitle="Minh bạch danh sách nợ kỹ thuật hiện tại của sản phẩm để chủ động lập kế hoạch triển khai"
+      footerRight="13 / 14"
     >
       <div className="flex flex-col justify-between h-full py-2">
         <div className="grid grid-cols-2 gap-6">
@@ -478,10 +490,7 @@ export function VeSlide14HonestGaps() {
             >
               <div>
                 <div className="flex items-center justify-between gap-3">
-                  <span
-                    className="font-mono text-sm font-extrabold"
-                    style={{ color: '#EA580C' }}
-                  >
+                  <span className="font-mono text-sm font-extrabold" style={{ color: '#EA580C' }}>
                     HẠNG MỤC {g.num}
                   </span>
                   <span style={{ fontSize: '12.5px', fontWeight: 700, color: '#9A3412' }}>
@@ -492,7 +501,7 @@ export function VeSlide14HonestGaps() {
                   className="mt-2.5"
                   style={{
                     fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
-                    fontSize: '18.5px',
+                    fontSize: '18px',
                     fontWeight: 800,
                     color: '#0F172A',
                     lineHeight: 1.3,
@@ -518,7 +527,7 @@ export function VeSlide14HonestGaps() {
             color: '#1E3A8A',
           }}
         >
-          Hạng mục nào doanh nghiệp cần trong 3 tháng tới có thể đưa thẳng vào phạm vi đợt chạy thử.
+          Mục nào doanh nghiệp cần trong ba tháng tới có thể đưa thẳng vào phạm vi đợt chạy thử.
         </div>
       </div>
     </SlideFrameLight>
@@ -526,29 +535,29 @@ export function VeSlide14HonestGaps() {
 }
 
 /**
- * VibeERP Slide 15: Đề xuất chạy thử ba tháng trên dữ liệu thật rồi mới quyết (Closing)
+ * VibeERP Slide 14: Đề xuất chạy thử ba tháng trên dữ liệu thật rồi mới quyết (Closing)
  */
-export function VeSlide15PilotProposal() {
+export function VeSlide14PilotProposal() {
   const phases = [
     {
       week: 'Tuần 1 – 2',
-      title: 'Cài đặt & Khởi tạo',
-      desc: 'Triển khai hệ thống, nhập danh mục và số dư đầu kỳ.',
+      title: 'Cài đặt & Nhập số dư đầu kỳ',
+      desc: 'Cài đặt hệ thống, nhập bộ danh mục và số dư đầu kỳ.',
     },
     {
       week: 'Tuần 3 – 6',
-      title: 'Dựng nghiệp vụ riêng trên Studio',
-      desc: 'Khai báo các đối tượng, trường và quy trình đặc thù của doanh nghiệp.',
+      title: 'Dựng đối tượng riêng trên Studio',
+      desc: 'Tự dựng hoặc dùng AI qua MCP tạo đúng nghiệp vụ đặc thù của doanh nghiệp.',
     },
     {
       week: 'Tuần 7 – 10',
       title: 'Chạy song song thực tế',
-      desc: 'Vận hành VibeERP song song với quy trình hiện tại trên dữ liệu thật.',
+      desc: 'Vận hành VibeERP song song với cách làm hiện tại trên dữ liệu thật.',
     },
     {
       week: 'Tuần 11 – 12',
       title: 'So khớp số liệu & Chốt dùng chính thức',
-      desc: 'Đối chiếu sổ sách, đánh giá hiệu quả và quyết định chuyển đổi chính thức.',
+      desc: 'So khớp sổ sách, đánh giá kết quả và quyết định chuyển đổi chính thức.',
     },
   ];
 
@@ -615,7 +624,7 @@ export function VeSlide15PilotProposal() {
             letterSpacing: '0.05em',
           }}
         >
-          VibeERP · v1.0.8
+          VibeERP
         </div>
         <div style={{ fontSize: '13.5px', color: '#E2F1F5' }}>
           Đủ 4 đầu mục — Tuần sau bắt đầu triển khai ngay

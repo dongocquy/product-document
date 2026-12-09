@@ -201,7 +201,7 @@ export function SlideFrameLight({
     (brand === 'dsoft'
       ? 'Công ty TNHH Công nghệ DSOFT · DOmniGuard · Tài liệu Giải pháp Kỹ thuật'
       : brand === 'vibeerp'
-        ? 'VibeERP · Bộ slide giới thiệu sản phẩm · v1.0.8'
+        ? 'VibeERP · Bộ slide giới thiệu sản phẩm'
         : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
 
   return (

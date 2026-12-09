@@ -17,11 +17,11 @@ export function VeSlide01Cover() {
               letterSpacing: '0.08em',
             }}
           >
-            Bộ slide giới thiệu sản phẩm · Dựng từ mã nguồn v1.0.8
+            Bộ slide giới thiệu sản phẩm
           </span>
           <div
             style={{
-              width: '320px',
+              width: '280px',
               height: '1px',
               background: 'linear-gradient(90deg, transparent, #38BDF8, transparent)',
               marginTop: '10px',
@@ -70,12 +70,12 @@ export function VeSlide01Cover() {
             lineHeight: 1.5,
           }}
         >
-          <p>Khai báo JSON · Kế toán chuẩn Việt Nam · Trợ lý AI phân quyền · Cloud &amp; On-Premise</p>
+          <p>Studio &amp; AI Agent qua MCP · 5 Mẫu sẵn dùng sau 5 phút · Kế toán chuẩn Việt Nam · Cloud &amp; On-Premise</p>
         </div>
 
         <div className="mt-11 grid grid-cols-3 gap-12">
           <VeCoverFeatureCard
-            label="5 Phân hệ · 87 Đối tượng"
+            label="Studio & AI qua MCP"
             icon={
               <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
                 <rect x="8" y="10" width="13" height="12" rx="2.5" stroke="#6EE7B7" strokeWidth="2" />
@@ -86,7 +86,7 @@ export function VeSlide01Cover() {
             }
           />
           <VeCoverFeatureCard
-            label="TT99 · TT133 · TT88"
+            label="5 Mẫu Nghiệp Vụ Sẵn"
             icon={
               <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
                 <rect x="11" y="8" width="26" height="32" rx="3" stroke="#6EE7B7" strokeWidth="2" />
@@ -100,7 +100,7 @@ export function VeSlide01Cover() {
             }
           />
           <VeCoverFeatureCard
-            label="AI Đúng Quyền"
+            label="AI Đúng Quyền Dữ Liệu"
             icon={
               <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
                 <path
@@ -208,7 +208,7 @@ export function VeSlide02Problem() {
       brand="vibeerp"
       title="Phần mềm đóng gói không hỏng, chỉ luôn chậm hơn nghiệp vụ"
       subtitle="Bốn điểm nghẽn phổ biến khi tốc độ thay đổi của doanh nghiệp nhanh hơn phần mềm đang dùng"
-      footerRight="2 / 15"
+      footerRight="2 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
         <div className="grid grid-cols-2 gap-6">
@@ -250,7 +250,15 @@ export function VeSlide02Problem() {
                     {p.headline}
                   </h3>
                 </div>
-                <p style={{ fontSize: '14px', color: '#475569', marginTop: '10px', lineHeight: 1.48, paddingLeft: '20px' }}>
+                <p
+                  style={{
+                    fontSize: '14px',
+                    color: '#475569',
+                    marginTop: '10px',
+                    lineHeight: 1.48,
+                    paddingLeft: '20px',
+                  }}
+                >
                   {p.desc}
                 </p>
               </div>
@@ -270,95 +278,97 @@ export function VeSlide02Problem() {
 }
 
 /**
- * VibeERP Slide 3: Đối tượng nghiệp vụ khai báo bằng JSON, hệ thống tự dựng bảng và màn hình
+ * VibeERP Slide 3: Anh chị tự dựng đối tượng nghiệp vụ, bằng Studio hoặc bằng AI Agent đang dùng
  */
-export function VeSlide03JsonMetadata() {
-  const bullets = [
+export function VeSlide03StudioAndMcp() {
+  const highlights = [
     {
       num: '01',
-      title: 'Khai báo một lần duy nhất',
-      desc: 'Một file JSON mô tả đầy đủ trường dữ liệu, quan hệ liên kết, quy tắc nghiệp vụ và hành động.',
+      title: 'Studio trực quan trên web',
+      desc: 'Người phụ trách mở Studio trên trình duyệt để tự tạo đối tượng, thêm trường, quan hệ và quy tắc nghiệp vụ.',
       color: '#1D4ED8',
     },
     {
       num: '02',
-      title: 'Database tự động cập nhật',
-      desc: 'Hệ thống tự tạo bảng và bổ sung cột mới trong cơ sở dữ liệu ngay lúc khởi động.',
+      title: 'Giao cho AI Agent dựng hộ qua MCP',
+      desc: 'Kết nối một lần qua giao thức MCP rồi mô tả yêu cầu bằng tiếng Việt để AI Agent tự dựng đối tượng.',
       color: '#0D9488',
     },
     {
       num: '03',
-      title: 'Tự sinh toàn bộ giao diện',
-      desc: 'Màn hình danh sách, biểu mẫu chi tiết và bảng con (subgrid) được sinh tự động từ metadata.',
+      title: 'Tương thích Claude Code, Cursor, Antigravity',
+      desc: 'Dùng ngay chính công cụ AI lập trình và làm việc quen thuộc mà đội ngũ doanh nghiệp đang sử dụng.',
       color: '#0284C7',
     },
     {
       num: '04',
-      title: 'Sửa trực tiếp trên web, nạp lại ngay',
-      desc: 'Quản trị viên chỉnh khai báo trên trình duyệt, bấm lưu là hệ thống nạp lại cấu hình mà không chờ bản phát hành.',
+      title: 'Có sẵn mẫu cấu hình để dán trực tiếp',
+      desc: 'Sẵn đoạn cấu hình MCP cùng câu lệnh mẫu để dán vào công cụ — không phải đọc tài liệu kỹ thuật phức tạp.',
       color: '#EA580C',
     },
+  ];
+
+  const agents = [
+    { name: 'Claude Code', role: 'CLI & Agent' },
+    { name: 'Cursor', role: 'AI Editor' },
+    { name: 'Antigravity', role: 'AI Workspace' },
   ];
 
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Đối tượng nghiệp vụ khai báo bằng JSON, hệ thống tự dựng bảng và màn hình"
-      subtitle="Kiến trúc Metadata-Driven — Thêm trường, đổi quy trình ngay trong vài phút thay vì chờ dự án mới"
-      footerRight="3 / 15"
+      title="Anh chị tự dựng đối tượng nghiệp vụ, bằng Studio hoặc bằng AI Agent đang dùng"
+      subtitle="Hai cách dựng nghiệp vụ song song — Chủ động chỉnh trên Studio web hoặc nói tiếng Việt qua MCP"
+      footerRight="3 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
-        {/* Left: Authentic JSON Schema → Auto UI/DB Visual */}
+        {/* Left: MCP Quick-Paste Config + Supported Agents */}
         <div className="col-span-6 flex flex-col gap-3.5">
           <div
-            className="rounded-2xl bg-slate-950 text-slate-100 p-5 font-mono text-[12.5px] leading-relaxed"
+            className="rounded-2xl bg-slate-950 text-slate-100 p-5 font-mono text-[12px] leading-relaxed"
             style={{
               border: '1px solid #334155',
               boxShadow: '0 14px 32px -8px rgba(15, 23, 42, 0.22)',
             }}
           >
             <div className="flex items-center justify-between text-[11px] text-slate-400 border-b border-slate-800 pb-2 mb-3">
-              <span>schemas/phieu_chi.json</span>
-              <span className="text-emerald-400">Hot Reload · Metadata</span>
+              <span>mcp-config.json · Dán trực tiếp 1 lần</span>
+              <span className="text-emerald-400">MCP Protocol</span>
             </div>
             <pre className="text-sky-200 whitespace-pre-wrap">{`{
-  "name": "phieu_chi",
-  "extends": "BaseVoucher",
-  "fields": [
-    { "name": "doi_tuong_id", "type": "ref", "target": "doi_tuong" },
-    { "name": "so_tien", "type": "decimal", "required": true },
-    { "name": "ly_do_chi", "type": "text" }
-  ],
-  "subgrids": ["phieu_chi_chi_tiet"],
-  "rules": ["tong_no == tong_co"],
-  "actions": ["ghi_so", "bo_ghi_so", "in_phieu"]
+  "mcpServers": {
+    "vibeerp": {
+      "url": "https://erp.congty.vn/mcp",
+      "headers": {
+        "Authorization": "Bearer <khoa-ca-nhan>"
+      }
+    }
+  }
 }`}</pre>
+            <div className="mt-3 pt-2.5 border-t border-slate-800 text-[11.5px] text-emerald-300">
+              Prompt mẫu: &ldquo;Tạo đối tượng Phiếu bảo hành có khách hàng, seri máy và bảng linh kiện con&rdquo;
+            </div>
           </div>
 
-          {/* 3 Auto-Generated Outputs */}
           <div className="grid grid-cols-3 gap-3">
-            {[
-              { label: 'Bảng & Cột DB', sub: 'Tự đồng bộ khi chạy' },
-              { label: 'Danh sách · Chi tiết', sub: 'Kèm subgrid & nút bấm' },
-              { label: 'API & AI Tools', sub: 'Sẵn sàng ngay sau lưu' },
-            ].map((o) => (
+            {agents.map((a) => (
               <div
-                key={o.label}
+                key={a.name}
                 className="rounded-xl bg-white px-3.5 py-3 text-center"
                 style={{ border: '1px solid #93C5FD' }}
               >
-                <div style={{ fontSize: '13.5px', fontWeight: 800, color: '#1E3A8A' }}>{o.label}</div>
-                <div style={{ fontSize: '11.5px', color: '#64748B', marginTop: '3px' }}>{o.sub}</div>
+                <div style={{ fontSize: '14px', fontWeight: 800, color: '#1E3A8A' }}>{a.name}</div>
+                <div style={{ fontSize: '11.5px', color: '#64748B', marginTop: '2px' }}>{a.role}</div>
               </div>
             ))}
           </div>
         </div>
 
-        {/* Right: 4 Structured Takeaways */}
+        {/* Right: 4 Structured Capabilities */}
         <div className="col-span-6 space-y-3.5">
-          {bullets.map((b) => (
+          {highlights.map((item) => (
             <div
-              key={b.num}
+              key={item.num}
               className="rounded-2xl bg-white px-5 py-4 flex items-start gap-4"
               style={{
                 border: '1px solid #CBD5E1',
@@ -367,16 +377,16 @@ export function VeSlide03JsonMetadata() {
             >
               <div
                 className="w-10 h-10 rounded-xl text-white font-mono font-extrabold text-sm flex items-center justify-center shrink-0 mt-0.5"
-                style={{ backgroundColor: b.color }}
+                style={{ backgroundColor: item.color }}
               >
-                {b.num}
+                {item.num}
               </div>
               <div className="min-w-0">
                 <h3 style={{ fontSize: '16.5px', fontWeight: 800, color: '#0F172A', lineHeight: 1.25 }}>
-                  {b.title}
+                  {item.title}
                 </h3>
-                <p style={{ fontSize: '14px', color: '#475569', marginTop: '4px', lineHeight: 1.42 }}>
-                  {b.desc}
+                <p style={{ fontSize: '13.8px', color: '#475569', marginTop: '4px', lineHeight: 1.42 }}>
+                  {item.desc}
                 </p>
               </div>
             </div>
@@ -388,54 +398,54 @@ export function VeSlide03JsonMetadata() {
 }
 
 /**
- * VibeERP Slide 4: Kế thừa schema giống lập trình hướng đối tượng, sửa một chỗ áp cho mọi chứng từ
+ * VibeERP Slide 4: Dựng xong là có màn hình dùng được ngay
  */
-export function VeSlide04SchemaInheritance() {
+export function VeSlide04InstantScreens() {
   const layers = [
     {
       num: '01',
-      title: 'LỚP GỐC (BASE ENTITY)',
-      desc: 'Giữ khóa chính (ID) và trường chống ghi đè phiên bản (optimistic concurrency) dùng chung toàn hệ thống.',
+      title: 'DANH SÁCH, CHI TIẾT & BẢNG CON CHA — CON',
+      desc: 'Tự động sinh trọn bộ màn hình quản lý danh sách, biểu mẫu nhập liệu chi tiết và bảng con (subgrid) nhiều dòng ngay sau khi lưu cấu hình.',
       sleeveBg: '#12265E',
       titleColor: '#12265E',
       tagBg: '#12265E',
-      tags: ['Khóa chính chuẩn hóa', 'Chống ghi đè phiên bản'],
+      tags: ['Danh sách · Chi tiết', 'Bảng con cha - con'],
     },
     {
       num: '02',
-      title: 'LỚP KIỂM TOÁN (AUDITABLE)',
-      desc: 'Tự động bổ sung người tạo, thời điểm tạo/sửa và nhật ký thay đổi chi tiết cho mọi đối tượng kế thừa.',
+      title: 'TÌM KIẾM, LỌC NHIỀU ĐIỀU KIỆN & CHỌN CỘT HIỂN THỊ',
+      desc: 'Người dùng tự lọc dữ liệu theo nhiều tiêu chí kết hợp và bật tắt các cột cần quan sát theo đúng thói quen làm việc.',
       sleeveBg: '#3D64A3',
       titleColor: '#1E3A8A',
       tagBg: '#3D64A3',
-      tags: ['Người tạo · Thời điểm', 'Nhật ký thay đổi tự động'],
+      tags: ['Bộ lọc đa điều kiện', 'Tùy biến cột hiển thị'],
     },
     {
       num: '03',
-      title: 'LỚP CHỨNG TỪ (VOUCHER BASE)',
-      desc: 'Làm gốc cho phiếu thu, phiếu chi, hóa đơn mua bán và mọi chứng từ kế toán: số chứng từ, ngày, trạng thái ghi sổ.',
+      title: 'XUẤT EXCEL, CSV, JSON KHI CẦN ĐỐI CHIẾU',
+      desc: 'Trích xuất nhanh danh sách và số liệu ra nhiều định dạng chuẩn để đối soát nội bộ, gửi đối tác hoặc tích hợp hệ thống khác.',
       sleeveBg: '#0EA5E9',
       titleColor: '#0284C7',
       tagBg: '#0EA5E9',
-      tags: ['Phiếu thu · Phiếu chi', 'Hóa đơn · Chứng từ chung'],
+      tags: ['Xuất Excel & CSV', 'Xuất JSON chuẩn hóa'],
     },
     {
       num: '04',
-      title: 'ĐỐI TƯỢNG CON (CLEAN CHILD JSON)',
-      desc: 'Trường kế thừa không ghi lặp lại vào file con — sửa một chỗ ở lớp gốc, hàng trăm đối tượng con nhận theo đồng nhất.',
+      title: 'MỌI LẦN LƯU ĐỀU GHI NHẬT KÝ THAY ĐỔI',
+      desc: 'Lưu vết đầy đủ lịch sử chỉnh sửa theo người dùng và thời điểm — dựng buổi sáng, buổi chiều đã có màn hình nhập thử và sửa ngay trong buổi.',
       sleeveBg: '#0D9488',
       titleColor: '#0F766E',
       tagBg: '#0D9488',
-      tags: ['File khai báo gọn sạch', 'Không lệch chuẩn dữ liệu'],
+      tags: ['Nhật ký thay đổi tự động', 'Sửa ngay không chờ dự án'],
     },
   ];
 
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Kế thừa schema giống lập trình hướng đối tượng, sửa một chỗ áp cho mọi chứng từ"
-      subtitle="Giữ hàng trăm đối tượng nghiệp vụ luôn đồng nhất mà file khai báo con vẫn tối giản"
-      footerRight="4 / 15"
+      title="Dựng xong là có màn hình dùng được ngay"
+      subtitle="Không phải chờ một dự án phát triển — Đối tượng dựng buổi sáng, buổi chiều đã nhập thử và đối chiếu"
+      footerRight="4 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1 px-6">
         <div className="space-y-4">
@@ -472,7 +482,7 @@ export function VeSlide04SchemaInheritance() {
                   <h3
                     style={{
                       fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
-                      fontSize: '17.5px',
+                      fontSize: '17px',
                       fontWeight: 800,
                       color: layer.titleColor,
                       lineHeight: 1.25,
@@ -485,7 +495,7 @@ export function VeSlide04SchemaInheritance() {
                   </p>
                 </div>
 
-                <div className="shrink-0 flex flex-col gap-2" style={{ width: '250px' }}>
+                <div className="shrink-0 flex flex-col gap-2" style={{ width: '245px' }}>
                   {layer.tags.map((tag) => (
                     <div
                       key={tag}
@@ -511,112 +521,115 @@ export function VeSlide04SchemaInheritance() {
 }
 
 /**
- * VibeERP Slide 5: Hệ thống đang chạy năm phân hệ nghiệp vụ, 87 đối tượng và 28 báo cáo
+ * VibeERP Slide 5: Chọn một mẫu có sẵn, năm phút sau đã có sản phẩm để xem
  */
-export function VeSlide05SystemScale() {
-  const kpis = [
-    { num: '5', lines: ['Phân hệ nghiệp vụ', 'Đang vận hành hoàn chỉnh'] },
-    { num: '87', lines: ['Đối tượng nghiệp vụ', '33 đối tượng Kế toán VN'] },
-    { num: '28', lines: ['Báo cáo hệ thống', '9 báo cáo sổ sách kế toán'] },
-    { num: '88', lines: ['API Endpoints', '84 đối tượng mở sẵn cho AI'] },
+export function VeSlide05ReadyTemplates() {
+  const templates = [
+    {
+      num: '01',
+      name: 'Kế toán Việt Nam',
+      desc: 'Hệ thống tài khoản, phiếu thu/chi, hóa đơn, sổ cái và BCTC chuẩn thông tư.',
+      accent: '#1D4ED8',
+    },
+    {
+      num: '02',
+      name: 'Bán hàng & Kho',
+      desc: 'Đơn đặt hàng, xuất nhập tồn, kiểm kê, công nợ và theo dõi doanh thu.',
+      accent: '#0284C7',
+    },
+    {
+      num: '03',
+      name: 'CRM Khách hàng',
+      desc: 'Quản lý khách hàng tiềm năng, cơ hội, báo giá và lịch sử chăm sóc.',
+      accent: '#0D9488',
+    },
+    {
+      num: '04',
+      name: 'Nhân sự — Tiền lương',
+      desc: 'Hồ sơ nhân sự, chấm công, bảng lương và phân quyền cột lương bảo mật.',
+      accent: '#EA580C',
+    },
+    {
+      num: '05',
+      name: 'Quản lý Dự án',
+      desc: 'Theo dõi hạng mục, tiến độ, phân bổ nguồn lực và chi phí từng dự án.',
+      accent: '#7C3AED',
+    },
+    {
+      num: '06',
+      name: 'Bắt đầu từ Trang trống',
+      desc: 'Tự dựng toàn bộ từ đầu đúng 100% quy trình đặc thù nếu muốn cấu trúc riêng.',
+      accent: '#334155',
+    },
   ];
 
-  const modules = [
-    'Bán hàng & Kho',
-    'CRM Quản lý khách hàng',
-    'Nhân sự — Tiền lương',
-    'Quản lý dự án',
-    'Kế toán Việt Nam (33 ĐT · 9 BC)',
+  const included = [
+    'Menu & dữ liệu mẫu sẵn sàng demo',
+    'Bộ danh mục chuẩn hóa theo ngành',
+    'Chứng từ & quy trình nghiệp vụ sẵn',
+    'Hệ thống báo cáo tổng hợp đi kèm',
   ];
 
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Hệ thống đang chạy năm phân hệ nghiệp vụ, 87 đối tượng và 28 báo cáo"
-      subtitle="Số liệu thực tế đếm trực tiếp từ mã nguồn qua tám bản phát hành v1.0.0 đến v1.0.8"
-      footerRight="5 / 15"
+      title="Chọn một mẫu có sẵn, năm phút sau đã có sản phẩm để xem"
+      subtitle="Có ngay hệ thống chạy thực tế kèm menu, dữ liệu mẫu và báo cáo để trình Ban giám đốc thay vì giải thích bằng slide"
+      footerRight="5 / 14"
     >
-      <div className="flex flex-col justify-between h-full py-2">
-        <div className="grid grid-cols-4 gap-5">
-          {kpis.map((k) => (
+      <div className="flex flex-col justify-between h-full py-1">
+        <div className="grid grid-cols-3 gap-5">
+          {templates.map((t) => (
             <div
-              key={k.num}
-              className="rounded-xl bg-white overflow-hidden flex flex-col items-center justify-center text-center px-4 py-8"
+              key={t.num}
+              className="rounded-2xl bg-white overflow-hidden px-5 py-5 flex flex-col justify-between"
               style={{
-                border: '1px solid #FDBA74',
-                borderTop: '9px solid #F97316',
-                boxShadow: '0 4px 14px rgba(15, 23, 42, 0.04)',
-                minHeight: '198px',
+                border: '1px solid #CBD5E1',
+                borderTop: `7px solid ${t.accent}`,
+                boxShadow: '0 6px 16px rgba(15, 23, 42, 0.05)',
+                minHeight: '165px',
               }}
             >
-              <div
-                className="tabular-nums"
-                style={{
-                  fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
-                  fontSize: '58px',
-                  fontWeight: 800,
-                  color: '#EA7A1C',
-                  lineHeight: 1.05,
-                }}
-              >
-                {k.num}
-              </div>
-              <div
-                className="mt-4"
-                style={{ fontSize: '16.5px', fontWeight: 600, color: '#0F172A', lineHeight: 1.4 }}
-              >
-                {k.lines.map((line, i) => (
-                  <div key={i}>{line}</div>
-                ))}
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <h3
+                    style={{
+                      fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
+                      fontSize: '18px',
+                      fontWeight: 800,
+                      color: '#0F172A',
+                    }}
+                  >
+                    {t.name}
+                  </h3>
+                  <span className="font-mono text-xs font-extrabold" style={{ color: t.accent }}>
+                    {t.num}
+                  </span>
+                </div>
+                <p style={{ fontSize: '13.8px', color: '#475569', marginTop: '8px', lineHeight: 1.45 }}>
+                  {t.desc}
+                </p>
               </div>
             </div>
           ))}
         </div>
 
-        <div
-          className="relative rounded-2xl overflow-hidden px-10 py-6"
-          style={{
-            backgroundColor: '#F3F6FA',
-            border: '1px solid #60A5FA',
-          }}
-        >
-          <div
-            className="absolute left-0 top-0 bottom-0"
-            style={{
-              width: '10px',
-              background: 'linear-gradient(180deg, #1E40AF 0%, #0EA5E9 60%, #67E8F9 100%)',
-            }}
-          />
-          <h3 style={{ fontSize: '18.5px', fontWeight: 800, color: '#0284C7', marginBottom: '10px' }}>
-            Phạm vi sẵn sàng sử dụng ngay (v1.0.0 → v1.0.8)
-          </h3>
-          <ul className="space-y-2.5 pl-5">
-            <li className="list-disc" style={{ fontSize: '15.5px', color: '#0F172A' }}>
-              Đầy đủ 5 phân hệ lõi: Bán hàng và kho, CRM, nhân sự - tiền lương, quản lý dự án và Kế
-              toán Việt Nam (33 đối tượng, 9 báo cáo sổ sách).
-            </li>
-            <li className="list-disc" style={{ fontSize: '15.5px', color: '#0F172A' }}>
-              88 endpoint API và 84 đối tượng đã mở sẵn bộ công cụ cho trợ lý AI truy vấn theo phân
-              quyền; kèm thêm module sổ cái mẫu minh họa mở rộng.
-            </li>
-          </ul>
-        </div>
-
-        <div className="grid grid-cols-5 gap-3 pb-1">
-          {modules.map((label) => (
+        {/* Bottom 4 Included Assets */}
+        <div className="grid grid-cols-4 gap-3.5 pt-3">
+          {included.map((item) => (
             <div
-              key={label}
-              className="rounded-lg px-3 py-3 text-center flex items-center justify-center"
+              key={item}
+              className="rounded-xl px-4 py-3 text-center flex items-center justify-center"
               style={{
-                backgroundColor: '#BCE0FD',
-                border: '1px solid #3B82F6',
-                color: '#1D4ED8',
+                backgroundColor: '#EFF6FF',
+                border: '1px solid #60A5FA',
+                color: '#1E40AF',
                 fontSize: '13.5px',
                 fontWeight: 700,
-                lineHeight: 1.25,
+                lineHeight: 1.3,
               }}
             >
-              {label}
+              {item}
             </div>
           ))}
         </div>

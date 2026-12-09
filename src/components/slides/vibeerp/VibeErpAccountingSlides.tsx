@@ -2,32 +2,32 @@ import React from 'react';
 import { SlideFrameLight, UseCaseSection } from '../SlidePrimitives';
 
 /**
- * VibeERP Slide 6: Ghi sổ nằm trong cùng giao dịch, lệch một đồng là không lưu được
+ * VibeERP Slide 6: Ghi sổ nằm trong cùng một lần lưu, lệch một đồng là không ghi được
  */
 export function VeSlide06AtomicLedger() {
   const checks = [
     {
       step: '01',
-      title: 'Kiểm tra cân đối Nợ — Có nghiêm ngặt',
-      detail: 'Phiếu kế toán kiểm tổng Nợ bằng tổng Có trước khi ghi; lệch 1 đồng hệ thống từ chối lưu.',
+      title: 'Tổng Nợ phải bằng tổng Có mới cho ghi sổ',
+      detail: 'Hệ thống kiểm tra cân đối Nợ — Có nghiêm ngặt ngay khi lưu; lệch một đồng lập tức từ chối ghi.',
       accent: '#1D4ED8',
     },
     {
       step: '02',
-      title: 'Tài khoản hạch toán & Kỳ đang mở',
-      detail: 'Chỉ chấp nhận tài khoản hạch toán chi tiết; ngày chứng từ phải nằm trong kỳ kế toán đang mở.',
+      title: 'Ngày chứng từ phải nằm trong kỳ đang mở',
+      detail: 'Chặn toàn bộ thao tác ghi sổ vào kỳ kế toán đã khóa, bảo vệ số liệu các kỳ trước.',
       accent: '#0284C7',
     },
     {
       step: '03',
-      title: 'Ghi sổ & Bỏ ghi sổ đồng bộ tuyệt đối',
-      detail: 'Ghi sổ sinh dòng sổ cái trong cùng DB transaction; lỗi giữa chừng rollback toàn bộ. Bỏ ghi sổ xóa đúng các dòng đó.',
+      title: 'Bỏ ghi sổ thì các dòng sổ cái đi theo',
+      detail: 'Ghi sổ nằm trong cùng một lần lưu: lỗi giữa đường cả chứng từ và sổ cùng quay lại; bỏ ghi sổ xóa đúng các dòng đó.',
       accent: '#0D9488',
     },
     {
       step: '04',
-      title: 'Hóa đơn mua bán hạch toán tự động',
-      detail: 'Hóa đơn mua/bán tự sinh bút toán vào thẳng công nợ, doanh thu hoặc chi phí và thuế GTGT.',
+      title: 'Hóa đơn mua bán vào thẳng công nợ, doanh thu, thuế',
+      detail: 'Hóa đơn tự động sinh bút toán đối ứng công nợ, doanh thu hoặc chi phí và thuế GTGT đồng bộ.',
       accent: '#EA580C',
     },
   ];
@@ -35,9 +35,9 @@ export function VeSlide06AtomicLedger() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Ghi sổ nằm trong cùng giao dịch, lệch một đồng là không lưu được"
-      subtitle="Đảm bảo toàn vẹn sổ cái tuyệt đối — Không thể lưu chứng từ thiếu dòng hoặc xóa tay dòng sổ cái"
-      footerRight="6 / 15"
+      title="Ghi sổ nằm trong cùng một lần lưu, lệch một đồng là không ghi được"
+      subtitle="Đảm bảo toàn vẹn sổ cái tuyệt đối — Không lưu chứng từ thiếu dòng, không sửa tay trực tiếp trên sổ cái"
+      footerRight="6 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
         {/* Left: Atomic Transaction Flow */}
@@ -100,7 +100,7 @@ export function VeSlide06AtomicLedger() {
                     textTransform: 'uppercase',
                   }}
                 >
-                  Cơ chế Giao dịch Nguyên tử (ACID)
+                  ĐẢM BẢO TOÀN VẸN TRONG 1 LẦN LƯU
                 </h2>
                 <p
                   style={{
@@ -111,23 +111,23 @@ export function VeSlide06AtomicLedger() {
                     fontWeight: 500,
                   }}
                 >
-                  Bảo vệ dữ liệu cho Kế toán trưởng
+                  Bảo vệ dữ liệu sổ cái cho Kế toán trưởng
                 </p>
 
                 <div className="mt-5 rounded-xl bg-slate-950 text-slate-100 p-4 font-mono text-[12px] space-y-2">
                   <div className="text-sky-400 font-bold">BEGIN TRANSACTION</div>
-                  <div className="text-slate-300">1. Assert(SUM(Nợ) == SUM(Có))</div>
-                  <div className="text-slate-300">2. Assert(Kỳ kế toán == ĐANG MỞ)</div>
+                  <div className="text-slate-300">1. Kiểm tra Tổng Nợ == Tổng Có</div>
+                  <div className="text-slate-300">2. Kiểm tra Ngày thuộc Kỳ đang mở</div>
                   <div className="text-slate-300">3. Lưu Chứng từ + Sinh Sổ cái</div>
                   <div className="text-emerald-400 font-bold">COMMIT · Hoặc ROLLBACK toàn bộ</div>
                 </div>
 
                 <div className="mt-5">
                   <UseCaseSection
-                    title="Nguyên tắc bảo vệ sổ cái"
+                    title="Giữ nguyên vết số liệu"
                     bullets={[
-                      'Không xóa được dòng sổ cái trực tiếp qua màn hình',
-                      'Muốn sửa chứng từ đã ghi sổ, bắt buộc thực hiện thao tác Bỏ ghi sổ',
+                      'Sổ cái không sửa tay trực tiếp trên màn hình',
+                      'Chỉ gỡ bút toán bằng thao tác Bỏ ghi sổ để giữ đầy đủ lịch sử',
                     ]}
                   />
                 </div>
@@ -213,7 +213,7 @@ export function VeSlide07AccountingRegimes() {
       brand="vibeerp"
       title="Chọn chế độ kế toán một lần, tài khoản và bút toán đi theo chế độ đó"
       subtitle="Cùng một hệ thống và bộ chứng từ — Tự động điều chỉnh tài khoản ngầm định theo thông tư đã chọn"
-      footerRight="7 / 15"
+      footerRight="7 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
         <div className="grid grid-cols-2 gap-6">
@@ -270,7 +270,7 @@ export function VeSlide07AccountingRegimes() {
         </div>
 
         <div className="text-center pt-3" style={{ fontSize: '15px', color: '#B43B24', fontWeight: 700 }}>
-          Thiết lập đúng chế độ ngay từ đầu — Loại bỏ việc phải chỉnh tay từng bút toán về sau.
+          Thiết lập đúng chế độ ngay từ đầu — Không phải sửa tay từng bút toán về sau.
         </div>
       </div>
     </SlideFrameLight>
@@ -278,7 +278,7 @@ export function VeSlide07AccountingRegimes() {
 }
 
 /**
- * VibeERP Slide 8: B01 và B02 tính thẳng từ sổ cái, không qua bảng tính trung gian
+ * VibeERP Slide 8: B01 và B02 lấy thẳng từ sổ cái, không qua bảng tính trung gian
  */
 export function VeSlide08FinancialReports() {
   const reports = [
@@ -292,9 +292,9 @@ export function VeSlide08FinancialReports() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="B01 và B02 tính thẳng từ sổ cái, không qua bảng tính trung gian"
-      subtitle="Đọc trực tiếp số dư & phát sinh trên sổ cái — Xuất PDF/Excel chuẩn mẫu, in mã vạch và QR"
-      footerRight="8 / 15"
+      title="B01 và B02 lấy thẳng từ sổ cái, không qua bảng tính trung gian"
+      subtitle="Đọc trực tiếp số dư & phát sinh trên sổ cái — Bộ thiết kế mẫu in kéo thả, xuất PDF/Excel, in mã vạch và QR"
+      footerRight="8 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
         {/* Left: Direct Ledger Reports Stack */}
@@ -330,7 +330,7 @@ export function VeSlide08FinancialReports() {
           ))}
         </div>
 
-        {/* Right: Report Designer & Printing Capabilities */}
+        {/* Right: Drag-Drop Print Designer & Export Capabilities */}
         <div className="col-span-5 h-full flex items-center">
           <div
             className="relative w-full rounded-2xl overflow-hidden"
@@ -361,7 +361,7 @@ export function VeSlide08FinancialReports() {
                     textTransform: 'uppercase',
                   }}
                 >
-                  THIẾT KẾ &amp; IN ẤN BÁO CÁO CHUẨN MẪU
+                  BỘ THIẾT KẾ MẪU IN KÉO THẢ CHUẨN MẪU
                 </h2>
                 <p
                   style={{
@@ -372,7 +372,7 @@ export function VeSlide08FinancialReports() {
                     fontWeight: 500,
                   }}
                 >
-                  Không còn cảnh xuất Excel rồi căn chỉnh lại tay
+                  Không còn cảnh xuất Excel rồi căn lại từng ô
                 </p>
 
                 <div className="mt-5">
@@ -380,15 +380,14 @@ export function VeSlide08FinancialReports() {
                     title="Kiểm soát số liệu tự động"
                     bullets={[
                       'Dòng kiểm tra B01: Tổng Tài sản − Tổng Nguồn vốn = 0 xác nhận hai bên khớp hoàn toàn',
-                      'Số liệu phản ánh tức thời ngay khi chứng từ được ghi sổ',
+                      'Số liệu phản ánh trực tiếp từ số dư và phát sinh sổ cái',
                     ]}
                   />
                   <UseCaseSection
-                    title="Động cơ báo cáo dạng Band"
+                    title="Thiết kế kéo thả & In ấn linh hoạt"
                     bullets={[
-                      'Thiết kế báo cáo và mẫu in chứng từ dạng band trực quan',
-                      'Xuất trực tiếp PDF và Excel giữ nguyên định dạng',
-                      'Font tiếng Việt nhúng sẵn, hỗ trợ in mã vạch và mã QR',
+                      'Bộ thiết kế mẫu in kéo thả trực quan, xuất PDF và Excel ngay',
+                      'Font tiếng Việt nhúng sẵn, hỗ trợ in mã vạch và mã QR chuẩn mẫu',
                     ]}
                   />
                 </div>
@@ -415,42 +414,41 @@ export function VeSlide08FinancialReports() {
 }
 
 /**
- * VibeERP Slide 9: Phân quyền xuống tới từng trường, từng nút bấm và từng dòng dữ liệu
+ * VibeERP Slide 9: Phân quyền xuống tới từng trường và từng nút bấm, không chỉ ẩn trên màn hình
  */
 export function VeSlide09RbacAudit() {
   const permissionLayers = [
-    { num: '01', name: 'Loại đối tượng', desc: 'Ai được phép truy cập phân hệ và loại dữ liệu nào' },
-    { num: '02', name: 'Chứng từ (Dòng)', desc: 'Lọc theo công ty / chi nhánh ngay trong câu truy vấn SQL' },
-    { num: '03', name: 'Từng trường (Field)', desc: 'Cho phép xem hoặc chặn sửa riêng từng cột nhạy cảm (vd: lương)' },
-    { num: '04', name: 'Hành động (Button)', desc: 'Phân quyền chi tiết từng nút bấm: tạo, sửa, ghi sổ, duyệt, in' },
-    { num: '05', name: 'Menu điều hướng', desc: 'Chỉ hiển thị đúng khu vực làm việc theo vai trò người dùng' },
+    { num: '01', name: 'Theo Chứng từ', desc: 'Lọc theo công ty hoặc chi nhánh ngay trong câu truy vấn dữ liệu' },
+    { num: '02', name: 'Theo Trường (Field)', desc: 'Cho phép xem hoặc chặn sửa riêng từng cột nhạy cảm như cột lương' },
+    { num: '03', name: 'Theo Nút bấm', desc: 'Kiểm soát chi tiết từng hành động: tạo, sửa, ghi sổ, duyệt, in' },
+    { num: '04', name: 'Theo Menu', desc: 'Chỉ hiển thị đúng phân hệ và khu vực làm việc theo vai trò' },
   ];
 
   const safeguards = [
     {
-      title: 'Nhật ký kiểm toán lưu chênh lệch (Diff Audit)',
-      desc: 'Mỗi lần chỉnh sửa lưu rõ giá trị trước — sau, người sửa và thời điểm thực hiện.',
+      title: 'Nhật ký kiểm toán lưu chênh lệch',
+      desc: 'Mỗi lần chỉnh sửa lưu rõ giá trị thay đổi, người thực hiện và thời điểm để đối chiếu.',
     },
     {
       title: 'Khóa sổ theo kỳ, chặn ghi lùi ngày',
       desc: 'Bảo vệ số liệu các kỳ đã chốt, ngăn thay đổi hoặc hạch toán lùi ngày trái phép.',
     },
     {
-      title: 'Áp dụng đồng nhất trên UI, API và Trợ lý AI',
-      desc: 'Không chỉ ẩn trên màn hình — mọi giới hạn được cưỡng chế tại tầng truy vấn dữ liệu.',
+      title: 'Áp dụng cho cả API & AI — Không đường vòng',
+      desc: 'Không chỉ ẩn trên màn hình; mọi giới hạn được cưỡng chế tại tầng truy vấn dữ liệu.',
     },
   ];
 
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Phân quyền xuống tới từng trường, từng nút bấm và từng dòng dữ liệu"
-      subtitle="Năm lớp phân quyền sâu kết hợp lọc dữ liệu tại tầng truy vấn, nhật ký kiểm toán và khóa sổ theo kỳ"
-      footerRight="9 / 15"
+      title="Phân quyền xuống tới từng trường và từng nút bấm, không chỉ ẩn trên màn hình"
+      subtitle="Kiểm soát sâu theo chứng từ, trường, nút và menu — Lọc chi nhánh ngay trong truy vấn, áp cả API & AI"
+      footerRight="9 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
-        {/* Top: 5 Permission Layers */}
-        <div className="grid grid-cols-5 gap-3.5">
+        {/* Top: 4 Permission Layers */}
+        <div className="grid grid-cols-4 gap-4">
           {permissionLayers.map((layer) => (
             <div
               key={layer.num}
@@ -465,13 +463,13 @@ export function VeSlide09RbacAudit() {
                 style={{ background: 'linear-gradient(90deg, #1E3A8A 0%, #0284C7 100%)' }}
               >
                 <span className="font-mono text-sm font-extrabold">{layer.num}</span>
-                <span className="text-xs font-bold opacity-90">Lớp quyền</span>
+                <span className="text-xs font-bold opacity-90">Phân quyền</span>
               </div>
               <div className="p-4 flex-1 flex flex-col justify-between">
-                <div style={{ fontSize: '15.5px', fontWeight: 800, color: '#0F172A', lineHeight: 1.25 }}>
+                <div style={{ fontSize: '16.5px', fontWeight: 800, color: '#0F172A', lineHeight: 1.25 }}>
                   {layer.name}
                 </div>
-                <p style={{ fontSize: '13px', color: '#475569', marginTop: '8px', lineHeight: 1.4 }}>
+                <p style={{ fontSize: '13.5px', color: '#475569', marginTop: '8px', lineHeight: 1.42 }}>
                   {layer.desc}
                 </p>
               </div>
@@ -518,134 +516,6 @@ export function VeSlide09RbacAudit() {
           <span aria-hidden="true">·</span>
           <span>
             <strong>Kiểm toán viên:</strong> toàn quyền chỉ đọc
-          </span>
-        </div>
-      </div>
-    </SlideFrameLight>
-  );
-}
-
-/**
- * VibeERP Slide 10: Module kế toán Việt Nam dựng bằng khai báo, không sửa lõi
- */
-export function VeSlide10ModularVnAccounting() {
-  const pillars = [
-    {
-      num: '01',
-      title: 'Đóng gói trọn bộ trong 1 thư mục module',
-      badge: '33 Đối tượng · 9 Báo cáo',
-      badgeColor: '#1D4ED8',
-      ribbon: 'linear-gradient(135deg, #2563EB 0%, #1E3A8A 100%)',
-      border: '#3B82F6',
-      desc: 'Toàn bộ nghiệp vụ Kế toán Việt Nam phức tạp nhất được khai báo độc lập mà không can thiệp mã nguồn lõi.',
-    },
-    {
-      num: '02',
-      title: 'Kết nối lõi qua 3 điểm nối chuẩn hóa',
-      badge: 'Manifest · Hook · Report Provider',
-      badgeColor: '#0D9488',
-      ribbon: 'linear-gradient(135deg, #0D9488 0%, #22C55E 100%)',
-      border: '#4ADE80',
-      desc: 'Giao tiếp với nền tảng qua tệp manifest khai báo, các điểm hook sự kiện nghiệp vụ và provider cung cấp báo cáo.',
-    },
-    {
-      num: '03',
-      title: 'Đã kiểm chứng trên 2 module độc lập',
-      badge: 'Bật / Tắt theo từng khách hàng',
-      badgeColor: '#EA580C',
-      ribbon: 'linear-gradient(135deg, #F59E0B 0%, #EA580C 100%)',
-      border: '#FB923C',
-      desc: 'Module sổ cái mẫu thứ hai xây dựng bằng đúng cơ chế tương tự; doanh nghiệp chỉ bật đúng các phân hệ cần dùng.',
-    },
-  ];
-
-  return (
-    <SlideFrameLight
-      brand="vibeerp"
-      title="Module kế toán Việt Nam dựng bằng khai báo, không sửa lõi"
-      subtitle="Kiểm chứng kiến trúc mở rộng: Phân hệ nặng nhất dựng được bằng khai báo thì nghiệp vụ riêng sẽ nhẹ hơn nhiều"
-      footerRight="10 / 15"
-    >
-      <div className="flex flex-col justify-between h-full py-2">
-        <div className="grid grid-cols-3 gap-6">
-          {pillars.map((p) => (
-            <div
-              key={p.num}
-              className="relative rounded-2xl bg-white overflow-hidden flex flex-col justify-between"
-              style={{
-                border: `1px solid ${p.border}`,
-                boxShadow: '0 6px 18px rgba(15, 23, 42, 0.05)',
-                minHeight: '320px',
-              }}
-            >
-              <div
-                className="absolute top-0 left-0"
-                style={{
-                  width: '66px',
-                  height: '56px',
-                  background: p.ribbon,
-                  clipPath: 'polygon(0 0, 100% 0, 0 100%)',
-                }}
-              />
-              <span
-                className="absolute top-2 left-2.5 tabular-nums text-white"
-                style={{ fontSize: '18px', fontWeight: 800, lineHeight: 1 }}
-              >
-                {p.num}
-              </span>
-
-              <div className="px-6 pt-6 pb-6 flex-1 flex flex-col justify-between">
-                <div>
-                  <h3
-                    className="pl-10"
-                    style={{
-                      fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
-                      fontSize: '18.5px',
-                      fontWeight: 800,
-                      color: '#0F172A',
-                      lineHeight: 1.3,
-                    }}
-                  >
-                    {p.title}
-                  </h3>
-
-                  <div
-                    className="mt-4 rounded-lg py-2 px-3 text-center"
-                    style={{
-                      backgroundColor: '#F1F5F9',
-                      color: p.badgeColor,
-                      fontSize: '13.5px',
-                      fontWeight: 700,
-                    }}
-                  >
-                    {p.badge}
-                  </div>
-
-                  <p style={{ fontSize: '14.5px', color: '#334155', marginTop: '16px', lineHeight: 1.5 }}>
-                    {p.desc}
-                  </p>
-                </div>
-              </div>
-
-              <div style={{ height: '7px', background: p.ribbon }} />
-            </div>
-          ))}
-        </div>
-
-        {/* Architecture Flow Footer */}
-        <div
-          className="rounded-2xl px-8 py-4 flex items-center justify-between gap-4"
-          style={{ backgroundColor: '#0F172A', color: '#E2E8F0' }}
-        >
-          <div className="font-mono text-sm">
-            <span className="text-sky-400 font-bold">VibeERP Core</span>
-            <span className="mx-3 text-slate-500">←→</span>
-            <span className="text-emerald-400">manifest + hook + report provider</span>
-            <span className="mx-3 text-slate-500">←→</span>
-            <span className="text-amber-300 font-bold">modules/vn-accounting (33 ĐT · 9 BC)</span>
-          </div>
-          <span className="text-xs text-slate-400 shrink-0">
-            Kiểm chứng nội bộ · Không sửa mã nguồn lõi
           </span>
         </div>
       </div>
