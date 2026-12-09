@@ -82,7 +82,7 @@ export function IndexPage() {
           </div>
         </section>
 
-        {/* Compact 5-Column Product Cards Grid */}
+        {/* 3-Column Product Cards Grid */}
         <section aria-label="Danh sách sản phẩm và bộ tài liệu">
           <div className="flex items-center justify-between mb-4 text-xs text-slate-400 tabular-nums">
             <span>
@@ -91,7 +91,7 @@ export function IndexPage() {
             <span>Bấm vào loại tài liệu để mở mã QR &amp; chia sẻ</span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredProducts.map((product) => {
               const CoverComp = product.coverComponent;
               const primaryDoc = product.documents[0];
@@ -115,33 +115,28 @@ export function IndexPage() {
                     </div>
                   </button>
 
-                  {/* Compact Card Content */}
-                  <div className="p-3.5 flex-1 flex flex-col justify-between gap-3">
+                  {/* Card Content */}
+                  <div className="p-4 flex-1 flex flex-col justify-between gap-3.5">
                     <div>
-                      <div className="flex items-center justify-between gap-2 text-[11px] text-slate-400 tabular-nums">
-                        <span
-                          className="text-sky-400 font-medium truncate"
-                          title={product.publisher}
-                        >
-                          {product.publisher}
-                        </span>
-                        <span className="shrink-0">{product.documents.length} tài liệu</span>
-                      </div>
-
                       <button
                         type="button"
                         onClick={() => setSelectedDoc(primaryDoc)}
-                        className="mt-1.5 text-left block w-full cursor-pointer group focus-visible:outline-none focus-visible:text-sky-300"
+                        className="text-left block w-full cursor-pointer group focus-visible:outline-none focus-visible:text-sky-300"
                       >
-                        <h2
-                          className="text-sm font-bold text-white group-hover:text-sky-300 transition-colors leading-snug"
-                          style={{
-                            fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
-                          }}
-                        >
-                          {product.name}
-                        </h2>
-                        <p className="mt-0.5 text-[11.5px] font-medium text-slate-300 line-clamp-1">
+                        <div className="flex items-baseline justify-between gap-2">
+                          <h2
+                            className="text-sm font-bold text-white group-hover:text-sky-300 transition-colors leading-snug truncate"
+                            style={{
+                              fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
+                            }}
+                          >
+                            {product.name}
+                          </h2>
+                          <span className="text-[11px] text-slate-400 tabular-nums shrink-0">
+                            {product.documents.length} tài liệu
+                          </span>
+                        </div>
+                        <p className="mt-1 text-[11.5px] font-medium text-slate-300 line-clamp-1">
                           {product.tagline}
                         </p>
                       </button>
