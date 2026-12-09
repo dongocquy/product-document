@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const WP_FOOTER = 'Công ty TNHH Công nghệ DSOFT · DOmniGuard Whitepaper v0.15.1 · Bảo vệ máy chủ Linux trong thời đại AI agent';
+const WP_FOOTER = 'Công ty TNHH Công nghệ DSoft · DOmniGuard Whitepaper v0.15.1 · Bảo vệ máy chủ Linux trong thời đại AI agent';
 
 /**
  * Whitepaper Slide 1: Cover
@@ -13,7 +13,7 @@ export function DgWp01Cover() {
       <div className="flex flex-col items-center justify-center text-center px-14 -mt-4">
         <div className="mb-6 flex flex-col items-center">
           <span style={{ fontSize: '17px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Whitepaper Kỹ thuật · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSOFT
+            Whitepaper Kỹ thuật · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSoft
           </span>
           <div style={{ width: '350px', height: '1px', background: 'linear-gradient(90deg, transparent, #38BDF8, transparent)', marginTop: '10px', opacity: 0.75 }} />
         </div>
@@ -424,7 +424,7 @@ export function DgWp10Conclusion() {
     <SlideFrameDark brand="dsoft">
       <div className="px-14 py-6 flex flex-col justify-center h-full">
         <span style={{ fontSize: '15px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-          8. Kết luận · Công ty TNHH Công nghệ DSOFT
+          8. Kết luận · Công ty TNHH Công nghệ DSoft
         </span>
         <h1 className="mt-2" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '40px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.18, maxWidth: '960px' }}>
           Giữ binary nhỏ, giữ dữ liệu tại chỗ và giữ con người ở vị trí quyết định cuối cùng

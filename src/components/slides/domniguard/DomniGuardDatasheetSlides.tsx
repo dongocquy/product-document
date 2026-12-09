@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const DS_FOOTER = 'Công ty TNHH Công nghệ DSOFT · DOmniGuard v0.15.1 · Bảng thông số kỹ thuật (Product Datasheet)';
+const DS_FOOTER = 'Công ty TNHH Công nghệ DSoft · DOmniGuard v0.15.1 · Bảng thông số kỹ thuật (Product Datasheet)';
 
 /**
  * Datasheet Slide 1: Cover
@@ -13,7 +13,7 @@ export function DgDs01Cover() {
       <div className="flex flex-col items-center justify-center text-center px-12 -mt-6">
         <div className="mb-7 flex flex-col items-center">
           <span style={{ fontSize: '18px', fontWeight: 600, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Product Datasheet · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSOFT
+            Product Datasheet · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSoft
           </span>
           <div style={{ width: '340px', height: '1px', background: 'linear-gradient(90deg, transparent, #38BDF8, transparent)', marginTop: '10px', opacity: 0.75 }} />
         </div>
@@ -52,7 +52,7 @@ export function DgDs02IdentityAndPlatforms() {
     ['Tên / Viết tắt', 'DOmniGuard (DOG) · bí danh lệnh dog → domniguard'],
     ['Loại & Phiên bản', 'Daemon bảo mật Linux có lớp điều khiển cho AI · v0.15.1'],
     ['Ngôn ngữ & Binary', 'Go 1.27 · ~17 MB biên dịch tĩnh (CGO_ENABLED=0), 0 runtime phụ'],
-    ['Lưu trữ & Giấy phép', 'SQLite WAL một file trên đĩa · Giấy phép độc quyền (DSOFT)'],
+    ['Lưu trữ & Giấy phép', 'SQLite WAL một file trên đĩa · Giấy phép độc quyền (DSoft)'],
   ];
 
   const platRows = [

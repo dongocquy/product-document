@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const BROCHURE_FOOTER = 'VibeERP · Product Brochure · Phần mềm quản trị doanh nghiệp dựng theo quy trình riêng';
+const BROCHURE_FOOTER = 'Công ty TNHH Công nghệ DSoft · VibeERP · Product Brochure · Phần mềm quản trị doanh nghiệp dựng theo quy trình riêng';
 
 /**
  * Brochure Slide 1: Cover
@@ -443,6 +443,7 @@ export function VeBrochure05Contact() {
             }}
           >
             {[
+              ['Đơn vị phát triển', 'Công ty TNHH Công nghệ DSoft'],
               ['Cổng dùng thử', 'platform.vibeerp.com'],
               ['Người liên hệ', '............................................................'],
               ['Điện thoại', '............................................................'],

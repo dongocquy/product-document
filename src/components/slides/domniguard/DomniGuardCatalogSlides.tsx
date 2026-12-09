@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const CAT_FOOTER = 'Công ty TNHH Công nghệ DSOFT · DOmniGuard v0.15.1 · Danh mục năng lực sản phẩm (Catalog)';
+const CAT_FOOTER = 'Công ty TNHH Công nghệ DSoft · DOmniGuard v0.15.1 · Danh mục năng lực sản phẩm (Catalog)';
 
 /**
  * Catalog Slide 1: Cover
@@ -13,7 +13,7 @@ export function DgCat01Cover() {
       <div className="flex flex-col items-center justify-center text-center px-12 -mt-6">
         <div className="mb-7 flex flex-col items-center">
           <span style={{ fontSize: '18px', fontWeight: 600, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Product Catalog · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSOFT
+            Product Catalog · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSoft
           </span>
           <div style={{ width: '340px', height: '1px', background: 'linear-gradient(90deg, transparent, #38BDF8, transparent)', marginTop: '10px', opacity: 0.75 }} />
         </div>

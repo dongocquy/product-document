@@ -1,7 +1,7 @@
 import React from 'react';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const DATASHEET_FOOTER = 'AloGolf · Bảng thông số kỹ thuật (Product Datasheet v1.0) · IT, Bảo mật & Vận hành';
+const DATASHEET_FOOTER = 'Công ty TNHH Công nghệ DSoft · AloGolf · Bảng thông số kỹ thuật (Product Datasheet v1.0) · IT, Bảo mật & Vận hành';
 
 /**
  * Datasheet Slide 1: Cover

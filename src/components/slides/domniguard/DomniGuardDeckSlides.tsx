@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const DECK_FOOTER = 'Công ty TNHH Công nghệ DSOFT · DOmniGuard v0.15.1 · Bộ slide giới thiệu sản phẩm';
+const DECK_FOOTER = 'Công ty TNHH Công nghệ DSoft · DOmniGuard v0.15.1 · Bộ slide giới thiệu sản phẩm';
 
 /**
  * Slide 1: Cover
@@ -13,7 +13,7 @@ export function DgDeck01Cover() {
       <div className="flex flex-col items-center justify-center text-center px-12 -mt-6">
         <div className="mb-7 flex flex-col items-center">
           <span style={{ fontSize: '18px', fontWeight: 600, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Bộ slide giới thiệu sản phẩm · Phiên bản 0.15.1 · DSOFT
+            Bộ slide giới thiệu sản phẩm · Phiên bản 0.15.1 · DSoft
           </span>
           <div style={{ width: '340px', height: '1px', background: 'linear-gradient(90deg, transparent, #38BDF8, transparent)', marginTop: '10px', opacity: 0.75 }} />
         </div>
@@ -705,7 +705,7 @@ export function DgDeck14Pilot() {
     <SlideFrameDark brand="dsoft">
       <div className="px-14 py-4 flex flex-col justify-center h-full">
         <span style={{ fontSize: '15px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-          Đề xuất chạy thử 2 tuần · Công ty TNHH Công nghệ DSOFT
+          Đề xuất chạy thử 2 tuần · Công ty TNHH Công nghệ DSoft
         </span>
         <h1 className="mt-2" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '42px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.15 }}>
           Chạy thử một fleet nhỏ trong hai tuần trước khi mở rộng

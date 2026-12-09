@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const WP_FOOTER = 'VibeERP · Sách trắng (Whitepaper v1.0) · Cách tiếp cận Metadata cho doanh nghiệp Việt Nam 2026–2028';
+const WP_FOOTER = 'Công ty TNHH Công nghệ DSoft · VibeERP · Sách trắng (Whitepaper v1.0) · Cách tiếp cận Metadata cho doanh nghiệp Việt Nam 2026–2028';
 
 /**
  * Whitepaper Slide 1: Cover

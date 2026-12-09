@@ -1,7 +1,7 @@
 import React from 'react';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const BROCHURE_FOOTER = 'AloGolf · Product Brochure · Tài liệu giới thiệu tóm tắt';
+const BROCHURE_FOOTER = 'Công ty TNHH Công nghệ DSoft · AloGolf · Product Brochure · Tài liệu giới thiệu tóm tắt';
 
 /**
  * Brochure Slide 1: Cover
@@ -375,7 +375,10 @@ export function AgBrochure05Contact() {
 
       <div className="pt-4 border-t border-white/25 text-center space-y-1">
         <div style={{ fontSize: '17px', fontWeight: 800, letterSpacing: '0.06em' }}>AloGolf</div>
-        <div style={{ fontSize: '13px', color: '#E2F1F5' }}>
+        <div style={{ fontSize: '13.5px', fontWeight: 700, color: '#FFFFFF' }}>
+          Công ty TNHH Công nghệ DSoft
+        </div>
+        <div style={{ fontSize: '12.5px', color: '#E2F1F5' }}>
           Báo giá theo quy mô sân và số xe gắn thiết bị
         </div>
       </div>
@@ -434,8 +437,9 @@ export function AgBrochure05Contact() {
           }}
         />
 
-        <div className="space-y-4">
+        <div className="space-y-3">
           {[
+            { label: 'Đơn vị phát triển', value: 'Công ty TNHH Công nghệ DSoft' },
             { label: 'Người liên hệ', value: 'Đại diện kinh doanh & triển khai AloGolf' },
             { label: 'Điện thoại / Zalo', value: 'Cung cấp theo đầu mối phụ trách khu vực' },
             { label: 'Email tiếp nhận', value: 'Nhận khảo sát sơ bộ & lịch demo trực tiếp tại sân' },

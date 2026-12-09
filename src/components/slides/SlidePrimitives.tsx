@@ -64,7 +64,7 @@ export function LancsLogo({ variant = 'light', compact = false }: LancsLogoProps
 }
 
 /**
- * Geometric monogram and wordmark for Công ty TNHH Công nghệ DSOFT.
+ * Geometric monogram and wordmark for Công ty TNHH Công nghệ DSoft.
  */
 export function DsoftLogo({ variant = 'light', compact = false }: LancsLogoProps) {
   const uid = React.useId();
@@ -80,7 +80,7 @@ export function DsoftLogo({ variant = 'light', compact = false }: LancsLogoProps
         viewBox="0 0 88 68"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        aria-label="DSOFT"
+        aria-label="DSoft"
       >
         <defs>
           <linearGradient id={`${uid}-shield`} x1="16" y1="8" x2="72" y2="62" gradientUnits="userSpaceOnUse">
@@ -116,7 +116,7 @@ export function DsoftLogo({ variant = 'light', compact = false }: LancsLogoProps
           fontWeight: 800,
         }}
       >
-        DSOFT
+        DSoft
       </span>
     </div>
   );
@@ -256,12 +256,12 @@ export function SlideFrameLight({
   const resolvedFooterLeft =
     footerLeft ??
     (brand === 'dsoft'
-      ? 'Công ty TNHH Công nghệ DSOFT · DOmniGuard · Tài liệu Giải pháp Kỹ thuật'
+      ? 'Công ty TNHH Công nghệ DSoft · DOmniGuard · Tài liệu Giải pháp Kỹ thuật'
       : brand === 'vibeerp'
-        ? 'VibeERP · Bộ slide giới thiệu sản phẩm'
+        ? 'Công ty TNHH Công nghệ DSoft · VibeERP · Bộ slide giới thiệu sản phẩm'
         : brand === 'alogolf'
-          ? 'AloGolf · Bộ slide giới thiệu sản phẩm'
-          : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
+          ? 'Công ty TNHH Công nghệ DSoft · AloGolf · Bộ slide giới thiệu sản phẩm'
+          : 'Công ty TNHH Công nghệ DSoft · Tài liệu Giải pháp Kỹ thuật');
 
   return (
     <div
@@ -363,12 +363,12 @@ export function SlideFrameDark({
 }: SlideFrameDarkProps) {
   const companyName =
     brand === 'dsoft'
-      ? 'Công ty TNHH Công nghệ DSOFT'
+      ? 'Công ty TNHH Công nghệ DSoft'
       : brand === 'vibeerp'
-        ? 'VibeERP · Nền tảng Quản trị Doanh nghiệp'
+        ? 'Công ty TNHH Công nghệ DSoft · VibeERP'
         : brand === 'alogolf'
-          ? 'AloGolf · Hệ thống Điều hành Sân Golf'
-          : 'Công ty CP Công nghệ mạng Lancs Việt Nam';
+          ? 'Công ty TNHH Công nghệ DSoft · AloGolf'
+          : 'Công ty TNHH Công nghệ DSoft';
 
   return (
     <div

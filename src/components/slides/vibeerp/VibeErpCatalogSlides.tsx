@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const CAT_FOOTER = 'VibeERP · Danh mục sản phẩm và module (Product Catalog) · 87 đối tượng & 28 báo cáo';
+const CAT_FOOTER = 'Công ty TNHH Công nghệ DSoft · VibeERP · Danh mục sản phẩm và module (Product Catalog) · 87 đối tượng & 28 báo cáo';
 
 /**
  * Catalog Slide 1: Cover

@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const BROCHURE_FOOTER = 'Công ty TNHH Công nghệ DSOFT · DOmniGuard v0.15.1 · Product Brochure';
+const BROCHURE_FOOTER = 'Công ty TNHH Công nghệ DSoft · DOmniGuard v0.15.1 · Product Brochure';
 
 /**
  * Brochure Slide 1: Cover
@@ -13,7 +13,7 @@ export function DgBrochure01Cover() {
       <div className="flex flex-col items-center justify-center text-center px-12 -mt-6">
         <div className="mb-7 flex flex-col items-center">
           <span style={{ fontSize: '18px', fontWeight: 600, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Product Brochure · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSOFT
+            Product Brochure · Phiên bản 0.15.1 · Công ty TNHH Công nghệ DSoft
           </span>
           <div style={{ width: '340px', height: '1px', background: 'linear-gradient(90deg, transparent, #38BDF8, transparent)', marginTop: '10px', opacity: 0.75 }} />
         </div>
@@ -208,7 +208,7 @@ export function DgBrochure04FitCheck() {
 }
 
 /**
- * Brochure Slide 5: Triển khai & Liên hệ DSOFT
+ * Brochure Slide 5: Triển khai & Liên hệ DSoft
  */
 export function DgBrochure05DeployAndContact() {
   return (
@@ -216,7 +216,7 @@ export function DgBrochure05DeployAndContact() {
       <div className="px-14 py-4 grid grid-cols-12 gap-9 items-center h-full">
         <div className="col-span-7">
           <span style={{ fontSize: '14.5px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Triển khai tức thì · Công ty TNHH Công nghệ DSOFT
+            Triển khai tức thì · Công ty TNHH Công nghệ DSoft
           </span>
           <h1 className="mt-2" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '40px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.16 }}>
             Cài đặt bằng 2 dòng lệnh — Nâng cấp không mất cấu hình
@@ -236,10 +236,10 @@ export function DgBrochure05DeployAndContact() {
         <div className="col-span-5">
           <div className="rounded-2xl p-6 space-y-3.5" style={{ backgroundColor: 'rgba(13, 25, 50, 0.86)', border: '1px solid rgba(56, 189, 248, 0.45)', borderTop: '6px solid #1AE5BE' }}>
             <div style={{ fontSize: '13.5px', fontWeight: 800, color: '#56E0C4', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
-              Thông tin liên hệ · DSOFT
+              Thông tin liên hệ · DSoft
             </div>
             {[
-              ['Đơn vị phát triển', 'Công ty TNHH Công nghệ DSOFT'],
+              ['Đơn vị phát triển', 'Công ty TNHH Công nghệ DSoft'],
               ['Sản phẩm', 'DOmniGuard (v0.15.1)'],
               ['Người liên hệ', '............................................'],
               ['Điện thoại', '............................................'],
@@ -271,5 +271,5 @@ export const DOMNIGUARD_BROCHURE_SLIDES: SlideDefinition[] = [
   { pageNumber: 2, section: 'overview', sectionLabel: 'Năng lực', shortTitle: '6 nhóm năng lực cốt lõi', theme: 'light', component: DgBrochure02SixCapabilities },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Số liệu', shortTitle: '8 con số kiểm chứng từ mã nguồn', theme: 'light', component: DgBrochure03Numbers },
   { pageNumber: 4, section: 'security', sectionLabel: 'Đánh giá', shortTitle: 'Ai dùng phù hợp & Ngoài phạm vi', theme: 'light', component: DgBrochure04FitCheck },
-  { pageNumber: 5, section: 'results', sectionLabel: 'Triển khai', shortTitle: 'Cài đặt 2 lệnh & Liên hệ DSOFT', theme: 'dark', component: DgBrochure05DeployAndContact },
+  { pageNumber: 5, section: 'results', sectionLabel: 'Triển khai', shortTitle: 'Cài đặt 2 lệnh & Liên hệ DSoft', theme: 'dark', component: DgBrochure05DeployAndContact },
 ];

@@ -640,7 +640,7 @@ function DocumentViewerPage({
       {productGroup && productGroup.documents.length > 1 && (
         <div className="no-print bg-slate-950/90 border-b border-slate-800/90 px-6 py-2 flex items-center gap-2 overflow-x-auto">
           <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide shrink-0 mr-1">
-            {productGroup.name}:
+            {productGroup.publisher} · {productGroup.name}:
           </span>
           {productGroup.documents.map((sib) => {
             const isCurrent = sib.slug === doc.slug;
@@ -709,7 +709,7 @@ export default function App() {
 
   useEffect(() => {
     if (isIndexPage) {
-      document.title = 'Thư viện Tài liệu Giải pháp';
+      document.title = 'Công ty TNHH Công nghệ DSoft — Thư viện Tài liệu Giải pháp';
     }
   }, [isIndexPage]);
 
@@ -815,7 +815,8 @@ export default function App() {
             className="text-base font-bold tracking-tight text-white whitespace-nowrap shrink-0"
             style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif' }}
           >
-            {activeDoc ? activeDoc.publisherShort : 'Thư viện Tài liệu'}
+            <span className="hidden sm:inline">Công ty TNHH Công nghệ DSoft</span>
+            <span className="sm:hidden">DSoft</span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">

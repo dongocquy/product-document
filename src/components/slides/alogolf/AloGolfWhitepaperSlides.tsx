@@ -1,7 +1,7 @@
 import React from 'react';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const WP_FOOTER = 'AloGolf · Sách trắng (Whitepaper v1.0) · Quản trị nhịp chơi tại sân golf Việt Nam';
+const WP_FOOTER = 'Công ty TNHH Công nghệ DSoft · AloGolf · Sách trắng (Whitepaper v1.0) · Quản trị nhịp chơi tại sân golf Việt Nam';
 
 /**
  * Whitepaper Slide 1: Cover & Tóm tắt điều hành

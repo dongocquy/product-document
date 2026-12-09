@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const PROP_FOOTER = 'Công ty TNHH Công nghệ DSOFT · Đề xuất triển khai DOmniGuard (Solution Proposal)';
+const PROP_FOOTER = 'Công ty TNHH Công nghệ DSoft · Đề xuất triển khai DOmniGuard (Solution Proposal)';
 
 /**
  * Proposal Slide 1: Cover
@@ -13,7 +13,7 @@ export function DgProp01Cover() {
       <div className="px-16 py-6 grid grid-cols-12 gap-10 items-center h-full">
         <div className="col-span-7">
           <span style={{ fontSize: '16px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Solution Proposal · Công ty TNHH Công nghệ DSOFT
+            Solution Proposal · Công ty TNHH Công nghệ DSoft
           </span>
           <h1 className="mt-3" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '52px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.12 }}>
             Đề xuất Triển khai DOmniGuard
@@ -29,7 +29,7 @@ export function DgProp01Cover() {
               Các mục [cần điền] thống nhất trước khi ký
             </div>
             {[
-              ['Đơn vị cung cấp', 'Công ty TNHH Công nghệ DSOFT'],
+              ['Đơn vị cung cấp', 'Công ty TNHH Công nghệ DSoft'],
               ['Phiên bản sản phẩm', 'DOmniGuard v0.15.1'],
               ['Quy mô máy chủ', '[cần điền] prod · [cần điền] staging'],
               ['Thời lượng triển khai', '4 giai đoạn trong [cần điền] tuần'],
@@ -300,7 +300,7 @@ export function DgProp06DeliverablesAndCost() {
     <SlideFrameLight
       brand="dsoft"
       title="6. Sáu sản phẩm bàn giao & 7. Cấu trúc mô hình chi phí"
-      subtitle="Giấy phép hiện tại của DOmniGuard là độc quyền (DSOFT); đơn giá [cần điền] thống nhất theo quy mô thực tế"
+      subtitle="Giấy phép hiện tại của DOmniGuard là độc quyền (DSoft); đơn giá [cần điền] thống nhất theo quy mô thực tế"
       footerLeft={PROP_FOOTER}
       footerRight="6 / 10"
     >
@@ -474,7 +474,7 @@ export function DgProp09Raci() {
         <div className="grid grid-cols-12 px-5 py-2.5 text-white font-bold text-[13px]" style={{ background: 'linear-gradient(90deg, #1E3A8A 0%, #0D9488 100%)' }}>
           <div className="col-span-8">Hạng mục công việc</div>
           <div className="col-span-2 text-center">Khách hàng</div>
-          <div className="col-span-2 text-center">DSOFT</div>
+          <div className="col-span-2 text-center">DSoft</div>
         </div>
         <div className="divide-y divide-slate-200">
           {rows.map(([task, c, v], i) => (
@@ -507,7 +507,7 @@ export function DgProp10RisksAndAssumptions() {
     <SlideFrameDark brand="dsoft">
       <div className="px-14 py-4 flex flex-col justify-center h-full">
         <span style={{ fontSize: '14.5px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-          11. Quản trị rủi ro &amp; 12. Nguyên tắc hợp đồng · DSOFT
+          11. Quản trị rủi ro &amp; 12. Nguyên tắc hợp đồng · DSoft
         </span>
         <h1 className="mt-1.5" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '36px', fontWeight: 800, color: '#FFFFFF' }}>
           Sáu rủi ro thực tế và phương án kiểm soát
@@ -528,7 +528,7 @@ export function DgProp10RisksAndAssumptions() {
         <div className="mt-5 rounded-xl p-4" style={{ backgroundColor: 'rgba(13, 25, 50, 0.88)', border: '1px solid rgba(56, 189, 248, 0.4)' }}>
           <span className="text-xs font-extrabold text-emerald-400 uppercase">12. Giả định &amp; Phụ lục phạm vi: </span>
           <span className="text-xs text-slate-200 leading-relaxed">
-            Khách cấp quyền truy cập, mở đường mạng và cử người phối hợp đúng mốc. Đơn vị cung cấp (DSOFT) triển khai đúng phạm vi và đào tạo đủ để tự vận hành. Mọi phát sinh đều lập phụ lục riêng.
+            Khách cấp quyền truy cập, mở đường mạng và cử người phối hợp đúng mốc. Đơn vị cung cấp (DSoft) triển khai đúng phạm vi và đào tạo đủ để tự vận hành. Mọi phát sinh đều lập phụ lục riêng.
           </span>
         </div>
       </div>

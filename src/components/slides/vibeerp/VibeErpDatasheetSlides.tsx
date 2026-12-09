@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const DS_FOOTER = 'VibeERP · Bảng thông số kỹ thuật (Product Datasheet v1.0) · IT, Bảo mật & Vận hành';
+const DS_FOOTER = 'Công ty TNHH Công nghệ DSoft · VibeERP · Bảng thông số kỹ thuật (Product Datasheet v1.0) · IT, Bảo mật & Vận hành';
 
 /**
  * Datasheet Slide 1: Cover

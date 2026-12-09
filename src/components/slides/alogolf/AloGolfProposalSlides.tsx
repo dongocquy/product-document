@@ -1,7 +1,7 @@
 import React from 'react';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const PROPOSAL_FOOTER = 'AloGolf · Đề xuất Giải pháp (Solution Proposal) · Hiệu lực báo giá: 30 ngày';
+const PROPOSAL_FOOTER = 'Công ty TNHH Công nghệ DSoft · AloGolf · Đề xuất Giải pháp (Solution Proposal) · Hiệu lực báo giá: 30 ngày';
 
 /**
  * Proposal Slide 1: Cover
@@ -66,10 +66,10 @@ export function AgProposal01Cover() {
 
         <div className="mt-10 grid grid-cols-4 gap-5 w-full max-w-4xl">
           {[
+            ['Đơn vị cung cấp', 'Công ty TNHH Công nghệ DSoft'],
             ['Khách hàng', 'Điền sau khảo sát sân'],
-            ['Hiệu lực báo giá', '30 ngày kể từ ngày lập'],
             ['Lộ trình chuẩn', '4 giai đoạn · 10 tuần'],
-            ['Chạy song song', '2 tuần cuối đối soát'],
+            ['Hiệu lực báo giá', '30 ngày kể từ ngày lập'],
           ].map(([k, v]) => (
             <div
               key={k}

@@ -37,7 +37,7 @@ export function IndexPage() {
         <section className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-slate-800/90 pb-7">
           <div className="max-w-2xl">
             <p className="text-xs font-medium text-sky-400 tracking-wide">
-              Cổng Tài liệu Giải pháp Kỹ thuật
+              Công ty TNHH Công nghệ DSoft · Cổng Tài liệu Giải pháp Kỹ thuật
             </p>
             <h1
               className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-white"
@@ -119,8 +119,11 @@ export function IndexPage() {
                   <div className="p-3.5 flex-1 flex flex-col justify-between gap-3">
                     <div>
                       <div className="flex items-center justify-between gap-2 text-[11px] text-slate-400 tabular-nums">
-                        <span className="text-sky-400 font-medium truncate">
-                          {product.publisherShort}
+                        <span
+                          className="text-sky-400 font-medium truncate"
+                          title={product.publisher}
+                        >
+                          {product.publisher}
                         </span>
                         <span className="shrink-0">{product.documents.length} tài liệu</span>
                       </div>

@@ -2,7 +2,7 @@ import React from 'react';
 import { SlideDefinition } from '../allSlides';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const PROP_FOOTER = 'VibeERP · Đề xuất giải pháp triển khai (Solution Proposal) · Hiệu lực báo giá 30 ngày';
+const PROP_FOOTER = 'Công ty TNHH Công nghệ DSoft · VibeERP · Đề xuất giải pháp triển khai (Solution Proposal) · Hiệu lực báo giá 30 ngày';
 
 /**
  * Proposal Slide 1: Cover
@@ -53,6 +53,7 @@ export function VeProp01Cover() {
               Thông tin Hồ sơ Đề xuất
             </div>
             {[
+              ['Đơn vị cung cấp', 'Công ty TNHH Công nghệ DSoft'],
               ['Khách hàng', '..............................................'],
               ['Người nhận', '..............................................'],
               ['Ngày lập', '..............................................'],

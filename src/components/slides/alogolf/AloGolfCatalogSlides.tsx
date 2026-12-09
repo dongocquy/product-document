@@ -1,7 +1,7 @@
 import React from 'react';
 import { SlideFrameDark, SlideFrameLight } from '../SlidePrimitives';
 
-const CATALOG_FOOTER = 'AloGolf · Product Catalog · Danh mục 46 phân hệ & 5 bề mặt người dùng';
+const CATALOG_FOOTER = 'Công ty TNHH Công nghệ DSoft · AloGolf · Product Catalog · Danh mục 46 phân hệ & 5 bề mặt người dùng';
 
 /**
  * Catalog Slide 1: Cover

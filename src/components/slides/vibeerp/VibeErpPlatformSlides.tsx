@@ -626,7 +626,10 @@ export function VeSlide14PilotProposal() {
         >
           VibeERP
         </div>
-        <div style={{ fontSize: '13.5px', color: '#E2F1F5' }}>
+        <div style={{ fontSize: '13.5px', fontWeight: 700, color: '#FFFFFF' }}>
+          Công ty TNHH Công nghệ DSoft
+        </div>
+        <div style={{ fontSize: '13px', color: '#E2F1F5' }}>
           Đủ 4 đầu mục — Tuần sau bắt đầu triển khai ngay
         </div>
       </div>
