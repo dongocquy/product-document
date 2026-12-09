@@ -122,12 +122,66 @@ export function DsoftLogo({ variant = 'light', compact = false }: LancsLogoProps
   );
 }
 
+/**
+ * Geometric monogram and wordmark for VibeERP.
+ */
+export function VibeErpLogo({ variant = 'light', compact = false }: LancsLogoProps) {
+  const uid = React.useId();
+  const textColor = variant === 'dark' ? '#E2E8F0' : '#1E293B';
+  const width = compact ? 52 : 66;
+  const height = compact ? 42 : 52;
+
+  return (
+    <div className="inline-flex flex-col items-center select-none shrink-0">
+      <svg
+        width={width}
+        height={height}
+        viewBox="0 0 88 68"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="VibeERP"
+      >
+        <defs>
+          <linearGradient id={`${uid}-left`} x1="14" y1="10" x2="48" y2="60" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#0EA5E9" />
+            <stop offset="100%" stopColor="#2563EB" />
+          </linearGradient>
+          <linearGradient id={`${uid}-right`} x1="44" y1="60" x2="74" y2="10" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#14B8A6" />
+            <stop offset="100%" stopColor="#38BDF8" />
+          </linearGradient>
+        </defs>
+        {/* Modular V-Blocks */}
+        <path d="M14 12H28L44 48L37 62L14 12Z" fill={`url(#${uid}-left)`} />
+        <path d="M74 12H60L44 48L51 62L74 12Z" fill={`url(#${uid}-right)`} />
+        {/* Center Schema Cube */}
+        <path d="M44 12L54 18V29L44 35L34 29V18L44 12Z" fill="#38BDF8" fillOpacity="0.9" />
+        <path d="M44 12L54 18L44 24L34 18L44 12Z" fill="#BAE6FD" />
+      </svg>
+      <span
+        style={{
+          color: textColor,
+          fontSize: compact ? '7.5px' : '8.5px',
+          letterSpacing: '0.1em',
+          lineHeight: 1.1,
+          marginTop: '2px',
+          fontWeight: 800,
+        }}
+      >
+        VIBEERP
+      </span>
+    </div>
+  );
+}
+
+type SlideBrand = 'lancs' | 'dsoft' | 'vibeerp';
+
 interface SlideFrameLightProps {
   title: string;
   subtitle?: string;
   footerLeft?: string;
   footerRight?: string;
-  brand?: 'lancs' | 'dsoft';
+  brand?: SlideBrand;
   children: React.ReactNode;
 }
 
@@ -146,7 +200,9 @@ export function SlideFrameLight({
     footerLeft ??
     (brand === 'dsoft'
       ? 'Công ty TNHH Công nghệ DSOFT · DOmniGuard · Tài liệu Giải pháp Kỹ thuật'
-      : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
+      : brand === 'vibeerp'
+        ? 'VibeERP · Bộ slide giới thiệu sản phẩm · v1.0.8'
+        : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
 
   return (
     <div
@@ -164,7 +220,7 @@ export function SlideFrameLight({
             <h1
               style={{
                 fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif',
-                fontSize: '33px',
+                fontSize: '31px',
                 fontWeight: 800,
                 color: '#1A2464',
                 lineHeight: 1.2,
@@ -188,7 +244,13 @@ export function SlideFrameLight({
             )}
           </div>
           <div className="-mt-2 shrink-0">
-            {brand === 'dsoft' ? <DsoftLogo variant="light" /> : <LancsLogo variant="light" />}
+            {brand === 'dsoft' ? (
+              <DsoftLogo variant="light" />
+            ) : brand === 'vibeerp' ? (
+              <VibeErpLogo variant="light" />
+            ) : (
+              <LancsLogo variant="light" />
+            )}
           </div>
         </div>
         {/* Hairline Divider */}
@@ -225,7 +287,7 @@ export function SlideFrameLight({
 interface SlideFrameDarkProps {
   children: React.ReactNode;
   showTopBrand?: boolean;
-  brand?: 'lancs' | 'dsoft';
+  brand?: SlideBrand;
   rightPanel?: React.ReactNode;
 }
 
@@ -241,7 +303,9 @@ export function SlideFrameDark({
   const companyName =
     brand === 'dsoft'
       ? 'Công ty TNHH Công nghệ DSOFT'
-      : 'Công ty CP Công nghệ mạng Lancs Việt Nam';
+      : brand === 'vibeerp'
+        ? 'VibeERP · Nền tảng Quản trị Doanh nghiệp'
+        : 'Công ty CP Công nghệ mạng Lancs Việt Nam';
 
   return (
     <div
@@ -299,6 +363,8 @@ export function SlideFrameDark({
           <div className="flex items-center gap-3 px-6 pt-5">
             {brand === 'dsoft' ? (
               <DsoftLogo variant="dark" compact />
+            ) : brand === 'vibeerp' ? (
+              <VibeErpLogo variant="dark" compact />
             ) : (
               <LancsLogo variant="dark" compact />
             )}

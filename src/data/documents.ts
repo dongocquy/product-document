@@ -4,6 +4,10 @@ import {
   ALL_DOMNIGUARD_SLIDES,
   DOMNIGUARD_SECTIONS,
 } from '../components/slides/domniguard/allDomniGuardSlides';
+import {
+  ALL_VIBEERP_SLIDES,
+  VIBEERP_SECTIONS,
+} from '../components/slides/vibeerp/allVibeErpSlides';
 
 export interface DocumentSectionLink {
   id: string;
@@ -72,6 +76,25 @@ export const DOCUMENTS: DocumentItem[] = [
     coverComponent: ALL_DOMNIGUARD_SLIDES[0].component,
     slides: ALL_DOMNIGUARD_SLIDES,
     sections: DOMNIGUARD_SECTIONS,
+  },
+  {
+    slug: 'vibeerp',
+    shortName: 'VibeERP',
+    publisher: 'VibeERP',
+    publisherShort: 'VibeERP',
+    route: '/docs/vibeerp',
+    title: 'VibeERP — Phần mềm Quản trị Doanh nghiệp Dựng theo Quy trình Riêng',
+    category: 'Bộ slide Giới thiệu Sản phẩm',
+    description:
+      'Nền tảng ERP v1.0.8 khai báo đối tượng bằng JSON & kế thừa schema: 5 phân hệ, 87 đối tượng, 28 báo cáo, kế toán Việt Nam TT99/TT133/TT88, phân quyền 5 lớp, trợ lý AI đúng quyền dữ liệu và tùy chọn Cloud / On-Premise.',
+    pageCount: ALL_VIBEERP_SLIDES.length,
+    aspectRatio: '16:9',
+    updatedLabel: 'v1.0.8 · Cloud & On-Premise',
+    pdfFileName: 'VibeERP_Bo_slide_Gioi_thieu_San_pham.pdf',
+    singlePagePrefix: 'VibeERP_Trang',
+    coverComponent: ALL_VIBEERP_SLIDES[0].component,
+    slides: ALL_VIBEERP_SLIDES,
+    sections: VIBEERP_SECTIONS,
   },
 ];
 
