@@ -31,7 +31,13 @@ import { SlideDefinition } from './components/slides/allSlides';
 import { ScaledSlide } from './components/ScaledSlide';
 import { IndexPage } from './components/IndexPage';
 import { QrShareModal } from './components/QrShareModal';
-import { DOCUMENTS, DocumentItem, getDocumentBySlug } from './data/documents';
+import {
+  DOCUMENTS,
+  DocumentItem,
+  PRODUCTS,
+  getDocumentBySlug,
+  getProductByDocSlug,
+} from './data/documents';
 import { exportSlidesToPdf } from './utils/exportPdf';
 
 type ViewerSubMode = 'present' | 'scroll' | 'grid';
@@ -384,6 +390,7 @@ function DocumentViewerPage({
   const navigate = useNavigate();
 
   const doc = getDocumentBySlug(slug);
+  const productGroup = getProductByDocSlug(slug);
 
   const [lastPageNumber, setLastPageNumber] = useState(1);
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -629,6 +636,31 @@ function DocumentViewerPage({
         </div>
       </div>
 
+      {/* SIBLING DOCUMENT-TYPE SWITCHER FOR MULTI-DOC PRODUCTS */}
+      {productGroup && productGroup.documents.length > 1 && (
+        <div className="no-print bg-slate-950/90 border-b border-slate-800/90 px-6 py-2 flex items-center gap-2 overflow-x-auto">
+          <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide shrink-0 mr-1">
+            {productGroup.name}:
+          </span>
+          {productGroup.documents.map((sib) => {
+            const isCurrent = sib.slug === doc.slug;
+            return (
+              <Link
+                key={sib.slug}
+                to={sib.route}
+                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
+                  isCurrent
+                    ? 'bg-sky-600 text-white'
+                    : 'bg-slate-900 text-slate-300 hover:bg-slate-800 hover:text-white border border-slate-800'
+                }`}
+              >
+                {sib.docTypeLabel}
+              </Link>
+            );
+          })}
+        </div>
+      )}
+
       {/* Document Sub-Views */}
       {subMode === 'scroll' ? (
         <ScrollDeckView
@@ -818,13 +850,13 @@ export default function App() {
                 >
                   Thư viện
                 </Link>
-                {DOCUMENTS.map((doc) => (
+                {PRODUCTS.map((product) => (
                   <Link
-                    key={doc.slug}
-                    to={doc.route}
+                    key={product.productSlug}
+                    to={product.documents[0].route}
                     className="py-1 transition-colors whitespace-nowrap shrink-0 border-b-2 border-transparent text-slate-300 hover:text-white hover:border-slate-600"
                   >
-                    {doc.shortName}
+                    {product.name}
                   </Link>
                 ))}
               </>
@@ -876,7 +908,7 @@ export default function App() {
             {/* Index Page: Document Library where each card is 1 independent document/route */}
             <Route path="/" element={<IndexPage />} />
 
-            {/* Independent Document Routes: /docs/lancs-pms/*, /docs/domniguard/* */}
+            {/* Independent Document Routes: /docs/domniguard/*, /docs/vibeerp/*, /docs/alogolf/* */}
             <Route
               path="/docs/:slug/*"
               element={
@@ -906,6 +938,8 @@ export default function App() {
         {/* QR Modal when triggered inside viewer or header */}
         <QrShareModal
           doc={qrModalDoc}
+          siblingDocs={qrModalDoc ? getProductByDocSlug(qrModalDoc.slug)?.documents : undefined}
+          onSelectDoc={(nextDoc) => setQrModalDoc(nextDoc)}
           onClose={() => setQrModalDoc(null)}
           showOpenButton={!activeDoc}
         />

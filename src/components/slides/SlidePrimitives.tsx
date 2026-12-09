@@ -174,7 +174,64 @@ export function VibeErpLogo({ variant = 'light', compact = false }: LancsLogoPro
   );
 }
 
-type SlideBrand = 'lancs' | 'dsoft' | 'vibeerp';
+/**
+ * Geometric flag-and-course emblem and wordmark for AloGolf.
+ */
+export function AloGolfLogo({ variant = 'light', compact = false }: LancsLogoProps) {
+  const uid = React.useId();
+  const textColor = variant === 'dark' ? '#E2E8F0' : '#1E293B';
+  const width = compact ? 52 : 66;
+  const height = compact ? 42 : 52;
+
+  return (
+    <div className="inline-flex flex-col items-center select-none shrink-0">
+      <svg
+        width={width}
+        height={height}
+        viewBox="0 0 88 68"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="AloGolf"
+      >
+        <defs>
+          <linearGradient id={`${uid}-flag`} x1="34" y1="8" x2="72" y2="34" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#10B981" />
+            <stop offset="100%" stopColor="#0EA5E9" />
+          </linearGradient>
+          <linearGradient id={`${uid}-arc`} x1="14" y1="54" x2="74" y2="48" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#059669" />
+            <stop offset="100%" stopColor="#38BDF8" />
+          </linearGradient>
+        </defs>
+        {/* Flagpole */}
+        <rect x="31" y="9" width="4.5" height="42" rx="2.25" fill="#14B8A6" />
+        {/* Dynamic Pennant Flag */}
+        <path d="M35.5 10.5L70 21.5L35.5 32.5V10.5Z" fill={`url(#${uid}-flag)`} />
+        {/* Fairway Contour Arc */}
+        <path
+          d="M14 55C23 47.5 38 45 55 48C63 49.4 69 51.8 74 55C64 59.5 50 62 35 61C25 60.3 18.5 58 14 55Z"
+          fill={`url(#${uid}-arc)`}
+        />
+        {/* Golf Cup Accent */}
+        <circle cx="33.25" cy="52" r="4" fill="#FFFFFF" fillOpacity="0.92" />
+      </svg>
+      <span
+        style={{
+          color: textColor,
+          fontSize: compact ? '7.5px' : '8.5px',
+          letterSpacing: '0.1em',
+          lineHeight: 1.1,
+          marginTop: '2px',
+          fontWeight: 800,
+        }}
+      >
+        ALOGOLF
+      </span>
+    </div>
+  );
+}
+
+type SlideBrand = 'lancs' | 'dsoft' | 'vibeerp' | 'alogolf';
 
 interface SlideFrameLightProps {
   title: string;
@@ -202,7 +259,9 @@ export function SlideFrameLight({
       ? 'Công ty TNHH Công nghệ DSOFT · DOmniGuard · Tài liệu Giải pháp Kỹ thuật'
       : brand === 'vibeerp'
         ? 'VibeERP · Bộ slide giới thiệu sản phẩm'
-        : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
+        : brand === 'alogolf'
+          ? 'AloGolf · Bộ slide giới thiệu sản phẩm'
+          : 'LANCS PMS · Tài liệu Giải pháp Kỹ thuật');
 
   return (
     <div
@@ -248,6 +307,8 @@ export function SlideFrameLight({
               <DsoftLogo variant="light" />
             ) : brand === 'vibeerp' ? (
               <VibeErpLogo variant="light" />
+            ) : brand === 'alogolf' ? (
+              <AloGolfLogo variant="light" />
             ) : (
               <LancsLogo variant="light" />
             )}
@@ -305,7 +366,9 @@ export function SlideFrameDark({
       ? 'Công ty TNHH Công nghệ DSOFT'
       : brand === 'vibeerp'
         ? 'VibeERP · Nền tảng Quản trị Doanh nghiệp'
-        : 'Công ty CP Công nghệ mạng Lancs Việt Nam';
+        : brand === 'alogolf'
+          ? 'AloGolf · Hệ thống Điều hành Sân Golf'
+          : 'Công ty CP Công nghệ mạng Lancs Việt Nam';
 
   return (
     <div
@@ -365,6 +428,8 @@ export function SlideFrameDark({
               <DsoftLogo variant="dark" compact />
             ) : brand === 'vibeerp' ? (
               <VibeErpLogo variant="dark" compact />
+            ) : brand === 'alogolf' ? (
+              <AloGolfLogo variant="dark" compact />
             ) : (
               <LancsLogo variant="dark" compact />
             )}

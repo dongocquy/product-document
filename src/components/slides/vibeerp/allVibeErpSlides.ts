@@ -43,3 +43,9 @@ export const ALL_VIBEERP_SLIDES: SlideDefinition[] = [
   { pageNumber: 13, section: 'results', sectionLabel: 'Lộ trình', shortTitle: 'Minh bạch 4 hạng mục chưa có', theme: 'light', component: VeSlide13HonestGaps },
   { pageNumber: 14, section: 'results', sectionLabel: 'Đề xuất Pilot', shortTitle: 'Đề xuất chạy thử 3 tháng dữ liệu thật', theme: 'dark', component: VeSlide14PilotProposal },
 ];
+
+export { VIBEERP_BROCHURE_SLIDES, VIBEERP_BROCHURE_SECTIONS } from './VibeErpBrochureSlides';
+export { VIBEERP_CATALOG_SLIDES, VIBEERP_CATALOG_SECTIONS } from './VibeErpCatalogSlides';
+export { VIBEERP_PROPOSAL_SLIDES, VIBEERP_PROPOSAL_SECTIONS } from './VibeErpProposalSlides';
+export { VIBEERP_DATASHEET_SLIDES, VIBEERP_DATASHEET_SECTIONS } from './VibeErpDatasheetSlides';
+export { VIBEERP_WHITEPAPER_SLIDES, VIBEERP_WHITEPAPER_SECTIONS } from './VibeErpWhitepaperSlides';

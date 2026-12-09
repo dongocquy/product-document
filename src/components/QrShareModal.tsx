@@ -6,11 +6,19 @@ import { DocumentItem } from '../data/documents';
 
 interface QrShareModalProps {
   doc: DocumentItem | null;
+  siblingDocs?: DocumentItem[];
+  onSelectDoc?: (doc: DocumentItem) => void;
   onClose: () => void;
   showOpenButton?: boolean;
 }
 
-export function QrShareModal({ doc, onClose, showOpenButton = true }: QrShareModalProps) {
+export function QrShareModal({
+  doc,
+  siblingDocs,
+  onSelectDoc,
+  onClose,
+  showOpenButton = true,
+}: QrShareModalProps) {
   const [copied, setCopied] = useState(false);
   const [shareFeedback, setShareFeedback] = useState<string | null>(null);
 
@@ -71,7 +79,7 @@ export function QrShareModal({ doc, onClose, showOpenButton = true }: QrShareMod
       try {
         await navigator.share({
           title: doc.title,
-          text: `${doc.category} — ${doc.title}`,
+          text: `${doc.docTypeLabel} — ${doc.title}`,
           url: fullUrl,
         });
         setShareFeedback('Đã mở bảng chia sẻ');
@@ -110,11 +118,11 @@ export function QrShareModal({ doc, onClose, showOpenButton = true }: QrShareMod
         <div className="px-6 pt-5 pb-4 border-b border-slate-800 flex items-start justify-between gap-4">
           <div className="min-w-0">
             <p className="text-xs text-sky-400 font-medium tabular-nums">
-              {doc.publisher} · {doc.pageCount} trang
+              {doc.publisher} · {doc.docTypeLabel} · {doc.pageCount} trang
             </p>
             <h2
               id="qr-modal-title"
-              className="mt-1 text-lg font-bold text-white leading-snug"
+              className="mt-1 text-base font-bold text-white leading-snug"
               style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif' }}
             >
               {doc.title}
@@ -130,12 +138,35 @@ export function QrShareModal({ doc, onClose, showOpenButton = true }: QrShareMod
           </button>
         </div>
 
+        {/* Sibling Document-Type Quick Switcher */}
+        {siblingDocs && siblingDocs.length > 1 && onSelectDoc && (
+          <div className="px-6 py-2.5 bg-slate-950/70 border-b border-slate-800 flex flex-wrap gap-1.5">
+            {siblingDocs.map((sib) => {
+              const isCurrent = sib.slug === doc.slug;
+              return (
+                <button
+                  key={sib.slug}
+                  type="button"
+                  onClick={() => onSelectDoc(sib)}
+                  className={`px-2.5 py-1 rounded-md text-xs font-semibold transition-colors cursor-pointer ${
+                    isCurrent
+                      ? 'bg-sky-600 text-white'
+                      : 'bg-slate-800 text-slate-300 hover:bg-slate-700 hover:text-white'
+                  }`}
+                >
+                  {sib.docTypeLabel}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         {/* Body */}
         <div className="px-6 py-6 flex flex-col items-center">
           <div className="p-4 rounded-2xl bg-white shadow-inner">
             <QRCodeSVG
               value={fullUrl}
-              size={220}
+              size={212}
               level="M"
               bgColor="#FFFFFF"
               fgColor="#0F172A"
@@ -143,7 +174,7 @@ export function QrShareModal({ doc, onClose, showOpenButton = true }: QrShareMod
           </div>
 
           <p className="mt-4 text-xs text-slate-400 text-center">
-            Quét mã QR bằng điện thoại để mở trực tiếp tài liệu này
+            Quét mã QR bằng điện thoại để mở trực tiếp <strong className="text-slate-200">{doc.docTypeLabel}</strong>
           </p>
 
           {/* Copyable Direct URL */}
