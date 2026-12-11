@@ -231,7 +231,66 @@ export function AloGolfLogo({ variant = 'light', compact = false }: LancsLogoPro
   );
 }
 
-type SlideBrand = 'lancs' | 'dsoft' | 'vibeerp' | 'alogolf';
+/**
+ * Geometric local-core & approval-gate emblem and wordmark for Dila.
+ */
+export function DilaLogo({ variant = 'light', compact = false }: LancsLogoProps) {
+  const uid = React.useId();
+  const textColor = variant === 'dark' ? '#E2E8F0' : '#1E293B';
+  const width = compact ? 52 : 66;
+  const height = compact ? 42 : 52;
+
+  return (
+    <div className="inline-flex flex-col items-center select-none shrink-0">
+      <svg
+        width={width}
+        height={height}
+        viewBox="0 0 88 68"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-label="Dila"
+      >
+        <defs>
+          <linearGradient id={`${uid}-body`} x1="16" y1="8" x2="72" y2="62" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#6366F1" />
+            <stop offset="55%" stopColor="#0EA5E9" />
+            <stop offset="100%" stopColor="#14B8A6" />
+          </linearGradient>
+          <linearGradient id={`${uid}-spark`} x1="36" y1="20" x2="56" y2="46" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#A5F3FC" />
+            <stop offset="100%" stopColor="#5EEAD4" />
+          </linearGradient>
+        </defs>
+        {/* Rounded Local Device Core */}
+        <rect x="14" y="8" width="60" height="52" rx="16" fill={`url(#${uid}-body)`} />
+        {/* Stylized D Loop */}
+        <path
+          d="M29 20H43.5C52.5 20 58.5 25.6 58.5 34C58.5 42.4 52.5 48 43.5 48H29V20ZM37 27.2V40.8H43C47.5 40.8 50.2 38.2 50.2 34C50.2 29.8 47.5 27.2 43 27.2H37Z"
+          fill="#FFFFFF"
+        />
+        {/* Intelligent Assistant Spark */}
+        <path
+          d="M44 29L45.6 32.4L49 34L45.6 35.6L44 39L42.4 35.6L39 34L42.4 32.4L44 29Z"
+          fill={`url(#${uid}-spark)`}
+        />
+      </svg>
+      <span
+        style={{
+          color: textColor,
+          fontSize: compact ? '7.5px' : '8.5px',
+          letterSpacing: '0.14em',
+          lineHeight: 1.1,
+          marginTop: '2px',
+          fontWeight: 800,
+        }}
+      >
+        DILA
+      </span>
+    </div>
+  );
+}
+
+type SlideBrand = 'lancs' | 'dsoft' | 'vibeerp' | 'alogolf' | 'dila';
 
 interface SlideFrameLightProps {
   title: string;
@@ -261,7 +320,9 @@ export function SlideFrameLight({
         ? 'Công ty TNHH Công nghệ DSoft · VibeERP · Bộ slide giới thiệu sản phẩm'
         : brand === 'alogolf'
           ? 'Công ty TNHH Công nghệ DSoft · AloGolf · Bộ slide giới thiệu sản phẩm'
-          : 'Công ty TNHH Công nghệ DSoft · Tài liệu Giải pháp Kỹ thuật');
+          : brand === 'dila'
+            ? 'Công ty TNHH Công nghệ DSoft · Dila · Bộ slide giới thiệu sản phẩm'
+            : 'Công ty TNHH Công nghệ DSoft · Tài liệu Giải pháp Kỹ thuật');
 
   return (
     <div
@@ -309,6 +370,8 @@ export function SlideFrameLight({
               <VibeErpLogo variant="light" />
             ) : brand === 'alogolf' ? (
               <AloGolfLogo variant="light" />
+            ) : brand === 'dila' ? (
+              <DilaLogo variant="light" />
             ) : (
               <LancsLogo variant="light" />
             )}
@@ -368,7 +431,9 @@ export function SlideFrameDark({
         ? 'Công ty TNHH Công nghệ DSoft · VibeERP'
         : brand === 'alogolf'
           ? 'Công ty TNHH Công nghệ DSoft · AloGolf'
-          : 'Công ty TNHH Công nghệ DSoft';
+          : brand === 'dila'
+            ? 'Công ty TNHH Công nghệ DSoft · Dila'
+            : 'Công ty TNHH Công nghệ DSoft';
 
   return (
     <div
@@ -430,6 +495,8 @@ export function SlideFrameDark({
               <VibeErpLogo variant="dark" compact />
             ) : brand === 'alogolf' ? (
               <AloGolfLogo variant="dark" compact />
+            ) : brand === 'dila' ? (
+              <DilaLogo variant="dark" compact />
             ) : (
               <LancsLogo variant="dark" compact />
             )}
