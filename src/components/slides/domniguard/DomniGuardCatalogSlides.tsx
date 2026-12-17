@@ -23,7 +23,7 @@ export function DgCat01Cover() {
         </h1>
 
         <p className="mt-5 max-w-4xl" style={{ fontSize: '17px', color: '#CBD5E1', lineHeight: 1.55 }}>
-          Mô tả đầy đủ từng module, công cụ MCP, bằng chứng trong mã nguồn và giới hạn thực tế tại bản phát hành 0.15.1 — giúp đội kỹ thuật và khách hàng nắm rõ mức độ trưởng thành của từng phần.
+          Mô tả đầy đủ từng module, công cụ MCP, bằng chứng trong mã nguồn và giới hạn thực tế tại bản phát hành 0.15.1, giúp đội kỹ thuật và khách hàng nắm rõ mức độ trưởng thành của từng phần.
         </p>
 
         <div className="mt-10 grid grid-cols-5 gap-4">
@@ -99,16 +99,16 @@ export function DgCat03Telemetry() {
     ['3.2 Phân tích Log', 'SSH (dò mật khẩu, quét user, login sau sai, root ngoài admin), Web (bão IP, quét path, lỗi 4xx/5xx, đột biến toàn cục 300 rps) & Syslog. Gộp tối đa 20 mẫu.', '#0284C7'],
     ['3.3 Tiến trình & Kernel', 'Tracepoint sched_process_exec qua tracefs; tự lùi sang /proc & auditd. Chưa nạp bytecode eBPF CO-RE ở v0.15.1.', '#0D9488'],
     ['3.4 Mạng & Cổng', 'Phân mức theo phơi nhiễm: cổng điều khiển 2375/2376/6443/10250 (CRITICAL), DB 0.0.0.0 (HIGH), lạ 0.0.0.0 (MEDIUM), loopback (LOW). Gộp theo chủ sở hữu.', '#16A34A'],
-    ['3.5 Gói cài đặt (pkgdb)', 'Đọc CSDL gói hệ điều hành đối chiếu CVE — chỉ đọc, không tự nâng cấp gói.', '#EA580C'],
+    ['3.5 Gói cài đặt (pkgdb)', 'Đọc CSDL gói hệ điều hành đối chiếu CVE (chỉ đọc, không tự nâng cấp gói).', '#EA580C'],
     ['3.6 DNS & Kênh chỉ huy', 'Đọc log dnsmasq, pi-hole, BIND, unbound. Khớp feed (CRITICAL), DGA (MEDIUM/HIGH), cooldown 30 phút/domain.', '#DC2626'],
     ['3.7 Process Lineage', 'Vòng đệm 5.000 mục / 15 phút ghi chuỗi curl ← bash ← sshd ← systemd kể cả khi tiến trình đã thoát.', '#7C3AED'],
-    ['3.8 Container Context', 'Đọc metadata qua /var/run/docker.sock (Docker/Podman) trên host — gắn tên, image, compose project mà không sửa container.', '#0F172A'],
+    ['3.8 Container Context', 'Đọc metadata qua /var/run/docker.sock (Docker/Podman) trên host, gắn tên, image, compose project mà không sửa container.', '#0F172A'],
   ];
 
   return (
     <SlideFrameLight
       brand="dsoft"
-      title="3. Thu thập tín hiệu — Tám nguồn Telemetry tại chỗ"
+      title="3. Thu thập tín hiệu: Tám nguồn Telemetry tại chỗ"
       subtitle="Đọc đồng thời tầng xác thực, web, tệp, tiến trình, mạng, gói cài đặt, DNS và ngữ cảnh container"
       footerLeft={CAT_FOOTER}
       footerRight="3 / 10"
@@ -146,15 +146,15 @@ export function DgCat04Detection() {
   return (
     <SlideFrameLight
       brand="dsoft"
-      title="4. Phát hiện mối đe doạ — 29 Rule MITRE, Sigma, Threat Intel & CVE"
-      subtitle="Nạp lại rule nóng khi tệp YAML thay đổi; kết hợp tình báo mạng O(1) và vá ảo tức thời qua WAF"
+      title="4. Phát hiện mối đe doạ: 29 Rule MITRE, Sigma, Threat Intel & CVE"
+      subtitle="Nạp lại rule nóng khi tệp YAML thay đổi; kết hợp tình báo mạng O(1) và vá ảo qua WAF"
       footerLeft={CAT_FOOTER}
       footerRight="4 / 10"
     >
       <div className="grid grid-cols-12 gap-5 h-full py-1">
         <div className="col-span-6 rounded-2xl bg-white overflow-hidden flex flex-col" style={{ border: '1px solid #CBD5E1' }}>
           <div className="px-5 py-3 text-white font-bold" style={{ background: 'linear-gradient(90deg, #1E3A8A 0%, #0284C7 100%)', fontSize: '13.8px' }}>
-            4.1 Bốn gói YAML — 29 Rule MITRE ATT&amp;CK
+            4.1 Bốn gói YAML · 29 Rule MITRE ATT&amp;CK
           </div>
           <div className="divide-y divide-slate-200 flex-1">
             {mitre.map(([file, cnt, desc], i) => (
@@ -191,14 +191,14 @@ export function DgCat05TriageAndControls() {
     ['7.2 Policy 3 mức', 'auto_execute · require_approval · deny. Công cụ hành động chưa khai báo mặc định require_approval; dry_run xem trước không chạm máy.'],
     ['7.3 Phê duyệt HITL', 'Hạn duyệt mặc định 15 phút; gộp trùng sự kiện cùng công cụ & mục tiêu để tránh bấm nhiều thẻ giống nhau trên Telegram/CLI.'],
     ['7.4 Audit chuỗi băm', 'Mỗi bản ghi khoá bản ghi trước bằng hash; lệnh dog audit verify chỉ đích danh dòng bị sửa. Ghi lần gọi, quyết định, trạng thái, thời lượng.'],
-    ['7.5 Giới hạn thiệt hại', 'Trần số lần chặn IP, dừng tiến trình và hành động mỗi giờ — vượt trần trả mã RATE_LIMITED thay vì thi hành tiếp.'],
+    ['7.5 Giới hạn thiệt hại', 'Trần số lần chặn IP, dừng tiến trình và hành động mỗi giờ; vượt trần trả mã RATE_LIMITED thay vì thi hành tiếp.'],
   ];
 
   return (
     <SlideFrameLight
       brand="dsoft"
       title="5. Kết luận tất định (Triage) & 7. Năm cơ chế Kiểm soát"
-      subtitle="Quyết định nằm trong code tất định để chống prompt injection; mọi hành động đi qua năm lớp kiểm soát nghiêm ngặt"
+      subtitle="Quyết định nằm trong code tất định để chống prompt injection; mọi hành động đi qua năm lớp kiểm soát bắt buộc"
       footerLeft={CAT_FOOTER}
       footerRight="5 / 10"
     >
@@ -243,10 +243,10 @@ export function DgCat05TriageAndControls() {
 export function DgCat06ActionTools() {
   const left = [
     ['ban_ip_firewall', 'Chặn IP/CIDR trên firewall', 'unban_ip'],
-    ['unban_ip', 'Gỡ chặn IP/CIDR', '—'],
+    ['unban_ip', 'Gỡ chặn IP/CIDR', '-'],
     ['ban_ips_batch', 'Chặn lô 1–100 IP/CIDR', 'unban_ip'],
     ['quarantine_file', 'Cách ly tệp giữ metadata', 'restore_quarantined_file'],
-    ['restore_quarantined_file', 'Khôi phục đúng byte & quyền', '—'],
+    ['restore_quarantined_file', 'Khôi phục đúng byte & quyền', '-'],
     ['rate_limit_ip_nginx', 'Giới hạn IP Nginx an toàn', 'Xoá rule & reload'],
     ['kill_process', 'Dừng tiến trình không bảo vệ', 'Không thể'],
     ['restart_service', 'Khởi động lại dịch vụ cho phép', 'Không thể'],
@@ -255,13 +255,13 @@ export function DgCat06ActionTools() {
   ];
 
   const right = [
-    ['unlock_system_user', 'Mở khoá tài khoản', '—'],
+    ['unlock_system_user', 'Mở khoá tài khoản', '-'],
     ['reboot_server', 'Hẹn khởi động lại máy', 'Không thể'],
-    ['rollback_action', 'Lùi một hành động đã chạy', '—'],
+    ['rollback_action', 'Lùi một hành động đã chạy', '-'],
     ['allowlist_expected_port *', 'Cho phép nhóm cổng có hạn', 'dog ports revoke'],
     ['allowlist_expected_process *', 'Cho phép binary thuộc root', 'rollback_action'],
     ['isolate_host_network *', 'Cô lập mạng giữ SSH & Hub', 'release_host_isolation'],
-    ['release_host_isolation', 'Gỡ cô lập mạng', '—'],
+    ['release_host_isolation', 'Gỡ cô lập mạng', '-'],
     ['pause_container *', 'Tạm dừng tiến trình container', 'Mở lại container'],
     ['disconnect_container_network *', 'Cắt mạng container khỏi user net', 'Không hoàn tác'],
     ['cloudflare_under_attack', 'Bật Under Attack Mode có hạn', 'Tự khôi phục lease'],
@@ -361,7 +361,7 @@ export function DgCat08HostingAndPosture() {
           <div>
             <h3 style={{ fontSize: '17px', fontWeight: 800, color: '#9A3412' }}>10. Hosting Guard (sites · waf · malware)</h3>
             <ul className="mt-3.5 space-y-3" style={{ fontSize: '13.4px', color: '#334155', lineHeight: 1.48 }}>
-              <li><strong>Kiểm kê website chỉ đọc:</strong> domain, docroot, ứng dụng, phiên bản PHP, TLS, chủ sở hữu cho Nginx, Apache, OpenLiteSpeed — không sửa, không reload web server.</li>
+              <li><strong>Kiểm kê website chỉ đọc:</strong> domain, docroot, ứng dụng, phiên bản PHP, TLS, chủ sở hữu cho Nginx, Apache, OpenLiteSpeed; không sửa, không reload web server.</li>
               <li><strong>WAF ModSecurity OWASP CRS:</strong> render vào <span className="font-mono text-xs">/etc/domniguard/waf/&lt;domain&gt;.conf</span> để panel thêm 1 dòng include. Mặc định <span className="font-mono text-xs font-bold">detect</span>, chuyển <span className="font-mono text-xs font-bold">block</span> sau khi đo false positive, hỗ trợ exception theo rule ID.</li>
               <li><strong>Quét webshell &amp; Ranh giới MCP:</strong> cách ly hoàn tác đúng byte; MCP chỉ có 3 công cụ đọc, đổi policy qua CLI để ghi audit.</li>
             </ul>
@@ -374,7 +374,7 @@ export function DgCat08HostingAndPosture() {
             <ul className="mt-3.5 space-y-3" style={{ fontSize: '13.4px', color: '#334155', lineHeight: 1.48 }}>
               <li><strong>26 tiêu chí CIS Level 1:</strong> chấm điểm có trọng số theo mức nghiêm trọng, xếp hạng A đến E. Chỉ đọc, không chạy lệnh hệ thống và không ghi tệp.</li>
               <li><strong>Hướng dẫn khắc phục cụ thể:</strong> mỗi tiêu chí chưa đạt gắn mã CIS và cách sửa rõ ràng.</li>
-              <li><strong>HTML tự chứa offline:</strong> không phụ thuộc CDN, escape toàn bộ đầu vào — đính kèm trực tiếp vào hồ sơ kiểm toán.</li>
+              <li><strong>HTML tự chứa offline:</strong> không phụ thuộc CDN, escape toàn bộ đầu vào để đính kèm trực tiếp vào hồ sơ kiểm toán.</li>
               <li><strong>4 định dạng báo cáo định kỳ:</strong> văn bản, HTML Telegram, CSV và JSON (gửi kèm tệp qua bot).</li>
             </ul>
           </div>
@@ -452,13 +452,13 @@ export function DgCat09IntegrationsAndCli() {
  */
 export function DgCat10LimitsAndSupplyChain() {
   const limits = [
-    ['eBPF CO-RE', 'Chưa có — dùng tracefs, auditd và dự phòng /proc'],
+    ['eBPF CO-RE', 'Chưa có (dùng tracefs, auditd và dự phòng /proc)'],
     ['Windows, macOS', 'Không thuộc phạm vi sản phẩm'],
-    ['HA nhiều Hub & Multi-tenant', 'Chưa có — 1 Hub phục vụ 1 fleet / 1 khách riêng'],
+    ['HA nhiều Hub & Multi-tenant', 'Chưa có (1 Hub phục vụ 1 fleet / 1 khách riêng)'],
     ['RBAC, SSO trên Web UI', 'Chưa có tại phiên bản 0.15.1'],
     ['SOC 2 / ISO 27001 / PCI DSS', 'Chưa có chứng nhận độc lập'],
     ['Benchmark tải & YARA C', 'Chưa đo tải công khai; chưa có engine YARA thật'],
-    ['Lưu log tập trung', 'Không làm — thuộc phạm vi SIEM của khách hàng'],
+    ['Lưu log tập trung', 'Không làm (thuộc phạm vi SIEM của khách hàng)'],
   ];
 
   return (
@@ -488,7 +488,7 @@ export function DgCat10LimitsAndSupplyChain() {
           <div>
             <div className="font-mono text-xs font-extrabold text-emerald-400">15. PHÂN PHỐI &amp; CHUỖI CUNG ỨNG</div>
             <ul className="mt-3.5 space-y-3 text-[13px] text-slate-200 leading-relaxed">
-              <li>• <strong>4 kênh cài đặt:</strong> kho APT (.deb amd64/arm64), kho RPM (.rpm), npm (Node.js 18+) và mirror HTTPS — cả APT/RPM đều ký GPG.</li>
+              <li>• <strong>4 kênh cài đặt:</strong> kho APT (.deb amd64/arm64), kho RPM (.rpm), npm (Node.js 18+) và mirror HTTPS; cả APT/RPM đều ký GPG.</li>
               <li>• <strong>SBOM CycloneDX &amp; Cosign keyless:</strong> đi kèm mỗi bản phát hành cho <span className="font-mono text-sky-300">SHA256SUMS</span> và SBOM. Xác minh bằng <span className="font-mono text-emerald-300">cosign verify-blob</span> rồi <span className="font-mono text-emerald-300">sha256sum -c</span>.</li>
               <li>• <strong>Nâng cấp sạch:</strong> gọi thẳng <span className="font-mono text-sky-300">apt</span> hoặc <span className="font-mono text-sky-300">dnf</span>, không thay binary lén và bảo toàn <span className="font-mono text-emerald-300">/etc/domniguard</span>.</li>
             </ul>
@@ -508,7 +508,7 @@ export const DOMNIGUARD_CATALOG_SECTIONS = [
 ];
 
 export const DOMNIGUARD_CATALOG_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — DOmniGuard Catalog v0.15.1', theme: 'dark', component: DgCat01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: DOmniGuard Catalog v0.15.1', theme: 'dark', component: DgCat01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Bản đồ', shortTitle: '1 & 2. Bản đồ 10 nhóm năng lực', theme: 'light', component: DgCat02CapabilityMap },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Thu thập', shortTitle: '3. Tám nguồn Telemetry tại chỗ', theme: 'light', component: DgCat03Telemetry },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Phát hiện', shortTitle: '4. 29 MITRE, Sigma, Threat Intel, CVE', theme: 'light', component: DgCat04Detection },

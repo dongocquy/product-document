@@ -40,7 +40,7 @@ export function DilaOnePager01Cover() {
         </h2>
 
         <p className="mt-5" style={{ fontSize: '17px', color: '#CBD5E1', maxWidth: '840px', lineHeight: 1.55 }}>
-          Giao việc bằng tiếng Việt. Dila đọc tệp, sửa tệp, chạy lệnh, tìm web, tải lên Google Drive, gửi email — và hỏi bạn trước mỗi việc có rủi ro.
+          Giao việc bằng tiếng Việt. Dila đọc tệp, sửa tệp, chạy lệnh, tìm web, tải lên Google Drive, gửi email, và hỏi bạn trước mỗi việc có rủi ro.
         </p>
       </div>
     </SlideFrameDark>
@@ -55,7 +55,7 @@ export function DilaOnePager02WhyDila() {
     { num: '01', title: 'Làm, không chỉ nói', desc: 'Thao tác trực tiếp trên thư mục của bạn, không cần copy qua lại giữa trình duyệt và máy tính.', color: '#1D4ED8' },
     { num: '02', title: 'Bạn kiểm soát', desc: '5 chế độ từ “hỏi trước mọi việc” đến “toàn quyền”. Lệnh phá huỷ như rm -rf / bị chặn ở mọi chế độ.', color: '#DC2626' },
     { num: '03', title: 'Dữ liệu ở lại máy', desc: 'Hội thoại và tệp lưu cục bộ trên máy cá nhân. Cloud chỉ giữ tài khoản và hạn mức sử dụng.', color: '#059669' },
-    { num: '04', title: 'Dễ dùng tức thì', desc: 'Cài app, đăng nhập một lần, gõ yêu cầu bằng tiếng Việt. Không terminal, không cấu hình phức tạp.', color: '#0284C7' },
+    { num: '04', title: 'Dễ dùng ngay', desc: 'Cài app, đăng nhập một lần, gõ yêu cầu bằng tiếng Việt. Không terminal, không cấu hình phức tạp.', color: '#0284C7' },
     { num: '05', title: 'Dùng mọi nơi', desc: 'App desktop, terminal, IDE và 20 kênh chat quen thuộc (Telegram, Slack, Discord, Teams…).', color: '#7C3AED' },
   ];
 
@@ -63,7 +63,7 @@ export function DilaOnePager02WhyDila() {
     <SlideFrameLight
       brand="dila"
       title="Vì sao chọn Dila cho công việc hằng ngày?"
-      subtitle="Năm giá trị cốt lõi gói gọn trong một ứng dụng desktop nhẹ nhàng, an toàn"
+      subtitle="Năm giá trị cốt lõi trong một ứng dụng desktop gọn nhẹ, có cổng duyệt an toàn"
       footerLeft={ONEPAGER_FOOTER}
       footerRight="2 / 5"
     >
@@ -125,7 +125,7 @@ export function DilaOnePager03Examples() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="Ví dụ thực tế — Giao việc bằng tiếng Việt tự nhiên"
+      title="Ví dụ thực tế: Giao việc bằng tiếng Việt tự nhiên"
       subtitle="Từ tổng hợp chứng từ cục bộ, phối hợp Drive/Email đến tự động hoá báo cáo định kỳ"
       footerLeft={ONEPAGER_FOOTER}
       footerRight="3 / 5"
@@ -178,7 +178,7 @@ export function DilaOnePager04Pricing() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="Bảng giá 6 gói — Đơn giản, minh bạch, không tự gia hạn"
+      title="Bảng giá 6 gói: Đơn giản, minh bạch, không tự gia hạn"
       subtitle="Hạn mức tự động làm mới mỗi 5 giờ, tuần và tháng · Không phát sinh phí ẩn"
       footerLeft={ONEPAGER_FOOTER}
       footerRight="4 / 5"
@@ -283,7 +283,7 @@ export const DILA_ONEPAGER_SECTIONS = [
 ];
 
 export const DILA_ONEPAGER_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Bìa', shortTitle: 'Dila — Giới thiệu một trang', theme: 'dark', component: DilaOnePager01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Bìa', shortTitle: 'Dila: Giới thiệu một trang', theme: 'dark', component: DilaOnePager01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Giá trị', shortTitle: '5 lý do chọn Dila', theme: 'light', component: DilaOnePager02WhyDila },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Ví dụ', shortTitle: 'Ví dụ thực tế giao việc cho Dila', theme: 'light', component: DilaOnePager03Examples },
   { pageNumber: 4, section: 'results', sectionLabel: 'Bảng giá', shortTitle: 'Bảng giá 6 gói minh bạch', theme: 'light', component: DilaOnePager04Pricing },

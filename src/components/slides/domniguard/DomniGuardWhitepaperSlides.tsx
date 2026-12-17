@@ -23,7 +23,7 @@ export function DgWp01Cover() {
         </h1>
 
         <p className="mt-5 max-w-3xl" style={{ fontSize: '17.5px', color: '#34D5EB', fontWeight: 600, lineHeight: 1.5 }}>
-          Khi cảnh báo nhiều hơn, đội ngũ mỏng hơn và công cụ mới đòi trao quyền quyết định cho mô hình ngôn ngữ — cách DOmniGuard đặt quyết định vào code tất định và giữ con người ở vị trí kiểm soát cuối cùng.
+          Khi cảnh báo nhiều hơn, đội ngũ mỏng hơn và công cụ mới đòi trao quyền quyết định cho mô hình ngôn ngữ: cách DOmniGuard đặt quyết định vào code tất định và giữ con người ở vị trí kiểm soát cuối cùng.
         </p>
 
         <div className="mt-10 grid grid-cols-3 gap-6">
@@ -48,10 +48,10 @@ export function DgWp01Cover() {
  */
 export function DgWp02FourProblems() {
   const problems = [
-    ['1.1 Tín hiệu rải rác 4 tầng', 'Log SSH, log web, tiến trình/tệp OS và bảng socket/DNS nằm ở 4 công cụ, 4 định dạng khác nhau. Người trực mất vài phút ghép bối cảnh cho mỗi cảnh báo — vài trăm cảnh báo mỗi đêm là bất khả thi.', '#1D4ED8'],
+    ['1.1 Tín hiệu rải rác 4 tầng', 'Log SSH, log web, tiến trình/tệp OS và bảng socket/DNS nằm ở 4 công cụ, 4 định dạng khác nhau. Người trực mất vài phút ghép bối cảnh cho mỗi cảnh báo; vài trăm cảnh báo mỗi đêm là bất khả thi.', '#1D4ED8'],
     ['1.2 Quyết định không nhất quán', 'Thiếu tiêu chí viết ra thành code khiến hai người trực hoặc cùng một người ở hai ngày khác nhau ra hai kết luận khác nhau. Hệ thống trưởng thành cần "kết luận kèm lý do" thay vì chỉ "cảnh báo".', '#0284C7'],
     ['1.3 AI agent thiếu 4 lớp kiểm soát', 'Lớp phê duyệt bằng tay mỏng là hình thức nếu thiếu 4 thứ: guardrail cứng không tắt được, policy tách khỏi code, hành động hoàn tác được và nhật ký chống sửa.', '#EA580C'],
-    ['1.4 Chi phí hạ tầng log quá nặng', 'Nền tảng thu thập log đầy đủ tốn nhiều GB RAM cho bộ tìm kiếm và đĩa phình theo thời gian — khiến nhiều đội vài chục VPS chọn ở lại với công cụ chặn IP theo regex.', '#DC2626'],
+    ['1.4 Chi phí hạ tầng log quá nặng', 'Nền tảng thu thập log đầy đủ tốn nhiều GB RAM cho bộ tìm kiếm và đĩa phình theo thời gian, khiến nhiều đội vài chục VPS chọn ở lại với công cụ chặn IP theo regex.', '#DC2626'],
   ];
 
   return (
@@ -95,7 +95,7 @@ export function DgWp03Comparison() {
     <SlideFrameLight
       brand="dsoft"
       title="2 & 5.2 Đối chiếu DOmniGuard với các hướng tiếp cận hiện có"
-      subtitle="Khác biệt cốt lõi: kết hợp 4 thứ trong 1 binary — daemon tự chủ, bề mặt MCP AI, guardrail có hoàn tác và fleet zero-inbound"
+      subtitle="Khác biệt cốt lõi: kết hợp 4 thứ trong 1 binary gồm daemon tự chủ, bề mặt MCP AI, guardrail có hoàn tác và fleet zero-inbound"
       footerLeft={WP_FOOTER}
       footerRight="3 / 10"
     >
@@ -148,7 +148,7 @@ export function DgWp04PrinciplesPart1() {
     },
     {
       num: '3.3',
-      title: 'Hành động phải hoàn tác được — hoặc nói rõ là không',
+      title: 'Hành động phải hoàn tác được, hoặc nói rõ là không',
       desc: '4 hành động có đường lùi trực tiếp: chặn IP, cách ly tệp (lưu hash/owner/mtime khôi phục từng byte), khoá tài khoản, giới hạn Nginx. 3 hành động không hoàn tác được (dừng tiến trình, xoá tệp, reboot) luôn nêu rõ giới hạn và nằm ở mức cần người duyệt.',
       color: '#EA580C',
     },
@@ -187,7 +187,7 @@ export function DgWp05PrinciplesPart2() {
     <SlideFrameLight
       brand="dsoft"
       title="3. Nguyên tắc thiết kế (Phần 2): Đảo chiều, Kinh tế Context & Ranh giới"
-      subtitle="Bài học thực tế: một sự kiện 836 byte từng đốt 201.000 token AI — DOmniGuard khóa ngân sách 10 sự kiện ≤ 3.000 byte"
+      subtitle="Bài học thực tế: một sự kiện 836 byte từng đốt 201.000 token AI; DOmniGuard khóa ngân sách 10 sự kiện ≤ 3.000 byte"
       footerLeft={WP_FOOTER}
       footerRight="5 / 10"
     >
@@ -284,7 +284,7 @@ export function DgWp07Verification() {
     <SlideFrameLight
       brand="dsoft"
       title="5. Kiểm chứng kỹ thuật: Số liệu đếm từ code & Những gì chưa đo"
-      subtitle="Bốn con số đầu là hợp đồng trực tiếp giữa tài liệu và mã nguồn — chỗ chưa có số đo độc lập được ghi rõ"
+      subtitle="Bốn con số đầu là hợp đồng trực tiếp giữa tài liệu và mã nguồn; chỗ chưa có số đo độc lập được ghi rõ"
       footerLeft={WP_FOOTER}
       footerRight="7 / 10"
     >
@@ -331,7 +331,7 @@ export function DgWp08TechTrends() {
   const trends = [
     ['6.1 MCP trở thành giao diện chuẩn cho agent', 'Một bộ 48 công cụ phục vụ đồng thời Claude, Cursor, Vira và agent nội bộ của khách mà không phải viết tích hợp riêng. Dữ liệu máy chủ được gắn nhãn không tin cậy để chống prompt injection.', '#1D4ED8'],
     ['6.2 Tất định quay lại làm trung tâm', 'Sau giai đoạn thử nghiệm LLM vận hành, đội bảo mật nhận ra quyết định phải tái lập và kiểm toán được. Giữ quyết định trong code và AI ở vai trò diễn giải là lợi thế lớn khi làm việc với đội bảo mật.', '#0284C7'],
-    ['6.3 Chuỗi cung ứng phần mềm thành điều kiện mua sắm', 'Khách doanh nghiệp đòi hỏi SBOM CycloneDX và chữ ký số cosign keyless trước khi cài phần mềm bảo mật lên máy chủ sản xuất — DOmniGuard phát hành sẵn cho mọi bản.', '#0D9488'],
+    ['6.3 Chuỗi cung ứng phần mềm thành điều kiện mua sắm', 'Khách doanh nghiệp đòi hỏi SBOM CycloneDX và chữ ký số cosign keyless trước khi cài phần mềm bảo mật lên máy chủ sản xuất; DOmniGuard phát hành sẵn cho mọi bản.', '#0D9488'],
     ['6.4 Fleet đảo chiều kết nối (Zero-Inbound)', 'Thực tế hạ tầng đặt máy sau NAT và firewall biên chặt khiến mô hình node gọi ra Hub qua mTLS trở thành chuẩn triển khai gọn và thu nhỏ bề mặt tấn công.', '#EA580C'],
   ];
 
@@ -363,7 +363,7 @@ export function DgWp08TechTrends() {
 export function DgWp09RoadmapAndMeasurements() {
   const techGaps = [
     ['Chưa có eBPF CO-RE', 'Khoảng trống lớn nhất so với công cụ quan sát container; hiện dùng tracefs, auditd và dự phòng /proc.'],
-    ['Chưa có YARA', 'Quét chữ ký YARA đòi hỏi thư viện C, đi ngược mục tiêu 1 binary Go tĩnh — đánh đổi có chủ đích.'],
+    ['Chưa có YARA', 'Quét chữ ký YARA đòi hỏi thư viện C, đi ngược mục tiêu 1 binary Go tĩnh; đây là đánh đổi có chủ đích.'],
     ['Chưa có HA nhiều Hub & Multi-tenant', 'Hiện một Hub phục vụ một fleet; nhiều đơn vị trực thuộc cần mỗi đơn vị một Hub riêng.'],
     ['Giới hạn vận hành đã chọn', 'Không kèm đội trực SOC 24/7 và không tự động nâng cấp/vá gói hệ điều hành thay khách.'],
   ];
@@ -430,7 +430,7 @@ export function DgWp10Conclusion() {
           Giữ binary nhỏ, giữ dữ liệu tại chỗ và giữ con người ở vị trí quyết định cuối cùng
         </h1>
         <p className="mt-4 max-w-4xl" style={{ fontSize: '16px', color: '#CBD5E1', lineHeight: 1.55 }}>
-          Bài toán bảo vệ máy chủ Linux đã có đủ công cụ rời rạc; chỗ thiếu là một lớp nối tín hiệu, kết luận nhất quán và kiểm soát hành động của AI. Phần còn thiếu (eBPF CO-RE, HA nhiều Hub, chứng nhận) là việc của các phiên bản tiếp theo — không hứa trước những gì chưa có.
+          Bài toán bảo vệ máy chủ Linux đã có đủ công cụ rời rạc; chỗ thiếu là một lớp nối tín hiệu, kết luận nhất quán và kiểm soát hành động của AI. Phần còn thiếu (eBPF CO-RE, HA nhiều Hub, chứng nhận) là việc của các phiên bản tiếp theo, không hứa trước những gì chưa có.
         </p>
 
         <div className="mt-8 grid grid-cols-3 gap-6">
@@ -456,7 +456,7 @@ export const DOMNIGUARD_WHITEPAPER_SECTIONS = [
 ];
 
 export const DOMNIGUARD_WHITEPAPER_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — Whitepaper DOmniGuard v0.15.1', theme: 'dark', component: DgWp01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: Whitepaper DOmniGuard v0.15.1', theme: 'dark', component: DgWp01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Vấn đề', shortTitle: '1. Bốn gốc rễ bài toán máy chủ Linux', theme: 'light', component: DgWp02FourProblems },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'So sánh', shortTitle: '2 & 5.2 So sánh 8 giải pháp bảo mật', theme: 'light', component: DgWp03Comparison },
   { pageNumber: 4, section: 'security', sectionLabel: 'Nguyên tắc 1', shortTitle: '3.1–3.3 Tất định, Bằng chứng & Hoàn tác', theme: 'light', component: DgWp04PrinciplesPart1 },
@@ -465,5 +465,5 @@ export const DOMNIGUARD_WHITEPAPER_SLIDES: SlideDefinition[] = [
   { pageNumber: 7, section: 'results', sectionLabel: 'Kiểm chứng', shortTitle: '5.1 Số liệu từ code & 5.3 Chưa đo', theme: 'light', component: DgWp07Verification },
   { pageNumber: 8, section: 'results', sectionLabel: 'Xu hướng', shortTitle: '6. Bốn xu hướng công nghệ 2026', theme: 'light', component: DgWp08TechTrends },
   { pageNumber: 9, section: 'results', sectionLabel: 'Phép đo', shortTitle: '7. Giới hạn & 3 phép đo giai đoạn tới', theme: 'light', component: DgWp09RoadmapAndMeasurements },
-  { pageNumber: 10, section: 'results', sectionLabel: 'Kết luận', shortTitle: '8. Kết luận — Ba nguyên tắc cốt lõi', theme: 'dark', component: DgWp10Conclusion },
+  { pageNumber: 10, section: 'results', sectionLabel: 'Kết luận', shortTitle: '8. Kết luận: Ba nguyên tắc cốt lõi', theme: 'dark', component: DgWp10Conclusion },
 ];

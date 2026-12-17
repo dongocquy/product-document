@@ -40,7 +40,7 @@ export function DilaCat01Cover() {
         </h2>
 
         <p className="mt-4" style={{ fontSize: '16.5px', color: '#CBD5E1', maxWidth: '820px', lineHeight: 1.55 }}>
-          Các thành phần kết nối qua hợp đồng giao diện rõ ràng — người dùng và tổ chức chọn đúng bề mặt phù hợp với cách làm việc của mình.
+          Các thành phần kết nối qua hợp đồng giao diện rõ ràng. Người dùng và tổ chức chọn đúng bề mặt phù hợp với cách làm việc của mình.
         </p>
       </div>
     </SlideFrameDark>
@@ -55,14 +55,14 @@ export function DilaCat02Architecture() {
     ['D1', 'Lõi Dila (CLI, TUI, API, ACP, gateway)', 'Người kỹ thuật, vận hành', 'Máy cá nhân, VPS', '#1D4ED8'],
     ['D2', 'App desktop Dila', 'Người dùng phổ thông', 'macOS (hiện có), Windows & Linux theo yêu cầu', '#0284C7'],
     ['D3', 'Dila Cloud (đăng nhập, hạn mức, relay model, cập nhật)', 'Mọi người dùng, quản trị', 'Cloudflare (Workers, D1)', '#0D9488'],
-    ['—', 'Kênh chat (20 adapter)', 'Nhóm làm việc qua chat', 'Chạy qua lõi D1', '#7C3AED'],
-    ['—', 'Ứng dụng Mobile', 'Người dùng di động', 'Dự kiến, chưa phát hành', '#64748B'],
+    ['GW', 'Kênh chat (20 adapter)', 'Nhóm làm việc qua chat', 'Chạy qua lõi D1', '#7C3AED'],
+    ['MB', 'Ứng dụng Mobile', 'Người dùng di động', 'Dự kiến, chưa phát hành', '#64748B'],
   ] as const;
 
   return (
     <SlideFrameLight
       brand="dila"
-      title="1. Toàn cảnh kiến trúc — Ba thành phần độc lập & bề mặt mở rộng"
+      title="1. Toàn cảnh kiến trúc: Ba thành phần độc lập & bề mặt mở rộng"
       subtitle="Phân tách rõ giữa lõi thực thi cục bộ (D1), giao diện desktop (D2) và hạ tầng quản trị cloud (D3)"
       footerLeft={CAT_FOOTER}
       footerRight="2 / 8"
@@ -147,7 +147,7 @@ export function DilaCat03CoreModules() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="2. Module chức năng lõi — Vòng lặp Agent, An toàn & Điều khiển lượt"
+      title="2. Module chức năng lõi: Vòng lặp Agent, An toàn & Điều khiển lượt"
       subtitle="Nền tảng thực thi cục bộ có mặt trên cả Lõi Dila (D1) và App desktop (D2)"
       footerLeft={CAT_FOOTER}
       footerRight="3 / 8"
@@ -248,15 +248,15 @@ export function DilaCat05AutomationAndExtensions() {
   const items = [
     { name: 'Skill', comp: 'D1, D2', desc: 'Đóng gói quy trình riêng của đội nhóm bằng tệp SKILL.md chuẩn hoá, tự động phát hiện khi đặt vào thư mục.', color: '#1D4ED8' },
     { name: 'Cron', comp: 'D1', desc: 'Tạo việc chạy định kỳ theo lịch hẹn và tự động gửi kết quả về kênh chat hoặc nơi nhận đã chọn trước.', color: '#0284C7' },
-    { name: 'Kanban', comp: 'D1', desc: 'Bảng quản lý công việc trực quan, cho phép tạo thẻ việc và giao trực tiếp cho agent xử lý.', color: '#0D9488' },
+    { name: 'Kanban', comp: 'D1', desc: 'Bảng quản lý công việc theo thẻ, cho phép giao thẻ việc trực tiếp cho agent xử lý.', color: '#0D9488' },
     { name: 'Giọng nói', comp: 'D1, D2', desc: 'Hỗ trợ đọc văn bản thành tiếng giúp theo dõi kết quả thuận tiện hơn khi làm việc.', color: '#7C3AED' },
-    { name: 'Plugin (Rhai)', comp: 'D1', desc: 'Viết hook tuỳ biến luồng công việc bằng ngôn ngữ kịch bản Rhai — vẫn bị khoá chặt dưới cổng bảo mật.', color: '#EA580C' },
+    { name: 'Plugin (Rhai)', comp: 'D1', desc: 'Viết hook tuỳ biến luồng công việc bằng ngôn ngữ kịch bản Rhai. Mọi hook vẫn nằm dưới cổng bảo mật.', color: '#EA580C' },
   ];
 
   return (
     <SlideFrameLight
       brand="dila"
-      title="2. Module Mở rộng & Tự động hoá — Skill, Cron, Kanban, Giọng nói & Plugin"
+      title="2. Module Mở rộng & Tự động hoá: Skill, Cron, Kanban, Giọng nói & Plugin"
       subtitle="Biến quy trình nội bộ lặp đi lặp lại thành công cụ tái sử dụng có kiểm soát"
       footerLeft={CAT_FOOTER}
       footerRight="5 / 8"
@@ -317,7 +317,7 @@ export function DilaCat06GatewayAndCloud() {
         <div className="col-span-7 rounded-2xl bg-white p-5 flex flex-col justify-between" style={{ border: '1px solid #CBD5E1', borderTop: '6px solid #7C3AED' }}>
           <div>
             <div className="flex items-center justify-between">
-              <h3 style={{ fontSize: '18.5px', fontWeight: 800, color: '#0F172A' }}>Gateway — 20 Kênh Chat Tích hợp Sẵn</h3>
+              <h3 style={{ fontSize: '18.5px', fontWeight: 800, color: '#0F172A' }}>Gateway: 20 Kênh Chat Tích hợp Sẵn</h3>
               <span className="px-2.5 py-0.5 rounded font-mono text-xs font-extrabold bg-purple-700 text-white">D1</span>
             </div>
             <div className="mt-4 grid grid-cols-4 gap-2.5">
@@ -421,7 +421,7 @@ export function DilaCat08Closing() {
             Chọn đúng bề mặt Dila cho đội ngũ của bạn
           </h1>
           <p className="mt-4" style={{ fontSize: '16px', color: '#CBD5E1', lineHeight: 1.58 }}>
-            Từ người dùng phổ thông trên App Desktop (D2) đến kỹ sư trên CLI/TUI/ACP (D1) và quản trị viên nhóm qua Dila Cloud (D3) — toàn bộ vận hành trên cùng chuẩn an toàn.
+            Từ người dùng phổ thông trên App Desktop (D2) đến kỹ sư trên CLI/TUI/ACP (D1) và quản trị viên nhóm qua Dila Cloud (D3), toàn bộ vận hành trên cùng chuẩn an toàn.
           </p>
         </div>
 
@@ -466,5 +466,5 @@ export const DILA_CATALOG_SLIDES: SlideDefinition[] = [
   { pageNumber: 5, section: 'architecture', sectionLabel: 'Mở rộng', shortTitle: '2. Skill, Cron, Kanban, Giọng nói & Rhai', theme: 'light', component: DilaCat05AutomationAndExtensions },
   { pageNumber: 6, section: 'architecture', sectionLabel: 'Đa kênh', shortTitle: '2. Gateway 20 kênh chat & Nền tảng Cloud', theme: 'light', component: DilaCat06GatewayAndCloud },
   { pageNumber: 7, section: 'results', sectionLabel: 'Chọn gói', shortTitle: '3. Ma trận chọn gói theo nhu cầu', theme: 'light', component: DilaCat07PlanSelection },
-  { pageNumber: 8, section: 'results', sectionLabel: 'Liên hệ', shortTitle: '4. Liên hệ tư vấn — DSoft', theme: 'dark', component: DilaCat08Closing },
+  { pageNumber: 8, section: 'results', sectionLabel: 'Liên hệ', shortTitle: '4. Liên hệ tư vấn · DSoft', theme: 'dark', component: DilaCat08Closing },
 ];

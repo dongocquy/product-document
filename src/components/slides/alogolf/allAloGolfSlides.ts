@@ -83,7 +83,7 @@ export const ALOGOLF_SECTIONS: { id: string; label: string; startSlide: number }
 ];
 
 export const ALL_ALOGOLF_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Trang bìa — AloGolf', theme: 'dark', component: AgSlide01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Trang bìa: AloGolf', theme: 'dark', component: AgSlide01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Giờ cao điểm & 4 điểm nghẽn', theme: 'light', component: AgSlide02Problem },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: '4 chặng trên một hệ thống', theme: 'light', component: AgSlide03UnifiedJourney },
   { pageNumber: 4, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Đặt tee time & trả tiền trước', theme: 'light', component: AgSlide04BookingPayment },
@@ -109,7 +109,7 @@ export const ALOGOLF_BROCHURE_SECTIONS = [
 ];
 
 export const ALOGOLF_BROCHURE_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — AloGolf Brochure', theme: 'dark', component: AgBrochure01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: AloGolf Brochure', theme: 'dark', component: AgBrochure01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Giá trị chính', shortTitle: 'Bốn việc giảm tải rõ nhất', theme: 'light', component: AgBrochure02FourWins },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Bản giao', shortTitle: '10 năng lực đã có trong bản giao', theme: 'light', component: AgBrochure03DeliveredScope },
   { pageNumber: 4, section: 'security', sectionLabel: 'Điều kiện', shortTitle: '4 điều kiện hạ tầng để vận hành', theme: 'light', component: AgBrochure04Prerequisites },
@@ -125,7 +125,7 @@ export const ALOGOLF_CATALOG_SECTIONS = [
 ];
 
 export const ALOGOLF_CATALOG_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — Danh mục 46 Phân hệ', theme: 'dark', component: AgCatalog01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: Danh mục 46 Phân hệ', theme: 'dark', component: AgCatalog01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: '5 bề mặt', shortTitle: 'Năm bề mặt người dùng', theme: 'light', component: AgCatalog02FiveSurfaces },
   { pageNumber: 3, section: 'architecture', sectionLabel: '46 module', shortTitle: 'Vận hành sân (11) & Caddie (5)', theme: 'light', component: AgCatalog03OpsAndCaddie },
   { pageNumber: 4, section: 'architecture', sectionLabel: '46 module', shortTitle: 'Khách hàng (5) & Tài chính (5)', theme: 'light', component: AgCatalog04CustomerAndFinance },
@@ -144,7 +144,7 @@ export const ALOGOLF_PROPOSAL_SECTIONS = [
 ];
 
 export const ALOGOLF_PROPOSAL_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — Đề xuất giải pháp AloGolf', theme: 'dark', component: AgProposal01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: Đề xuất giải pháp AloGolf', theme: 'dark', component: AgProposal01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Phạm vi', shortTitle: 'Khảo sát hiện trạng & 4 giai đoạn', theme: 'light', component: AgProposal02DiscoveryAndPhases },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Phạm vi', shortTitle: 'Trong phạm vi & Ngoài phạm vi', theme: 'light', component: AgProposal03InAndOutScope },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Kiến trúc', shortTitle: 'Kiến trúc Docker Swarm đề xuất', theme: 'light', component: AgProposal04Architecture },
@@ -165,7 +165,7 @@ export const ALOGOLF_DATASHEET_SECTIONS = [
 ];
 
 export const ALOGOLF_DATASHEET_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — Bảng thông số kỹ thuật', theme: 'dark', component: AgDatasheet01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: Bảng thông số kỹ thuật', theme: 'dark', component: AgDatasheet01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Công nghệ', shortTitle: 'Tổng quan Tech Stack', theme: 'light', component: AgDatasheet02Overview },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Hạ tầng', shortTitle: '12 thành phần & cổng dịch vụ', theme: 'light', component: AgDatasheet03ComponentsAndPorts },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'API', shortTitle: '81 Controllers · 444 Routes · WS', theme: 'light', component: AgDatasheet04ApiSpecs },
@@ -186,7 +186,7 @@ export const ALOGOLF_WHITEPAPER_SECTIONS = [
 ];
 
 export const ALOGOLF_WHITEPAPER_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — Nhịp chơi không phải cảm giác', theme: 'dark', component: AgWp01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: Nhịp chơi không phải cảm giác', theme: 'dark', component: AgWp01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Bài toán', shortTitle: 'Bài toán tiền & 3 lỗi ghi sổ tay', theme: 'light', component: AgWp02MoneyAndManualFlaws },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Phương pháp', shortTitle: '4 bước đo GPS & tách chờ tee/chơi hố', theme: 'light', component: AgWp03FourStepMeasurement },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Ngưỡng', shortTitle: '6 trạng thái & ngưỡng 60/180/300s', theme: 'light', component: AgWp04StatesAndThresholds },

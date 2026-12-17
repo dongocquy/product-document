@@ -66,6 +66,9 @@ interface SlidePresentationViewProps {
   doc: DocumentItem;
   pageNumber: number;
   sidebarOpen: boolean;
+  isFullscreen: boolean;
+  onToggleFullscreen: () => void;
+  onExitFullscreen: () => void;
   searchQuery: string;
   onSearchChange: (value: string) => void;
   stageWrapperRef: React.RefObject<HTMLDivElement | null>;
@@ -75,6 +78,9 @@ function SlidePresentationView({
   doc,
   pageNumber,
   sidebarOpen,
+  isFullscreen,
+  onToggleFullscreen,
+  onExitFullscreen,
   searchQuery,
   onSearchChange,
   stageWrapperRef,
@@ -126,11 +132,17 @@ function SlidePresentationView({
       } else if (e.key === 'End') {
         e.preventDefault();
         navigate(`${doc.route}/slide/${doc.slides.length}`);
+      } else if (e.key === 'Escape' && isFullscreen) {
+        e.preventDefault();
+        onExitFullscreen();
+      } else if ((e.key === 'f' || e.key === 'F') && !e.metaKey && !e.ctrlKey && !e.altKey) {
+        e.preventDefault();
+        onToggleFullscreen();
       }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [doc.route, doc.slides.length, goNext, goPrev, navigate]);
+  }, [doc.route, doc.slides.length, goNext, goPrev, isFullscreen, navigate, onExitFullscreen, onToggleFullscreen]);
 
   return (
     <div className="flex-1 flex min-h-0">
@@ -198,61 +210,119 @@ function SlidePresentationView({
         </aside>
       )}
 
-      {/* Center 16:9 Presentation Stage */}
+      {/* Center 16:9 Presentation Stage (Full-bleed overlay when fullscreen) */}
       <div
         ref={stageWrapperRef}
-        className="flex-1 flex flex-col items-center justify-center p-4 sm:p-6 lg:p-8 bg-slate-950 overflow-auto"
+        className={
+          isFullscreen
+            ? 'fixed inset-0 z-50 bg-black flex items-center justify-center overflow-hidden select-none'
+            : 'flex-1 flex flex-col items-center justify-center p-4 sm:p-6 lg:p-8 bg-slate-950 overflow-auto'
+        }
       >
-        <div className="w-full max-w-[1160px]">
-          <div className="rounded-xl overflow-hidden shadow-2xl ring-1 ring-slate-700/80 bg-slate-900">
-            <ScaledSlide>
-              <ActiveComponent />
-            </ScaledSlide>
-          </div>
+        {isFullscreen ? (
+          <>
+            <div
+              className="relative shadow-2xl"
+              style={{
+                width: 'min(100vw, calc(100vh * 16 / 9))',
+                height: 'min(100vh, calc(100vw * 9 / 16))',
+              }}
+            >
+              <ScaledSlide>
+                <ActiveComponent />
+              </ScaledSlide>
+            </div>
 
-          {/* Bottom Stage Stepper Bar */}
-          <div className="mt-4 flex items-center justify-between gap-4 text-xs text-slate-400">
-            <div className="flex items-center gap-2">
+            {/* Subtle Floating Fullscreen Controls */}
+            <div className="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex items-center gap-2 px-3 py-2 rounded-full bg-slate-950/80 hover:bg-slate-950/95 border border-slate-700/80 backdrop-blur-md shadow-2xl text-xs text-slate-200 opacity-35 hover:opacity-100 focus-within:opacity-100 transition-opacity duration-200">
               <button
                 type="button"
                 onClick={goPrev}
                 disabled={currentIndex === 0}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                className="p-1.5 rounded-full hover:bg-slate-800 disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                title="Trang trước (←)"
+                aria-label="Trang trước"
               >
-                <ChevronLeft className="w-3.5 h-3.5" />
-                <span>Trước</span>
+                <ChevronLeft className="w-4 h-4" />
               </button>
+              <span className="font-mono tabular-nums px-2 text-slate-100 font-semibold">
+                {String(activeSlide.pageNumber).padStart(2, '0')} / {doc.slides.length}
+              </span>
               <button
                 type="button"
                 onClick={goNext}
                 disabled={currentIndex === doc.slides.length - 1}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                className="p-1.5 rounded-full hover:bg-slate-800 disabled:opacity-30 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                title="Trang tiếp theo (→)"
+                aria-label="Trang tiếp theo"
               >
-                <span>Tiếp theo</span>
-                <ChevronRight className="w-3.5 h-3.5" />
+                <ChevronRight className="w-4 h-4" />
+              </button>
+              <div className="w-px h-4 bg-slate-700 mx-1" aria-hidden="true" />
+              <button
+                type="button"
+                onClick={onExitFullscreen}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full hover:bg-slate-800 text-slate-200 hover:text-white transition-colors cursor-pointer whitespace-nowrap"
+                title="Thoát toàn màn hình (Esc)"
+                aria-label="Thoát toàn màn hình"
+              >
+                <Minimize2 className="w-3.5 h-3.5" />
+                <span>Thoát</span>
               </button>
             </div>
-
-            <div className="hidden sm:flex items-center gap-3 flex-1 max-w-md mx-4">
-              <input
-                type="range"
-                min={1}
-                max={doc.slides.length}
-                value={activeSlide.pageNumber}
-                onChange={(e) => navigate(`${doc.route}/slide/${e.target.value}`)}
-                aria-label="Chuyển nhanh đến trang"
-                className="w-full accent-sky-500 cursor-pointer"
-              />
-              <span className="font-mono tabular-nums text-slate-300 shrink-0">
-                {String(activeSlide.pageNumber).padStart(2, '0')} / {doc.slides.length}
-              </span>
+          </>
+        ) : (
+          <div className="w-full max-w-[1160px]">
+            <div className="rounded-xl overflow-hidden shadow-2xl ring-1 ring-slate-700/80 bg-slate-900">
+              <ScaledSlide>
+                <ActiveComponent />
+              </ScaledSlide>
             </div>
 
-            <span className="hidden lg:inline text-slate-500">
-              Phím mũi tên ← / → để chuyển trang
-            </span>
+            {/* Bottom Stage Stepper Bar */}
+            <div className="mt-4 flex items-center justify-between gap-4 text-xs text-slate-400">
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={goPrev}
+                  disabled={currentIndex === 0}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                >
+                  <ChevronLeft className="w-3.5 h-3.5" />
+                  <span>Trước</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={goNext}
+                  disabled={currentIndex === doc.slides.length - 1}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-200 hover:bg-slate-800 disabled:opacity-35 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                >
+                  <span>Tiếp theo</span>
+                  <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <div className="hidden sm:flex items-center gap-3 flex-1 max-w-md mx-4">
+                <input
+                  type="range"
+                  min={1}
+                  max={doc.slides.length}
+                  value={activeSlide.pageNumber}
+                  onChange={(e) => navigate(`${doc.route}/slide/${e.target.value}`)}
+                  aria-label="Chuyển nhanh đến trang"
+                  className="w-full accent-sky-500 cursor-pointer"
+                />
+                <span className="font-mono tabular-nums text-slate-300 shrink-0">
+                  {String(activeSlide.pageNumber).padStart(2, '0')} / {doc.slides.length}
+                </span>
+              </div>
+
+              <span className="hidden lg:inline text-slate-500">
+                Phím ← / → chuyển trang · F toàn màn hình
+              </span>
+            </div>
           </div>
-        </div>
+        )}
       </div>
     </div>
   );
@@ -396,6 +466,7 @@ function DocumentViewerPage({
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [searchQuery, setSearchQuery] = useState('');
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const nativeFullscreenRef = useRef(false);
   const stageWrapperRef = useRef<HTMLDivElement>(null);
 
   // Reset local viewer state cleanly when switching between independent documents
@@ -440,21 +511,69 @@ function DocumentViewerPage({
   useEffect(() => {
     if (!doc || !activeSlide) return;
     if (subMode === 'scroll') {
-      document.title = `Cuộn toàn bộ — ${doc.shortName}`;
+      document.title = `Cuộn toàn bộ | ${doc.shortName}`;
     } else if (subMode === 'grid') {
-      document.title = `Lưới ${doc.pageCount} trang — ${doc.shortName}`;
+      document.title = `Lưới ${doc.pageCount} trang | ${doc.shortName}`;
     } else {
-      document.title = `Trang ${String(activeSlide.pageNumber).padStart(2, '0')} · ${activeSlide.shortTitle} — ${doc.shortName}`;
+      document.title = `Trang ${String(activeSlide.pageNumber).padStart(2, '0')} · ${activeSlide.shortTitle} | ${doc.shortName}`;
     }
   }, [doc, subMode, activeSlide]);
 
   useEffect(() => {
     const onFsChange = () => {
-      setIsFullscreen(Boolean(document.fullscreenElement));
+      const activeNative = Boolean(document.fullscreenElement);
+      if (activeNative) {
+        nativeFullscreenRef.current = true;
+        setIsFullscreen(true);
+      } else if (nativeFullscreenRef.current) {
+        nativeFullscreenRef.current = false;
+        setIsFullscreen(false);
+      }
     };
     document.addEventListener('fullscreenchange', onFsChange);
     return () => document.removeEventListener('fullscreenchange', onFsChange);
   }, []);
+
+  useEffect(() => {
+    if (subMode !== 'present' && isFullscreen) {
+      setIsFullscreen(false);
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      }
+    }
+  }, [subMode, isFullscreen]);
+
+  const exitFullscreen = useCallback(async () => {
+    setIsFullscreen(false);
+    nativeFullscreenRef.current = false;
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      }
+    } catch {
+      // Ignore exit error
+    }
+  }, []);
+
+  const toggleFullscreen = useCallback(async () => {
+    if (isFullscreen) {
+      await exitFullscreen();
+      return;
+    }
+
+    // Immediately activate full-bleed viewport presentation mode (works even inside iframes)
+    setIsFullscreen(true);
+
+    // Also request native browser fullscreen when allowed by the host environment
+    const node = stageWrapperRef.current ?? document.documentElement;
+    try {
+      if (node.requestFullscreen && !document.fullscreenElement) {
+        await node.requestFullscreen();
+      }
+    } catch {
+      // Seamless fallback: viewport-fullscreen overlay remains active
+    }
+  }, [exitFullscreen, isFullscreen]);
 
   if (!doc || !activeSlide) {
     return <Navigate to="/" replace />;
@@ -463,20 +582,6 @@ function DocumentViewerPage({
   if (isInvalidSlidePath) {
     return <Navigate to={`${doc.route}/slide/1`} replace />;
   }
-
-  const toggleFullscreen = async () => {
-    const node = stageWrapperRef.current;
-    if (!node) return;
-    try {
-      if (!document.fullscreenElement) {
-        await node.requestFullscreen();
-      } else {
-        await document.exitFullscreen();
-      }
-    } catch {
-      // Ignore if blocked by iframe policy
-    }
-  };
 
   return (
     <div className="flex-1 flex flex-col min-h-0">
@@ -675,6 +780,9 @@ function DocumentViewerPage({
           doc={doc}
           pageNumber={safePageNumber}
           sidebarOpen={sidebarOpen}
+          isFullscreen={isFullscreen}
+          onToggleFullscreen={toggleFullscreen}
+          onExitFullscreen={exitFullscreen}
           searchQuery={searchQuery}
           onSearchChange={setSearchQuery}
           stageWrapperRef={stageWrapperRef}
@@ -709,7 +817,7 @@ export default function App() {
 
   useEffect(() => {
     if (isIndexPage) {
-      document.title = 'Công ty TNHH Công nghệ DSoft — Thư viện Tài liệu Giải pháp';
+      document.title = 'Công ty TNHH Công nghệ DSoft · Thư viện Tài liệu Giải pháp';
     }
   }, [isIndexPage]);
 

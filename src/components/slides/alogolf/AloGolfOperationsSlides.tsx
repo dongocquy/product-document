@@ -27,7 +27,7 @@ export function AgSlide06KioskBagTag() {
     {
       num: '04',
       title: 'Lưu vết đầy đủ mọi lần đổi trạng thái',
-      desc: 'Ghi nhận thời điểm nhận túi, ra tee, về sân và trả túi — loại bỏ hoàn toàn nhầm túi giữa các khách.',
+      desc: 'Ghi nhận thời điểm nhận túi, ra tee, về sân và trả túi, loại bỏ hoàn toàn nhầm túi giữa các khách.',
       accent: '#EA580C',
     },
   ];
@@ -36,7 +36,7 @@ export function AgSlide06KioskBagTag() {
     <SlideFrameLight
       brand="alogolf"
       title="Khách quét bag tag ở kiosk, lễ tân không phải nhập tay"
-      subtitle="Giải tỏa hàng chờ sáng cuối tuần — Quét thẻ, nhận túi gậy, ra tee nhanh gọn và không nhầm khách"
+      subtitle="Giải tỏa hàng chờ sáng cuối tuần: quét thẻ, nhận túi gậy, ra tee nhanh gọn và không nhầm khách"
       footerRight="6 / 15"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -169,7 +169,7 @@ export function AgSlide07PaceOfPlay() {
     <SlideFrameLight
       brand="alogolf"
       title="Bảng nhịp chơi cho biết flight nào chậm ngay lúc nó chậm"
-      subtitle="GPS xe buggy cập nhật liên tục — Đo đủ 3 mốc Tee · Fairway · Green và 6 trạng thái từ Đang chờ đến SOS"
+      subtitle="GPS xe buggy cập nhật liên tục, đo đủ 3 mốc Tee · Fairway · Green và 6 trạng thái từ Đang chờ đến SOS"
       footerRight="7 / 15"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -287,7 +287,7 @@ export function AgSlide07PaceOfPlay() {
                     ]}
                   />
                   <UseCaseSection
-                    title="Cảnh báo trực quan theo định mức"
+                    title="Cảnh báo màu theo định mức"
                     bullets={[
                       'Flight vượt định mức thời gian tự đổi màu cảnh báo trên bảng',
                       'Vượt ngưỡng nặng tự nâng lên trạng thái SOS để marshal xử lý ngay',
@@ -348,7 +348,7 @@ export function AgSlide08CaddieApp() {
     {
       num: '03',
       title: 'Bấm giờ từng mốc cú đánh (tùy chọn)',
-      sub: 'Bật/tắt linh hoạt theo chính sách sân',
+      sub: 'Bật/tắt tùy theo chính sách sân',
       headerGradient: 'linear-gradient(90deg, #F86D5E 0%, #FDBA74 100%)',
       borderColor: '#FDBA74',
       bulletColor: '#F43F5E',
@@ -375,7 +375,7 @@ export function AgSlide08CaddieApp() {
     <SlideFrameLight
       brand="alogolf"
       title="Caddie nhận flight và nhập điểm trên điện thoại"
-      subtitle="Thiết kế riêng cho nhân sự làm việc ngoài sân — Không ngồi máy tính, không chép lại sổ tay cuối ngày"
+      subtitle="Thiết kế riêng cho nhân sự làm việc ngoài sân: không ngồi máy tính, không chép lại sổ tay cuối ngày"
       footerRight="8 / 15"
     >
       <div className="grid grid-cols-2 gap-6 py-2">
@@ -448,7 +448,7 @@ export function AgSlide09UnifiedBilling() {
     <SlideFrameLight
       brand="alogolf"
       title="Tiền của một lượt chơi gom về một chỗ"
-      subtitle="Gom 5 loại phí vào đúng một lượt chơi — POS nhà hàng, xuất hóa đơn VAT và đối soát tự động từng giao dịch"
+      subtitle="Gom 5 loại phí vào đúng một lượt chơi: POS nhà hàng, xuất hóa đơn VAT và đối soát tự động từng giao dịch"
       footerRight="9 / 15"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -534,7 +534,7 @@ export function AgSlide09UnifiedBilling() {
                     title="Cổng thanh toán PayOS & SePay"
                     bullets={[
                       'Nhận chuyển khoản QR tự động qua PayOS và SePay',
-                      'Đối soát chính xác theo từng giao dịch — không còn dò sao kê thủ công',
+                      'Đối soát chính xác theo từng giao dịch, không còn dò sao kê thủ công',
                     ]}
                   />
                 </div>
@@ -577,7 +577,7 @@ export function AgSlide10Memberships() {
     {
       num: '02',
       title: 'Khách quen tự hiện ngay khi đặt sân',
-      badge: 'Nhận diện tức thì tại quầy',
+      badge: 'Nhận diện ngay tại quầy',
       badgeColor: '#0D9488',
       ribbon: 'linear-gradient(135deg, #0D9488 0%, #22C55E 100%)',
       border: '#4ADE80',
@@ -598,7 +598,7 @@ export function AgSlide10Memberships() {
     <SlideFrameLight
       brand="alogolf"
       title="Hội viên và gói chơi nằm cùng chỗ với lịch đặt sân"
-      subtitle="Sân golf sống bằng khách quay lại — Mọi thông tin hội viên hiển thị ngay tại thời điểm đặt tee time"
+      subtitle="Sân golf sống bằng khách quay lại; mọi thông tin hội viên hiển thị ngay tại thời điểm đặt tee time"
       footerRight="10 / 15"
     >
       <div className="flex flex-col justify-between h-full py-2">

@@ -66,7 +66,7 @@ export function DilaProp02ContextAndNeeds() {
     <SlideFrameLight
       brand="dila"
       title="1. Tóm tắt điều hành & 2. Hiểu biết về nhu cầu khảo sát"
-      subtitle="Điền sau buổi khảo sát — mỗi dòng nhu cầu cần được đại diện khách hàng xác nhận trước khi chốt phạm vi"
+      subtitle="Điền sau buổi khảo sát. Mỗi dòng nhu cầu cần được đại diện khách hàng xác nhận trước khi chốt phạm vi"
       footerLeft={PROP_FOOTER}
       footerRight="2 / 10"
     >
@@ -155,7 +155,7 @@ export function DilaProp04SafetyAndSkills() {
     ['Chế độ mặc định', 'Chấp nhận sửa cho nhân viên nghiệp vụ; Thủ công cho nhóm xử lý dữ liệu nhạy cảm'],
     ['Chế độ Toàn quyền', '[Tắt hoàn toàn / Chỉ cấp cho nhóm IT có lý do kỹ thuật]'],
     ['Thư mục làm việc', 'Giới hạn cứng trong [đường dẫn thư mục dự án] (sandbox chặn ~/.ssh, .env)'],
-    ['Lệnh phá huỷ', 'Chặn tuyệt đối ở mọi chế độ — không cho phép cấu hình tắt'],
+    ['Lệnh phá huỷ', 'Chặn tuyệt đối ở mọi chế độ, không cho phép cấu hình tắt'],
     ['Dữ liệu hội thoại', 'Lưu cục bộ trên máy từng người; Dila Cloud không lưu nội dung hội thoại'],
   ];
 
@@ -225,7 +225,7 @@ export function DilaProp05PricingAndCost() {
     <SlideFrameLight
       brand="dila"
       title="4. Gói sử dụng (4.1) & Cấu trúc Bảng chi phí dự kiến (4.2)"
-      subtitle="Thanh toán trực tuyến chưa mở — hiện thanh toán chuyển khoản, DSoft kích hoạt gói ngay sau khi nhận tiền"
+      subtitle="Thanh toán trực tuyến chưa mở. Hiện thanh toán chuyển khoản, DSoft kích hoạt gói ngay sau khi nhận tiền"
       footerLeft={PROP_FOOTER}
       footerRight="5 / 10"
     >
@@ -372,7 +372,7 @@ export function DilaProp07Acceptance() {
  */
 export function DilaProp08Sla() {
   const rows = [
-    ['Thời gian hoạt động Dila Cloud', '[%/tháng — Chủ sản phẩm điền theo gói Enterprise]'],
+    ['Thời gian hoạt động Dila Cloud', '[%/tháng, chủ sản phẩm điền theo gói Enterprise]'],
     ['Kênh hỗ trợ chính thức', 'support@dsoft.ai.vn · [giờ làm việc cam kết]'],
     ['Thời gian phản hồi lần đầu', '[Sự cố nghiêm trọng: … giờ · Sự cố thường: … giờ]'],
     ['Thời gian khắc phục mục tiêu', '[Thời gian khắc phục theo mức độ ưu tiên]'],
@@ -382,7 +382,7 @@ export function DilaProp08Sla() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="7. Khung Cam kết dịch vụ (SLA) — [CHỦ SẢN PHẨM CHỐT]"
+      title="7. Khung Cam kết dịch vụ (SLA) [CHỦ SẢN PHẨM CHỐT]"
       subtitle="Cảnh báo minh bạch: không gửi mục này cho khách hàng khi chưa điền đầy đủ mức cam kết được phê duyệt"
       footerLeft={PROP_FOOTER}
       footerRight="8 / 10"

@@ -252,7 +252,7 @@ export function AgProposal03InAndOutScope() {
             {outScope.map((item, i) => (
               <div key={i} className="flex items-start gap-3">
                 <span className="w-6 h-6 rounded-full bg-orange-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
-                  —
+                  -
                 </span>
                 <span style={{ fontSize: '15px', color: '#334155', lineHeight: 1.45 }}>{item}</span>
               </div>
@@ -272,7 +272,7 @@ export function AgProposal04Architecture() {
     <SlideFrameLight
       brand="alogolf"
       title="3. Kiến trúc hệ thống đề xuất"
-      subtitle="Container hóa Docker Swarm trên VPS — Cập nhật start-first cùng healthcheck để không cắt phiên đang dùng"
+      subtitle="Container hóa Docker Swarm trên VPS; cập nhật start-first cùng healthcheck để không cắt phiên đang dùng"
       footerLeft={PROPOSAL_FOOTER}
       footerRight="4 / 10"
     >
@@ -443,7 +443,7 @@ export function AgProposal06CostStructure() {
     <SlideFrameLight
       brand="alogolf"
       title="5. Cấu trúc chi phí tách bạch 3 khoản"
-      subtitle="AloGolf không áp bảng giá cố định công khai — Đề xuất tách rõ 3 khoản để hai bên thống nhất minh bạch"
+      subtitle="AloGolf không áp bảng giá cố định công khai; đề xuất tách rõ 3 khoản để hai bên thống nhất minh bạch"
       footerLeft={PROPOSAL_FOOTER}
       footerRight="6 / 10"
     >

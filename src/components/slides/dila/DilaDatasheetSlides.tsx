@@ -19,7 +19,7 @@ export function DilaDs01Cover() {
         </div>
 
         <h1 style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '62px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.08 }}>
-          Dila — Datasheet Kỹ thuật
+          Dila · Datasheet Kỹ thuật
         </h1>
 
         <h2
@@ -59,8 +59,8 @@ export function DilaDs02OverviewAndReq() {
   ];
 
   const reqs = [
-    ['macOS', '12.0 trở lên (x86_64 & arm64) — Bản phát hành hiện có'],
-    ['Windows / Linux', 'Windows 10+ (WebView2 tự tải) / Linux AppImage — Build theo yêu cầu'],
+    ['macOS', '12.0 trở lên (x86_64 & arm64). Bản phát hành hiện có'],
+    ['Windows / Linux', 'Windows 10+ (WebView2 tự tải) / Linux AppImage. Build theo yêu cầu'],
     ['Runtime & Tài nguyên', '0 runtime ngoài (không cần Python/Node) · RAM ≥ 4 GB trống · Đĩa ≥ 300 MB (mục tiêu)'],
     ['Mạng & Cổng cục bộ', 'Cần Internet gọi model (offline vẫn mở app, báo lỗi rõ) · Chỉ bind 127.0.0.1 cổng ngẫu nhiên, không mở ra LAN'],
   ];
@@ -69,7 +69,7 @@ export function DilaDs02OverviewAndReq() {
     <SlideFrameLight
       brand="dila"
       title="1. Tổng quan kiến trúc & 2. Yêu cầu hệ thống"
-      subtitle="Một binary Rust gọn nhẹ không phụ thuộc Python hay Node — chỉ lắng nghe nội bộ trên 127.0.0.1"
+      subtitle="Một binary Rust gọn nhẹ, không phụ thuộc Python hay Node, chỉ lắng nghe nội bộ trên 127.0.0.1"
       footerLeft={DS_FOOTER}
       footerRight="2 / 10"
     >
@@ -124,8 +124,8 @@ export function DilaDs03PerfAndCapacity() {
     ['Tác vụ song song / tài khoản', 'Free 1 · Starter 2 · Pro 3 · Premium 4 · Team 6'],
     ['Cửa sổ ngữ cảnh', 'Free 40.000 token · Các gói trả phí 128.000 token'],
     ['Số lần gọi mỗi phút (RPM)', 'Free 10 · Starter 20 · Pro 30 · Premium 40 · Team 60'],
-    ['Phiên chạy song song trong app', 'Có — trạng thái sống được giữ nguyên khi chuyển phiên'],
-    ['Nhiều người dùng chung máy', 'Không dùng chung lõi — mỗi người tách biệt một profile'],
+    ['Phiên chạy song song trong app', 'Có. Trạng thái sống được giữ nguyên khi chuyển phiên'],
+    ['Nhiều người dùng chung máy', 'Không dùng chung lõi, mỗi người tách biệt một profile'],
     ['Tải đồng thời của Dila Cloud', '[CHƯA ĐO]'],
   ];
 
@@ -175,7 +175,7 @@ export function DilaDs03PerfAndCapacity() {
  */
 export function DilaDs04SecurityCore() {
   const rows = [
-    ['Danh sách cấm tuyệt đối', 'rm -rf /, mkfs, dd ghi đĩa, fork bomb — chặn cứng ở mọi chế độ kể cả Toàn quyền (yolo).'],
+    ['Danh sách cấm tuyệt đối', 'rm -rf /, mkfs, dd ghi đĩa, fork bomb bị chặn cứng ở mọi chế độ kể cả Toàn quyền (yolo).'],
     ['Phân tầng công cụ', 'Tầng 1 chỉ đọc · Tầng 2 ghi trong workspace · Tầng 3 nguy hiểm. Công cụ chưa nhận diện mặc định Tầng 3.'],
     ['Ma trận chế độ 5×3', '5 chế độ (manual, acceptEdits, auto, plan, yolo) × 3 tầng công cụ áp đồng nhất cho app, TUI, API và gateway.'],
     ['Duyệt thông minh', 'Phân loại lệnh mơ hồ bằng model phụ. Nếu xảy ra lỗi hoặc quá hạn thời gian thì mặc định quay về hỏi người dùng.'],
@@ -185,8 +185,8 @@ export function DilaDs04SecurityCore() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="5. Bảo mật cốt lõi — Cổng thực thi, Ma trận 5×3 & Danh sách cấm"
-      subtitle="Hành vi thực tế trong Build 0.0.741 — kiểm soát đồng đều trên mọi bề mặt giao tiếp"
+      title="5. Bảo mật cốt lõi: Cổng thực thi, Ma trận 5×3 & Danh sách cấm"
+      subtitle="Hành vi thực tế trong Build 0.0.741, kiểm soát đồng đều trên mọi bề mặt giao tiếp"
       footerLeft={DS_FOOTER}
       footerRight="4 / 10"
     >
@@ -309,7 +309,7 @@ export function DilaDs07Integrations() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="7. Thông số Tích hợp — Drive, Email, MCP, API, ACP & 20 Kênh chat"
+      title="7. Thông số Tích hợp: Drive, Email, MCP, API, ACP & 20 Kênh chat"
       subtitle="Mọi công cụ tích hợp đều đi qua cùng cổng kiểm soát an toàn và sandbox đường dẫn"
       footerLeft={DS_FOOTER}
       footerRight="7 / 10"
@@ -338,7 +338,7 @@ export function DilaDs08QuotaTable() {
     ['Pro', '199.000đ', '1.000.000', '3.250.000', '13.000.000', '3', '30'],
     ['Premium', '399.000đ', '2.000.000', '7.000.000', '28.000.000', '4', '40'],
     ['Team (5 người)', '990.000đ', '5.000.000', '18.000.000', '72.000.000', '6', '60'],
-    ['Enterprise', 'Hợp đồng', 'Theo hợp đồng', '—', '—', '—', '—'],
+    ['Enterprise', 'Hợp đồng', 'Theo hợp đồng', '-', '-', '-', '-'],
   ];
 
   return (
@@ -421,7 +421,7 @@ export function DilaDs09QuotaBehavior() {
               1 Request = 1 Tin nhắn người dùng
             </h3>
             <p className="mt-2" style={{ fontSize: '14px', color: '#475569', lineHeight: 1.5 }}>
-              Một tin nhắn của người dùng có thể kích hoạt agent gọi model nhiều bước liên tiếp để đọc tệp, kiểm tra và hoàn thành việc — hệ thống vẫn chỉ tính là <strong>một request duy nhất</strong>.
+              Một tin nhắn của người dùng có thể kích hoạt agent gọi model nhiều bước liên tiếp để đọc tệp, kiểm tra và hoàn thành việc. Hệ thống vẫn chỉ tính là <strong>một request duy nhất</strong>.
             </p>
           </div>
 
@@ -515,7 +515,7 @@ export const DILA_DATASHEET_SECTIONS = [
 ];
 
 export const DILA_DATASHEET_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Bìa', shortTitle: 'Dila — Datasheet kỹ thuật v1.0', theme: 'dark', component: DilaDs01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Bìa', shortTitle: 'Dila · Datasheet kỹ thuật v1.0', theme: 'dark', component: DilaDs01Cover },
   { pageNumber: 2, section: 'architecture', sectionLabel: 'Hệ thống', shortTitle: '1. Tổng quan & 2. Yêu cầu hệ thống', theme: 'light', component: DilaDs02OverviewAndReq },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Hiệu năng', shortTitle: '3. Hiệu năng [CHƯA ĐO] & 4. Giới hạn', theme: 'light', component: DilaDs03PerfAndCapacity },
   { pageNumber: 4, section: 'security', sectionLabel: 'Bảo mật', shortTitle: '5. Bảo mật cốt lõi & Ma trận 5×3', theme: 'light', component: DilaDs04SecurityCore },

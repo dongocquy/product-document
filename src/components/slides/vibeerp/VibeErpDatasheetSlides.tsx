@@ -97,7 +97,7 @@ export function VeDs02Overview() {
     <SlideFrameLight
       brand="vibeerp"
       title="1. Tổng quan công nghệ & kiến trúc phần mềm"
-      subtitle="Thông số trích xuất trực tiếp từ mã nguồn — phiên bản đang chạy công bố tại endpoint /api/v1/health"
+      subtitle="Thông số trích xuất trực tiếp từ mã nguồn; phiên bản đang chạy công bố tại endpoint /api/v1/health"
       footerLeft={DS_FOOTER}
       footerRight="2 / 10"
     >
@@ -315,7 +315,7 @@ export function VeDs05Api() {
     <SlideFrameLight
       brand="vibeerp"
       title="4. Giao diện lập trình REST /api/v1 & MCP Endpoint"
-      subtitle="Mọi endpoint trừ nhóm xác thực đều yêu cầu JWT — mã lỗi trả về theo cấu trúc thống nhất, không lộ stacktrace"
+      subtitle="Mọi endpoint trừ nhóm xác thực đều yêu cầu JWT; mã lỗi trả về theo cấu trúc thống nhất, không lộ stacktrace"
       footerLeft={DS_FOOTER}
       footerRight="5 / 10"
     >
@@ -372,13 +372,13 @@ export function VeDs06DataModel() {
     {
       num: '03',
       title: 'Ánh xạ tự động camelCase ↔ snake_case',
-      desc: 'Tên trường trong JSON API sử dụng camelCase, cột cơ sở dữ liệu dùng snake_case — hệ thống chuyển đổi tự động và nhất quán.',
+      desc: 'Tên trường trong JSON API sử dụng camelCase, cột cơ sở dữ liệu dùng snake_case; hệ thống chuyển đổi tự động và nhất quán.',
       color: '#0D9488',
     },
     {
       num: '04',
       title: 'Quan hệ nhiều-một tự bổ sung {field}_display',
-      desc: 'Khi truy vấn bản ghi có khóa ngoại, API tự trả kèm trường {field}_display để giao diện hiển thị tên trực quan thay vì ID thô.',
+      desc: 'Khi truy vấn bản ghi có khóa ngoại, API tự trả kèm trường {field}_display để giao diện hiển thị tên rõ ràng thay vì ID thô.',
       color: '#EA580C',
     },
     {
@@ -497,7 +497,7 @@ export function VeDs08BackupAndIntegrations() {
     ['Platform VibeERP', 'ERP → Platform', 'Xác thực license, lấy profile provision và kiểm tra phiên bản'],
     ['MCP Client', 'Client → ERP', 'Claude Code, Cursor, Antigravity hoặc client MCP chuẩn bất kỳ'],
     ['Gotenberg', 'ERP → Gotenberg', 'Xuất báo cáo PDF khi máy chủ không cài Chrome/Chromium'],
-    ['Email / SMS / Webhook', 'ERP → Dịch vụ ngoài', 'Cấu hình linh hoạt trong phân hệ quy tắc thông báo'],
+    ['Email / SMS / Webhook', 'ERP → Dịch vụ ngoài', 'Tự cấu hình trong phân hệ quy tắc thông báo'],
   ];
 
   return (
@@ -618,7 +618,7 @@ export function VeDs09OpsAndCompliance() {
             11. Tuân thủ
           </div>
           <p style={{ fontSize: '13.8px', color: '#14532D', lineHeight: 1.5 }}>
-            Phần mềm hỗ trợ nghiệp vụ kế toán theo <strong>TT99/2025</strong>, <strong>TT133/2016</strong>, <strong>TT88/2021</strong> và giữ <strong>TT200/2014</strong> để đọc dữ liệu cũ. Mức độ tuân thủ của một đơn vị cụ thể còn phụ thuộc chứng từ gốc, quy trình nội bộ và người hành nghề kế toán — VibeERP không cung cấp dịch vụ kiểm toán hay tư vấn thuế.
+            Phần mềm hỗ trợ nghiệp vụ kế toán theo <strong>TT99/2025</strong>, <strong>TT133/2016</strong>, <strong>TT88/2021</strong> và giữ <strong>TT200/2014</strong> để đọc dữ liệu cũ. Mức độ tuân thủ của một đơn vị cụ thể còn phụ thuộc chứng từ gốc, quy trình nội bộ và người hành nghề kế toán; VibeERP không cung cấp dịch vụ kiểm toán hay tư vấn thuế.
           </p>
         </div>
       </div>
@@ -679,7 +679,7 @@ export const VIBEERP_DATASHEET_SECTIONS = [
 ];
 
 export const VIBEERP_DATASHEET_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — VibeERP Datasheet v1.0', theme: 'dark', component: VeDs01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: VibeERP Datasheet v1.0', theme: 'dark', component: VeDs01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: '1. Tổng quan công nghệ (Go / React / PG16)', theme: 'light', component: VeDs02Overview },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Thành phần', shortTitle: '2. Chín thành phần cốt lõi', theme: 'light', component: VeDs03Components },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Hạ tầng', shortTitle: '3. Yêu cầu hạ tầng Cloud & On-Premise', theme: 'light', component: VeDs04Infrastructure },

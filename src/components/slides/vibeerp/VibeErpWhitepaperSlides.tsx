@@ -113,7 +113,7 @@ export function VeWp02ExecutiveSummary() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Tóm tắt điều hành — Ba chuyển dịch đồng thời 2026–2028"
+      title="Tóm tắt điều hành: Ba chuyển dịch đồng thời 2026–2028"
       subtitle="Đặt định nghĩa nghiệp vụ vào dữ liệu cấu hình để một thay đổi nhỏ không phải chờ một dự án lập trình"
       footerLeft={WP_FOOTER}
       footerRight="2 / 10"
@@ -187,7 +187,7 @@ export function VeWp03CadenceGap() {
     <SlideFrameLight
       brand="vibeerp"
       title="1. Khoảng cách giữa nhịp nghiệp vụ và nhịp phát hành"
-      subtitle="Một doanh nghiệp 50 người thường có 3–5 phần mềm (kế toán, bán hàng, nhân sự, kho, Excel) — mọi thay đổi nhỏ rơi vào 3 bẫy"
+      subtitle="Một doanh nghiệp 50 người thường có 3–5 phần mềm (kế toán, bán hàng, nhân sự, kho, Excel); mọi thay đổi nhỏ rơi vào 3 bẫy"
       footerLeft={WP_FOOTER}
       footerRight="3 / 10"
     >
@@ -212,10 +212,10 @@ export function VeWp03CadenceGap() {
 
         <div className="rounded-2xl p-6 mt-5" style={{ backgroundColor: '#0F172A', color: '#FFFFFF' }}>
           <div style={{ fontSize: '13px', fontWeight: 800, color: '#56E0C4', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
-            Gốc rễ chi phí thực sự
+            Gốc rễ chi phí
           </div>
           <p style={{ fontSize: '15px', color: '#E2E8F0', marginTop: '6px', lineHeight: 1.5 }}>
-            Phần lớn yêu cầu rất nhỏ về kỹ thuật: thêm một trường <strong>"mã dự án"</strong> vào đơn hàng, đổi cách tính chiết khấu hay thêm mẫu in. Cái tốn kém nằm ở <strong>quy trình phát hành</strong> — vì mọi sửa đổi phải đi qua migration, giao diện, báo cáo, phân quyền và kiểm thử nên bị đối xử như một dự án.
+            Phần lớn yêu cầu rất nhỏ về kỹ thuật: thêm một trường <strong>"mã dự án"</strong> vào đơn hàng, đổi cách tính chiết khấu hay thêm mẫu in. Cái tốn kém nằm ở <strong>quy trình phát hành</strong>, vì mọi sửa đổi phải đi qua migration, giao diện, báo cáo, phân quyền và kiểm thử nên bị đối xử như một dự án.
           </p>
         </div>
       </div>
@@ -231,7 +231,7 @@ export function VeWp04WhyPackagedIsSlow() {
     <SlideFrameLight
       brand="vibeerp"
       title="2. Vì sao phần mềm đóng gói chậm: Bài toán số điểm chạm"
-      subtitle="Chi phí thật của một thay đổi nhỏ nằm ở số điểm chạm phải sửa đồng bộ — Metadata đảo ngược hoàn toàn quan hệ này"
+      subtitle="Chi phí thật của một thay đổi nhỏ nằm ở số điểm chạm phải sửa đồng bộ; Metadata đảo ngược hoàn toàn quan hệ này"
       footerLeft={WP_FOOTER}
       footerRight="4 / 10"
     >
@@ -323,7 +323,7 @@ export function VeWp05MetadataInPractice() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="3. Metadata trong thực tế vận hành — Không chỉ là khẩu hiệu"
+      title="3. Metadata trong thực tế vận hành, không chỉ là khẩu hiệu"
       subtitle="Từ một file JSON Schema duy nhất, VibeERP tự động vận hành đồng bộ 6 cơ chế và giữ nhất quán nhiều kênh dùng"
       footerLeft={WP_FOOTER}
       footerRight="5 / 10"
@@ -365,7 +365,7 @@ export function VeWp05MetadataInPractice() {
               3.2 Một định nghĩa, năm nơi dùng nhất quán
             </div>
             <p style={{ fontSize: '12.6px', color: '#14532D', marginTop: '4px', lineHeight: 1.45 }}>
-              Cùng một schema phục vụ giao diện web, API ngoài, báo cáo, phân quyền theo trường và tool AI — giải quyết bài toán nhất quán chứ không chỉ tốc độ.
+              Cùng một schema phục vụ giao diện web, API ngoài, báo cáo, phân quyền theo trường và tool AI, giải quyết bài toán nhất quán chứ không chỉ tốc độ.
             </p>
           </div>
         </div>
@@ -381,7 +381,7 @@ export function VeWp06Accounting2026() {
   const regimes = [
     ['TT99/2025', '215 tài khoản', 'B01 · 38 chỉ tiêu', 'Áp dụng cho doanh nghiệp từ đầu năm 2026', '#1D4ED8'],
     ['TT133/2016', '121 tài khoản', 'B01-DNN · 27 chỉ tiêu', 'Áp dụng cho doanh nghiệp nhỏ và vừa (SME)', '#0284C7'],
-    ['TT88/2021', 'Sổ S1–S7', 'Không công nợ / VAT khấu trừ', 'Hộ kinh doanh — hóa đơn mua cộng thẳng chi phí', '#0D9488'],
+    ['TT88/2021', 'Sổ S1–S7', 'Không công nợ / VAT khấu trừ', 'Hộ kinh doanh: hóa đơn mua cộng thẳng chi phí', '#0D9488'],
     ['TT200/2014', 'Lưu trữ lịch sử', 'Đọc đối chiếu dữ liệu cũ', 'Giữ nguyên khả năng tra cứu số liệu các năm trước', '#475569'],
   ];
 
@@ -421,7 +421,7 @@ export function VeWp06Accounting2026() {
             QUAN ĐIỂM THỰC TẾ
           </div>
           <p style={{ fontSize: '13.6px', color: '#1E293B', lineHeight: 1.5 }}>
-            Đổi chế độ kế toán trở thành <strong>thêm một dòng dữ liệu có ngày hiệu lực</strong> thay vì một dự án chuyển đổi mã nguồn. Dù vậy, chứng từ cũ vẫn cần đối soát, số dư vẫn phải chuyển và người hành nghề kế toán vẫn phải kiểm tra — phần mềm chỉ đảm bảo phần cấu hình không trở thành nút thắt.
+            Đổi chế độ kế toán trở thành <strong>thêm một dòng dữ liệu có ngày hiệu lực</strong> thay vì một dự án chuyển đổi mã nguồn. Dù vậy, chứng từ cũ vẫn cần đối soát, số dư vẫn phải chuyển và người hành nghề kế toán vẫn phải kiểm tra; phần mềm chỉ đảm bảo phần cấu hình không trở thành nút thắt.
           </p>
         </div>
       </div>
@@ -443,7 +443,7 @@ export function VeWp07AiAgentChannel() {
     {
       num: '02',
       title: 'AI dựng đối tượng, con người chốt nghiệp vụ',
-      desc: 'AI có thể tạo schema rất nhanh nhưng không thể tự quyết định thời điểm ghi nhận doanh thu của doanh nghiệp — quyết định đó vẫn thuộc về kế toán trưởng.',
+      desc: 'AI có thể tạo schema rất nhanh nhưng không thể tự quyết định thời điểm ghi nhận doanh thu của doanh nghiệp; quyết định đó vẫn thuộc về kế toán trưởng.',
       color: '#0D9488',
     },
     {
@@ -518,7 +518,7 @@ export function VeWp08Metrics12Weeks() {
     <SlideFrameLight
       brand="vibeerp"
       title="6. Đo bằng gì sau 12 tuần chạy thử?"
-      subtitle="Không có benchmark chung nào đúng với mọi doanh nghiệp — cách đánh giá trung thực nhất là đo 4 chỉ số trên dữ liệu thật"
+      subtitle="Không có benchmark chung nào đúng với mọi doanh nghiệp; cách đánh giá trung thực nhất là đo 4 chỉ số trên dữ liệu thật"
       footerLeft={WP_FOOTER}
       footerRight="8 / 10"
     >
@@ -553,7 +553,7 @@ export function VeWp08Metrics12Weeks() {
         >
           <span style={{ fontSize: '13.8px', fontWeight: 800, color: '#991B1B' }}>Cảnh báo tránh KPI hình thức: </span>
           <span style={{ fontSize: '13.6px', color: '#7F1D1D' }}>
-            Đừng đặt mục tiêu khẩu hiệu kiểu &ldquo;giảm 50% thời gian&rdquo; — mục tiêu đó không thể kiểm chứng khách quan và chỉ tạo áp lực báo cáo sai lệch.
+            Đừng đặt mục tiêu khẩu hiệu kiểu &ldquo;giảm 50% thời gian&rdquo;, vì mục tiêu đó không thể kiểm chứng khách quan và chỉ tạo áp lực báo cáo sai lệch.
           </span>
         </div>
       </div>
@@ -569,7 +569,7 @@ export function VeWp09FourRisks() {
     {
       num: '01',
       title: 'Schema loạn nếu thiếu kỷ luật',
-      desc: 'Ai cũng tạo được đối tượng đồng nghĩa ai cũng có thể tạo đối tượng trùng tên, sai kiểu dữ liệu hoặc thiếu quan hệ. Bắt buộc cần quy ước đặt tên, người duyệt schema và rà soát định kỳ — Studio không thay thế quản trị dữ liệu.',
+      desc: 'Ai cũng tạo được đối tượng đồng nghĩa ai cũng có thể tạo đối tượng trùng tên, sai kiểu dữ liệu hoặc thiếu quan hệ. Bắt buộc cần quy ước đặt tên, người duyệt schema và rà soát định kỳ; Studio không thay thế quản trị dữ liệu.',
       color: '#DC2626',
     },
     {
@@ -587,7 +587,7 @@ export function VeWp09FourRisks() {
     {
       num: '04',
       title: 'Kỳ vọng sai về năng lực tạo quy trình',
-      desc: 'Metadata không biến một doanh nghiệp chưa có quy trình thành có quy trình — nó chỉ làm việc hiện thực hóa quy trình rẻ hơn. Đầu vào là quy trình mơ hồ thì đầu ra chỉ là phần mềm mơ hồ nhanh hơn.',
+      desc: 'Metadata không biến một doanh nghiệp chưa có quy trình thành có quy trình; nó chỉ làm việc hiện thực hóa quy trình rẻ hơn. Đầu vào là quy trình mơ hồ thì đầu ra chỉ là phần mềm mơ hồ nhanh hơn.',
       color: '#7C3AED',
     },
   ];
@@ -596,7 +596,7 @@ export function VeWp09FourRisks() {
     <SlideFrameLight
       brand="vibeerp"
       title="7. Bốn rủi ro thực tế của cách tiếp cận Metadata"
-      subtitle="Một sách trắng chỉ nói ưu điểm là tài liệu bán hàng — bốn rủi ro sau là thật và doanh nghiệp cần chủ động quản trị"
+      subtitle="Một sách trắng chỉ nói ưu điểm là tài liệu bán hàng; bốn rủi ro sau là thật và doanh nghiệp cần chủ động quản trị"
       footerLeft={WP_FOOTER}
       footerRight="9 / 10"
     >
@@ -628,7 +628,7 @@ export function VeWp10ConclusionAndSources() {
   const takeaways = [
     'Đặt định nghĩa nghiệp vụ ở nơi người nghiệp vụ sửa được, vì đó chính là nơi thay đổi phát sinh.',
     'Cách làm metadata chỉ đáng tin khi đi kèm quản trị schema, nhật ký kiểm toán và phân quyền chặt.',
-    'AI Agent rút ngắn khoảng cách giữa người mô tả và hệ thống — không thay thế người ra quyết định.',
+    'AI Agent rút ngắn khoảng cách giữa người mô tả và hệ thống, không thay thế người ra quyết định.',
   ];
 
   const sources = [
@@ -647,7 +647,7 @@ export function VeWp10ConclusionAndSources() {
             8. Kết luận &amp; Khuyến nghị kiểm chứng
           </span>
           <h1 className="mt-2" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '36px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.2 }}>
-            Chạy thử 12 tuần trên một nghiệp vụ hẹp — trung thực hơn mọi bản demo
+            Chạy thử 12 tuần trên một nghiệp vụ hẹp, trung thực hơn mọi bản demo
           </h1>
 
           <div className="mt-6 space-y-3.5">
@@ -696,8 +696,8 @@ export const VIBEERP_WHITEPAPER_SECTIONS = [
 ];
 
 export const VIBEERP_WHITEPAPER_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — Sách trắng VibeERP 2026–2028', theme: 'dark', component: VeWp01Cover },
-  { pageNumber: 2, section: 'overview', sectionLabel: 'Tóm tắt', shortTitle: 'Tóm tắt điều hành — 3 chuyển dịch', theme: 'light', component: VeWp02ExecutiveSummary },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: Sách trắng VibeERP 2026–2028', theme: 'dark', component: VeWp01Cover },
+  { pageNumber: 2, section: 'overview', sectionLabel: 'Tóm tắt', shortTitle: 'Tóm tắt điều hành: 3 chuyển dịch', theme: 'light', component: VeWp02ExecutiveSummary },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Vấn đề', shortTitle: '1. Khoảng cách nhịp nghiệp vụ & phát hành', theme: 'light', component: VeWp03CadenceGap },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Phân tích', shortTitle: '2. Vì sao phần mềm đóng gói chậm', theme: 'light', component: VeWp04WhyPackagedIsSlow },
   { pageNumber: 5, section: 'architecture', sectionLabel: 'Metadata', shortTitle: '3. Metadata vận hành & Kế thừa 3 lớp base', theme: 'light', component: VeWp05MetadataInPractice },

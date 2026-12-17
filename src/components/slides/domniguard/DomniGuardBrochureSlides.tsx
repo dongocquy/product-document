@@ -40,7 +40,7 @@ export function DgBrochure01Cover() {
         </h2>
 
         <p className="mt-5 max-w-4xl" style={{ fontSize: '16.5px', color: '#CBD5E1', lineHeight: 1.55 }}>
-          Chạy trực tiếp trên từng máy chủ Linux, đọc dữ liệu thật tại chỗ, kết luận bằng luật tất định rồi mở dữ liệu cho AI agent điều tra — mọi hành động thay đổi hệ thống vẫn phải qua người duyệt.
+          Chạy trực tiếp trên từng máy chủ Linux, đọc dữ liệu thật tại chỗ, kết luận bằng luật tất định rồi mở dữ liệu cho AI agent điều tra. Mọi hành động thay đổi hệ thống vẫn phải qua người duyệt.
         </p>
 
         <div className="mt-9 grid grid-cols-3 gap-7">
@@ -75,9 +75,9 @@ export function DgBrochure01Cover() {
 export function DgBrochure02SixCapabilities() {
   const caps = [
     ['01', 'Phát hiện trên máy chủ', 'Theo dõi FIM, log SSH & web, tiến trình qua tracefs/auditd, socket, gói cài đặt và DNS. 29 rule YAML MITRE ATT&CK (4 gói) + engine Sigma.', '#1D4ED8'],
-    ['02', 'Kết luận tất định', 'Mỗi sự kiện mang sẵn mức độ, lý do, việc cần làm và câu hỏi cho người trực do code sinh ra — không chờ AI, luôn nhất quán.', '#0284C7'],
+    ['02', 'Kết luận tất định', 'Mỗi sự kiện mang sẵn mức độ, lý do, việc cần làm và câu hỏi cho người trực do code sinh ra, không chờ AI, luôn nhất quán.', '#0284C7'],
     ['03', 'Phản ứng có kiểm soát', '20 công cụ hành động: chặn IP/lô, cách ly tệp, dừng tiến trình, khoá user, cô lập mạng, tạm dừng container. Guardrail cứng chạy trước và chạy lại.', '#0D9488'],
-    ['04', 'Hoàn tác và kiểm toán', 'Chặn IP, cách ly tệp, khoá tài khoản, giới hạn Nginx đều có đường lùi. Nhật ký kiểm toán nối chuỗi băm — sửa 1 dòng là phát hiện được.', '#16A34A'],
+    ['04', 'Hoàn tác và kiểm toán', 'Chặn IP, cách ly tệp, khoá tài khoản, giới hạn Nginx đều có đường lùi. Nhật ký kiểm toán nối chuỗi băm, sửa 1 dòng là phát hiện được.', '#16A34A'],
     ['05', 'Fleet không mở cổng vào', 'Node chỉ gọi ra Hub qua mTLS; rule và danh sách chặn phát đi mang chữ ký Ed25519. Không cần VPN, không mở cổng inbound.', '#EA580C'],
     ['06', 'Hosting Guard', 'Kiểm kê website chỉ đọc, WAF ModSecurity theo từng domain, quét webshell có cách ly và hoàn tác. Không ghi đè control panel.', '#7C3AED'],
   ];
@@ -112,9 +112,9 @@ export function DgBrochure02SixCapabilities() {
  */
 export function DgBrochure03Numbers() {
   const rows = [
-    ['Kích thước binary', 'Khoảng 17 MB, biên dịch tĩnh, không phụ thuộc runtime'],
+    ['Kích thước binary', '~17 MB, biên dịch tĩnh, không phụ thuộc runtime'],
     ['Bộ nhớ agent', 'Trần 256 MB theo unit dịch vụ (Hub trần 512 MB)'],
-    ['Công cụ MCP', '48 công cụ — gồm 28 công cụ đọc và 20 công cụ hành động'],
+    ['Công cụ MCP', '48 công cụ: 28 công cụ đọc và 20 công cụ hành động'],
     ['Rule MITRE', '29 rule chia bốn gói YAML, bổ sung engine Sigma'],
     ['Tiêu chí CIS', '26 tiêu chí Level 1, chấm điểm có trọng số xếp hạng A đến E'],
     ['Lưu trữ tại chỗ', 'SQLite WAL, lưu mặc định 90 ngày, trần dung lượng 512 MB'],
@@ -155,7 +155,7 @@ export function DgBrochure04FitCheck() {
   const fit = [
     'Đội vận hành từ vài chục đến vài trăm máy chủ Linux, nhân sự mỏng nhưng số máy tăng nhanh.',
     'Nhà cung cấp hosting cần canh website khách hàng, WAF theo domain và quét webshell mà không thay control panel.',
-    'Doanh nghiệp muốn đưa AI Agent vào quy trình ứng cứu sự cố nhưng cần cơ chế kiểm soát quyền chặt chẽ, có người duyệt và hoàn tác.',
+    'Doanh nghiệp muốn đưa AI Agent vào quy trình ứng cứu sự cố nhưng cần cơ chế kiểm soát quyền rõ ràng, có người duyệt và hoàn tác.',
   ];
 
   const notFit = [
@@ -216,10 +216,10 @@ export function DgBrochure05DeployAndContact() {
       <div className="px-14 py-4 grid grid-cols-12 gap-9 items-center h-full">
         <div className="col-span-7">
           <span style={{ fontSize: '14.5px', fontWeight: 700, color: '#56E0C4', letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-            Triển khai tức thì · Công ty TNHH Công nghệ DSoft
+            Triển khai nhanh · Công ty TNHH Công nghệ DSoft
           </span>
           <h1 className="mt-2" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '40px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.16 }}>
-            Cài đặt bằng 2 dòng lệnh — Nâng cấp không mất cấu hình
+            Cài đặt bằng 2 dòng lệnh, nâng cấp không mất cấu hình
           </h1>
 
           <div className="mt-5 rounded-2xl bg-slate-950 p-5 font-mono text-sm text-sky-200" style={{ border: '1px solid rgba(56, 189, 248, 0.45)' }}>
@@ -267,7 +267,7 @@ export const DOMNIGUARD_BROCHURE_SECTIONS = [
 ];
 
 export const DOMNIGUARD_BROCHURE_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — DOmniGuard Brochure v0.15.1', theme: 'dark', component: DgBrochure01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: DOmniGuard Brochure v0.15.1', theme: 'dark', component: DgBrochure01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Năng lực', shortTitle: '6 nhóm năng lực cốt lõi', theme: 'light', component: DgBrochure02SixCapabilities },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Số liệu', shortTitle: '8 con số kiểm chứng từ mã nguồn', theme: 'light', component: DgBrochure03Numbers },
   { pageNumber: 4, section: 'security', sectionLabel: 'Đánh giá', shortTitle: 'Ai dùng phù hợp & Ngoài phạm vi', theme: 'light', component: DgBrochure04FitCheck },

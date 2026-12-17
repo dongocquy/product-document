@@ -47,7 +47,7 @@ export function VeCat01Cover() {
         </h1>
 
         <p className="mt-5 max-w-4xl" style={{ fontSize: '17px', color: '#CBD5E1', lineHeight: 1.55 }}>
-          Liệt kê rõ những thành phần thương mại hóa, danh mục có sẵn ngay khi tạo tài khoản và những gì doanh nghiệp tự dựng thêm — đối chiếu trực tiếp từ <span className="font-mono text-sky-300">erp/modules/*</span> và <span className="font-mono text-sky-300">erp/schemas/*</span>.
+          Liệt kê rõ những thành phần thương mại hóa, danh mục có sẵn ngay khi tạo tài khoản và những gì doanh nghiệp tự dựng thêm, đối chiếu trực tiếp từ <span className="font-mono text-sky-300">erp/modules/*</span> và <span className="font-mono text-sky-300">erp/schemas/*</span>.
         </p>
 
         <div className="mt-10 grid grid-cols-4 gap-5">
@@ -114,7 +114,7 @@ export function VeCat02TwoParts() {
     <SlideFrameLight
       brand="vibeerp"
       title="1. Cấu trúc sản phẩm gồm hai phần độc lập"
-      subtitle="Khác biệt giữa Cloud và On-Premise chỉ nằm ở ai giữ server và cách thanh toán — tính năng ERP giống nhau 100%"
+      subtitle="Khác biệt giữa Cloud và On-Premise chỉ nằm ở ai giữ server và cách thanh toán; tính năng ERP giống nhau 100%"
       footerLeft={CAT_FOOTER}
       footerRight="2 / 8"
     >
@@ -220,7 +220,7 @@ export function VeCat03TemplatesOverview() {
         >
           <span style={{ fontSize: '13.5px', fontWeight: 800, color: '#9A3412' }}>Nguyên tắc sạch số liệu: </span>
           <span style={{ fontSize: '13.4px', color: '#7C2D12' }}>
-            Mỗi template chỉ seed sẵn danh mục, chứng từ và báo cáo — tuyệt đối không seed số liệu nghiệp vụ giả (đơn hàng, số dư). Số dư đầu kỳ do kế toán tự lập phiếu rồi ghi sổ.
+            Mỗi template chỉ seed sẵn danh mục, chứng từ và báo cáo, tuyệt đối không seed số liệu nghiệp vụ giả (đơn hàng, số dư). Số dư đầu kỳ do kế toán tự lập phiếu rồi ghi sổ.
           </span>
         </div>
       </div>
@@ -258,7 +258,7 @@ export function VeCat04AccountingModule() {
     <SlideFrameLight
       brand="vibeerp"
       title="2.1 Module Kế toán Việt Nam (33 đối tượng · 9 báo cáo KT-001…009)"
-      subtitle="Chọn một chế độ kế toán lúc khởi tạo — hệ thống tài khoản, chỉ tiêu báo cáo và bút toán tự đi theo chế độ đó"
+      subtitle="Chọn một chế độ kế toán lúc khởi tạo; hệ thống tài khoản, chỉ tiêu báo cáo và bút toán tự đi theo chế độ đó"
       footerLeft={CAT_FOOTER}
       footerRight="4 / 8"
     >
@@ -315,7 +315,7 @@ export function VeCat05CrmAndSales() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="2.2 CRM Khách hàng & 2.3 Bán hàng — Kho"
+      title="2.2 CRM Khách hàng & 2.3 Bán hàng, Kho"
       subtitle="Quản trị trọn vòng đời từ khách tiềm năng tới đơn hàng, xuất nhập tồn kho an toàn tuyệt đối"
       footerLeft={CAT_FOOTER}
       footerRight="5 / 8"
@@ -332,7 +332,7 @@ export function VeCat05CrmAndSales() {
           >
             <div>
               <div style={{ fontSize: '12px', opacity: 0.9, fontWeight: 700 }}>8 đối tượng · 3 báo cáo (CRM-001…003)</div>
-              <div style={{ fontSize: '19px', fontWeight: 800 }}>2.2 CRM — Khách hàng</div>
+              <div style={{ fontSize: '19px', fontWeight: 800 }}>2.2 CRM · Khách hàng</div>
             </div>
           </div>
           <div className="p-6 flex-1 flex flex-col justify-between">
@@ -428,7 +428,7 @@ export function VeCat06HrAndProjects() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="2.4 Nhân sự — Tiền lương & 2.5 Quản lý Dự án"
+      title="2.4 Nhân sự, Tiền lương & 2.5 Quản lý Dự án"
       subtitle="Tham số bảo hiểm & thuế TNCN lưu theo ngày hiệu lực; quản trị dự án, mốc công việc và rủi ro trên cùng dữ liệu"
       footerLeft={CAT_FOOTER}
       footerRight="6 / 8"
@@ -469,7 +469,7 @@ export function VeCat06HrAndProjects() {
             </div>
 
             <div className="mt-4 rounded-xl p-4" style={{ backgroundColor: '#FEF3C7', border: '1px solid #FCD34D' }}>
-              <div style={{ fontSize: '13px', fontWeight: 800, color: '#92400E' }}>Cấu hình chính sách linh hoạt:</div>
+              <div style={{ fontSize: '13px', fontWeight: 800, color: '#92400E' }}>Cấu hình chính sách tùy chỉnh:</div>
               <div style={{ fontSize: '13px', color: '#78350F', marginTop: '3px' }}>
                 Tham số tỷ lệ BHXH và biểu thuế TNCN 2026 lưu dưới dạng dữ liệu có ngày hiệu lực, không viết cứng trong mã nguồn.
               </div>
@@ -589,7 +589,7 @@ export function VeCat08PlatformAndOutOfScope() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="4. Nền tảng Platform — License & 5. Hạng mục ngoài phạm vi"
+      title="4. Nền tảng Platform, License & 5. Hạng mục ngoài phạm vi"
       subtitle="Quản trị hạ tầng tập trung qua Platform và minh bạch 4 mục chưa nằm trong phạm vi sản phẩm chuẩn"
       footerLeft={CAT_FOOTER}
       footerRight="8 / 8"
@@ -661,11 +661,11 @@ export const VIBEERP_CATALOG_SECTIONS = [
 ];
 
 export const VIBEERP_CATALOG_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — VibeERP Product Catalog', theme: 'dark', component: VeCat01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: VibeERP Product Catalog', theme: 'dark', component: VeCat01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Cấu trúc', shortTitle: '1. Platform & ERP Runtime', theme: 'light', component: VeCat02TwoParts },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Template', shortTitle: '2. Năm template & 87 đối tượng', theme: 'light', component: VeCat03TemplatesOverview },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Kế toán VN', shortTitle: '2.1 Kế toán Việt Nam (33 đối tượng)', theme: 'light', component: VeCat04AccountingModule },
-  { pageNumber: 5, section: 'architecture', sectionLabel: 'CRM & Kho', shortTitle: '2.2 CRM & 2.3 Bán hàng — Kho', theme: 'light', component: VeCat05CrmAndSales },
+  { pageNumber: 5, section: 'architecture', sectionLabel: 'CRM & Kho', shortTitle: '2.2 CRM & 2.3 Bán hàng, Kho', theme: 'light', component: VeCat05CrmAndSales },
   { pageNumber: 6, section: 'architecture', sectionLabel: 'HR & Dự án', shortTitle: '2.4 Nhân sự & 2.5 Quản lý Dự án', theme: 'light', component: VeCat06HrAndProjects },
   { pageNumber: 7, section: 'security', sectionLabel: 'Năng lực lõi', shortTitle: '3. Chín năng lực lõi dùng chung', theme: 'light', component: VeCat07CoreCapabilities },
   { pageNumber: 8, section: 'results', sectionLabel: 'Platform', shortTitle: '4. Platform/License & 5. Ngoài phạm vi', theme: 'light', component: VeCat08PlatformAndOutOfScope },

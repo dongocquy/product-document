@@ -9,7 +9,7 @@ export function VeSlide10DailyAiAssistant() {
     {
       num: '01',
       title: 'Hỏi bằng tiếng Việt, nhận bảng & biểu đồ',
-      desc: 'Đặt câu hỏi nghiệp vụ tự nhiên bằng tiếng Việt, hệ thống tổng hợp và trả về bảng số liệu cùng biểu đồ trực quan.',
+      desc: 'Đặt câu hỏi nghiệp vụ tự nhiên bằng tiếng Việt, hệ thống tổng hợp và trả về bảng số liệu cùng biểu đồ rõ ràng.',
       accent: '#1D4ED8',
     },
     {
@@ -27,7 +27,7 @@ export function VeSlide10DailyAiAssistant() {
     {
       num: '04',
       title: 'Mỗi khóa gắn một người, thu hồi cắt quyền ngay',
-      desc: 'AI dùng khóa cá nhân gắn với tài khoản từng nhân sự — không thấy dữ liệu ngoài phạm vi, quản trị thu hồi khóa là ngắt tức thì.',
+      desc: 'AI dùng khóa cá nhân gắn với tài khoản từng nhân sự, không thấy dữ liệu ngoài phạm vi; quản trị thu hồi khóa là ngắt ngay.',
       accent: '#EA580C',
     },
   ];
@@ -36,7 +36,7 @@ export function VeSlide10DailyAiAssistant() {
     <SlideFrameLight
       brand="vibeerp"
       title="Trợ lý AI hỏi số liệu và nhập liệu trong đúng quyền người dùng"
-      subtitle="Trợ lý làm việc hằng ngày — Khóa cá nhân gắn đúng phạm vi dữ liệu của từng nhân sự"
+      subtitle="Trợ lý làm việc hằng ngày với khóa cá nhân gắn đúng phạm vi dữ liệu của từng nhân sự"
       footerRight="10 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -210,7 +210,7 @@ export function VeSlide11Deployment() {
     <SlideFrameLight
       brand="vibeerp"
       title="Triển khai trên cloud của VibeERP hoặc trên server của anh chị, cùng một bản"
-      subtitle="Khác biệt duy nhất là ai giữ máy chủ — Toàn bộ tính năng và khả năng tùy biến giống hệt nhau"
+      subtitle="Khác biệt duy nhất là ai giữ máy chủ; toàn bộ tính năng và khả năng tùy biến giống hệt nhau"
       footerRight="11 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
@@ -337,7 +337,7 @@ export function VeSlide12Pricing() {
     <SlideFrameLight
       brand="vibeerp"
       title="Gói nhỏ nhất 490 nghìn một tháng, ba tháng đầu dùng miễn phí"
-      subtitle="Linh hoạt giữa thuê bao Cloud hàng tháng hoặc mua đứt license On-Premise trả một lần"
+      subtitle="Chọn giữa thuê bao Cloud hàng tháng hoặc mua đứt license On-Premise trả một lần"
       footerRight="12 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
@@ -630,7 +630,7 @@ export function VeSlide14PilotProposal() {
           Công ty TNHH Công nghệ DSoft
         </div>
         <div style={{ fontSize: '13px', color: '#E2F1F5' }}>
-          Đủ 4 đầu mục — Tuần sau bắt đầu triển khai ngay
+          Đủ 4 đầu mục, tuần sau bắt đầu triển khai ngay
         </div>
       </div>
     </div>

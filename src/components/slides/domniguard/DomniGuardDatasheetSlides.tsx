@@ -67,7 +67,7 @@ export function DgDs02IdentityAndPlatforms() {
     <SlideFrameLight
       brand="dsoft"
       title="1. Nhận diện sản phẩm & 2. Nền tảng hệ điều hành hỗ trợ"
-      subtitle="Một file thực thi Go tĩnh duy nhất — không Java, không Node.js, tương thích hầu hết bản phân phối Linux"
+      subtitle="Một file thực thi Go tĩnh duy nhất, không Java, không Node.js, tương thích hầu hết bản phân phối Linux"
       footerLeft={DS_FOOTER}
       footerRight="2 / 10"
     >
@@ -111,7 +111,7 @@ export function DgDs03ResourcesAndStorage() {
   const resources = [
     ['Bộ nhớ Agent / Hub', 'Trần 256 MB (MemoryMax) · Hub trần 512 MB'],
     ['Dung lượng Binary / Dữ liệu', 'Binary ~17 MB · DB mặc định trần 512 MB (xoá sự kiện cũ nhất)'],
-    ['Thời gian lưu sự kiện', 'Mặc định 90 ngày, cấu hình linh hoạt'],
+    ['Thời gian lưu sự kiện', 'Mặc định 90 ngày, đổi được trong cấu hình'],
     ['Kích thước sự kiện / Ảnh pháp y', 'Sự kiện gửi đi ≤ 256 KB · Ảnh pháp y < 200 ms & ≤ 64 KB'],
     ['Heartbeat & Đồng bộ', 'Heartbeat 30s (long-poll 25s) · Đồng bộ rule 15 phút · Quét FIM 1 giờ'],
     ['Triage & Process Lineage', 'Quyết định phản xạ < 1 giây (mục tiêu thiết kế) · Lineage 5.000 mục / 15 phút'],
@@ -216,11 +216,11 @@ export function DgDs04McpAndWebhook() {
  */
 export function DgDs05SyslogAndFleet() {
   const fleetRows = [
-    ['Chiều kết nối', 'Node chủ động gọi ra Hub — tuyệt đối không mở cổng vào (zero-inbound)'],
+    ['Chiều kết nối', 'Node chủ động gọi ra Hub, tuyệt đối không mở cổng vào (zero-inbound)'],
     ['Bảo mật kênh truyền', 'TLS 1.2 trở lên kết hợp xác thực chứng chỉ hai chiều mTLS'],
-    ['Cổng Hub', 'Cấu hình linh hoạt, trình cài đặt mặc định :9443'],
+    ['Cổng Hub', 'Đổi được trong cấu hình, trình cài đặt mặc định :9443'],
     ['Đăng ký node', 'Mã tham gia dgc_... có thời hạn và tiêu thụ nguyên tử 1 lần'],
-    ['Phân phối Policy / Rule', 'Bundle ký chữ ký số Ed25519 — node xác minh trước khi nạp'],
+    ['Phân phối Policy / Rule', 'Bundle ký chữ ký số Ed25519; node xác minh trước khi nạp'],
     ['Miễn dịch bầy đàn & Heartbeat', 'Lan truyền lệnh chặn (trừ IP Hub, node, CDN, allowlist) · Heartbeat 30 giây kèm phiên bản'],
   ];
 
@@ -284,7 +284,7 @@ export function DgDs06DetectionScope() {
   return (
     <SlideFrameLight
       brand="dsoft"
-      title="6. Phạm vi phát hiện — 14 nhóm tín hiệu và tình báo mối đe doạ"
+      title="6. Phạm vi phát hiện: 14 nhóm tín hiệu và tình báo mối đe doạ"
       subtitle="Phủ đồng thời tầng xác thực, web, tệp, tiến trình, mạng, lỗ hổng CVE, DNS và container ngay trên host"
       footerLeft={DS_FOOTER}
       footerRight="6 / 10"
@@ -322,13 +322,13 @@ export function DgDs07ActionTiers() {
       level: 'MỨC 2 · CẦN NGƯỜI DUYỆT THEO MẶC ĐỊNH (REQUIRE_APPROVAL)',
       color: '#1D4ED8',
       tools: ['kill_process', 'restart_service', 'delete_file', 'lock_system_user', 'reboot_server', 'Mọi công cụ hành động chưa khai báo trong policy'],
-      note: 'Hành động tác động dịch vụ hoặc không hoàn tác được — yêu cầu xác nhận qua Telegram hoặc CLI.',
+      note: 'Hành động tác động dịch vụ hoặc không hoàn tác được, yêu cầu xác nhận qua Telegram hoặc CLI.',
     },
     {
       level: 'MỨC 3 · LUÔN BẮT BUỘC NGƯỜI DUYỆT (KHÔNG BAO GIỜ TỰ CHẠY)',
       color: '#DC2626',
       tools: ['allowlist_expected_port', 'allowlist_expected_process', 'isolate_host_network', 'pause_container', 'disconnect_container_network'],
-      note: 'Năm công cụ nhạy cảm nhất — hệ thống khoá cứng ở mức cần con người duyệt, không cho phép ghi đè tự chạy.',
+      note: 'Năm công cụ nhạy cảm nhất: hệ thống khoá cứng ở mức cần con người duyệt, không cho phép ghi đè tự chạy.',
     },
   ];
 
@@ -368,7 +368,7 @@ export function DgDs08SecurityControls() {
     ['8.2 Guardrail cứng', 'Không tắt được bằng cấu hình: bảo vệ admin IP, nội bộ, loopback, IP SSH hiện hành, PID hệ thống/DOG, sandbox đường dẫn & cấm sh -c.'],
     ['8.3 Bảo vệ dữ liệu', 'Tệp bí mật bắt buộc quyền 0600 (lỏng hơn từ chối chạy); phân giải symlink chống path traversal; đánh dấu dữ liệu trả AI không tin cậy & lọc ký tự điều khiển.'],
     ['8.4 Audit chuỗi băm', 'Nhật ký nối bằng chuỗi hash; dog audit verify chỉ rõ dòng sửa lén; lưu đủ công cụ, quyết định, trạng thái và thời lượng.'],
-    ['8.5 Giới hạn thiệt hại', 'Trần số lần chặn IP, dừng tiến trình và tổng hành động mỗi giờ — vượt trần trả mã RATE_LIMITED.'],
+    ['8.5 Giới hạn thiệt hại', 'Trần số lần chặn IP, dừng tiến trình và tổng hành động mỗi giờ; vượt trần trả mã RATE_LIMITED.'],
     ['8.6 Hardening Unit dịch vụ', 'Chạy đặc quyền tối thiểu, không nâng quyền và hệ thống tệp chỉ đọc ngoại trừ các đường dẫn được cấp phép.'],
   ];
 
@@ -455,15 +455,15 @@ export function DgDs09SupplyChainAndNetwork() {
  */
 export function DgDs10KnownLimits() {
   const limits = [
-    ['01 · eBPF CO-RE', 'Chưa nạp bytecode — dùng tracefs, auditd và dự phòng /proc'],
+    ['01 · eBPF CO-RE', 'Chưa nạp bytecode; dùng tracefs, auditd và dự phòng /proc'],
     ['02 · YARA nội dung tệp', 'Chưa có engine thật vì cần thư viện C (trái mục tiêu binary tĩnh)'],
-    ['03 · HA nhiều Hub', 'Chưa có — hiện một Hub phục vụ một fleet độc lập'],
-    ['04 · Đa khách hàng (Multi-tenant)', 'Chưa có trên cùng một Hub — mỗi đơn vị dùng Hub riêng'],
+    ['03 · HA nhiều Hub', 'Chưa có; hiện một Hub phục vụ một fleet độc lập'],
+    ['04 · Đa khách hàng (Multi-tenant)', 'Chưa có trên cùng một Hub; mỗi đơn vị dùng Hub riêng'],
     ['05 · RBAC & SSO Web UI', 'Chưa hỗ trợ trên giao diện web tại phiên bản 0.15.1'],
     ['06 · Chứng nhận bảo mật', 'Chưa có chứng nhận độc lập SOC 2, ISO 27001 hoặc PCI DSS'],
-    ['07 · Benchmark tải độc lập', 'Chưa có bài đo tải công khai — ngưỡng thời gian là mục tiêu thiết kế'],
+    ['07 · Benchmark tải độc lập', 'Chưa có bài đo tải công khai; ngưỡng thời gian là mục tiêu thiết kế'],
     ['08 · Windows & macOS', 'Không thuộc phạm vi sản phẩm (chuyên dụng Linux Server)'],
-    ['09 · Lưu log tập trung', 'Không làm thay SIEM — đẩy sự kiện qua webhook / syslog'],
+    ['09 · Lưu log tập trung', 'Không làm thay SIEM; đẩy sự kiện qua webhook / syslog'],
     ['10 · Tự vá hệ điều hành', 'Chỉ phát hiện lỗ hổng & đề xuất, việc nâng cấp gói thuộc khách hàng'],
   ];
 
@@ -496,7 +496,7 @@ export const DOMNIGUARD_DATASHEET_SECTIONS = [
 ];
 
 export const DOMNIGUARD_DATASHEET_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — DOmniGuard Datasheet v0.15.1', theme: 'dark', component: DgDs01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: DOmniGuard Datasheet v0.15.1', theme: 'dark', component: DgDs01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Nền tảng', shortTitle: '1. Nhận diện & 2. Nền tảng Linux hỗ trợ', theme: 'light', component: DgDs02IdentityAndPlatforms },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Tài nguyên', shortTitle: '3. Tài nguyên hệ thống & 5. SQLite WAL', theme: 'light', component: DgDs03ResourcesAndStorage },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'MCP & Webhook', shortTitle: '4.1 MCP Server & 4.2 Webhook HMAC', theme: 'light', component: DgDs04McpAndWebhook },

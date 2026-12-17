@@ -79,7 +79,7 @@ export function QrShareModal({
       try {
         await navigator.share({
           title: doc.title,
-          text: `${doc.docTypeLabel} — ${doc.title}`,
+          text: `${doc.docTypeLabel}: ${doc.title}`,
           url: fullUrl,
         });
         setShareFeedback('Đã mở bảng chia sẻ');

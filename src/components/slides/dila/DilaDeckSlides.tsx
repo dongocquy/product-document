@@ -103,7 +103,7 @@ export function DilaDeck02Problem() {
     {
       num: '02',
       title: 'Agent làm được việc lại quá khó dùng',
-      desc: 'Đòi hỏi terminal, tệp YAML và tự quản lý API key — người không chuyên không thể dùng nổi.',
+      desc: 'Đòi hỏi terminal, tệp YAML và tự quản lý API key. Người không chuyên không dùng nổi.',
       color: '#EA580C',
     },
     {
@@ -123,7 +123,7 @@ export function DilaDeck02Problem() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="1. Vấn đề — Khoảng cách giữa “AI trả lời” và “AI làm việc thật”"
+      title="1. Vấn đề: Khoảng cách giữa “AI trả lời” và “AI làm việc thật”"
       subtitle="Anh/chị đã bao giờ phải copy kết quả từ chatbot AI sang tệp thật trên máy tính chưa?"
       footerLeft={DECK_FOOTER}
       footerRight="2 / 13"
@@ -175,7 +175,7 @@ export function DilaDeck03Solution() {
     {
       num: '02',
       title: 'Hỏi trước khi làm việc có rủi ro',
-      desc: 'Hiển thị thẻ duyệt bằng lời tiếng Việt dễ hiểu, nói rõ đúng lệnh, đúng đường dẫn, đúng nội dung — không đổ JSON thô.',
+      desc: 'Hiển thị thẻ duyệt bằng tiếng Việt dễ hiểu, nêu đúng lệnh, đúng đường dẫn và đúng nội dung, không đổ JSON thô.',
       accent: '#0D9488',
       bg: '#F0FDFA',
     },
@@ -191,8 +191,8 @@ export function DilaDeck03Solution() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="2. Giải pháp: Dila — Cài trên máy, đăng nhập một lần, giao việc tiếng Việt"
-      subtitle="Dedicated Intelligent Loyal Assistant — Một ứng dụng desktop đơn giản không cần terminal hay cấu hình kỹ thuật"
+      title="2. Giải pháp: Dila. Cài trên máy, đăng nhập một lần, giao việc tiếng Việt"
+      subtitle="Dedicated Intelligent Loyal Assistant: ứng dụng desktop gọn nhẹ, không cần terminal hay cấu hình kỹ thuật"
       footerLeft={DECK_FOOTER}
       footerRight="3 / 13"
     >
@@ -338,8 +338,8 @@ export function DilaDeck05FiveModes() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="4. Bạn luôn biết Dila sắp làm gì — 5 chế độ đổi ngay giữa phiên"
-      subtitle="Chế độ hiện tại luôn hiển thị cạnh ô chat — chuyển linh hoạt theo độ nhạy cảm của từng việc"
+      title="4. Bạn luôn biết Dila sắp làm gì: 5 chế độ đổi ngay giữa phiên"
+      subtitle="Chế độ hiện tại luôn hiển thị cạnh ô chat, đổi được ngay theo độ nhạy cảm của từng việc"
       footerLeft={DECK_FOOTER}
       footerRight="5 / 13"
     >
@@ -380,10 +380,10 @@ export function DilaDeck05FiveModes() {
           style={{ backgroundColor: '#EFF6FF', border: '1px solid #93C5FD' }}
         >
           <span style={{ fontSize: '15px', fontWeight: 800, color: '#1E3A8A' }}>
-            Thẻ duyệt tiếng Việt trực quan:
+            Thẻ duyệt bằng tiếng Việt:
           </span>
           <span style={{ fontSize: '14.5px', color: '#1E293B', fontWeight: 600 }}>
-            Hiện đúng lệnh, đúng đường dẫn, đúng nội dung — tuyệt đối không đổ JSON thô cho người dùng.
+            Hiện đúng lệnh, đúng đường dẫn, đúng nội dung. Không đổ JSON thô cho người dùng.
           </span>
         </div>
       </div>
@@ -399,7 +399,7 @@ export function DilaDeck06LayeredSafety() {
     {
       num: 'Lớp 1',
       title: 'Danh sách cấm tuyệt đối',
-      desc: 'rm -rf /, mkfs, dd ghi đĩa, fork bomb bị chặn cứng ở mọi chế độ, kể cả Toàn quyền — không ai tắt được.',
+      desc: 'rm -rf /, mkfs, dd ghi đĩa, fork bomb bị chặn cứng ở mọi chế độ, kể cả Toàn quyền. Không ai tắt được.',
       color: '#DC2626',
     },
     {
@@ -425,8 +425,8 @@ export function DilaDeck06LayeredSafety() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="5. An toàn nhiều lớp — Kiểm soát ngay tại tầng thực thi"
-      subtitle="Mọi công cụ tích hợp và MCP đều đi qua cùng một cổng duyệt — không có đường vòng"
+      title="5. An toàn nhiều lớp: Kiểm soát ngay tại tầng thực thi"
+      subtitle="Mọi công cụ tích hợp và MCP đều đi qua cùng một cổng duyệt, không có đường vòng"
       footerLeft={DECK_FOOTER}
       footerRight="6 / 13"
     >
@@ -460,15 +460,15 @@ export function DilaDeck06LayeredSafety() {
 
         <div className="grid grid-cols-2 gap-5 mt-4">
           <div className="rounded-xl px-5 py-3.5" style={{ backgroundColor: '#FEF2F2', border: '1px solid #FCA5A5' }}>
-            <div style={{ fontSize: '14px', fontWeight: 800, color: '#991B1B' }}>Sandbox đường dẫn nghiêm ngặt</div>
+            <div style={{ fontSize: '14px', fontWeight: 800, color: '#991B1B' }}>Sandbox đường dẫn</div>
             <div style={{ fontSize: '13.5px', color: '#7F1D1D', marginTop: '3px' }}>
               Chặn truy cập <code className="font-mono font-bold">~/.ssh</code>, <code className="font-mono font-bold">.env</code>, <code className="font-mono font-bold">..</code> và symlink ra ngoài thư mục cho phép.
             </div>
           </div>
           <div className="rounded-xl px-5 py-3.5" style={{ backgroundColor: '#ECFDF5', border: '1px solid #6EE7B7' }}>
-            <div style={{ fontSize: '14px', fontWeight: 800, color: '#065F46' }}>Checkpoint &amp; Hoàn tác tức thì</div>
+            <div style={{ fontSize: '14px', fontWeight: 800, color: '#065F46' }}>Checkpoint &amp; Hoàn tác (/rollback)</div>
             <div style={{ fontSize: '13.5px', color: '#064E3B', marginTop: '3px' }}>
-              Lưu điểm khôi phục trước khi sửa tệp — dùng <code className="font-mono font-bold">/rollback</code> để đưa tệp về trạng thái cũ.
+              Lưu điểm khôi phục trước khi sửa tệp. Dùng <code className="font-mono font-bold">/rollback</code> để đưa tệp về trạng thái cũ.
             </div>
           </div>
         </div>
@@ -495,7 +495,7 @@ export function DilaDeck07DataBoundary() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="6. Dữ liệu của bạn ở đâu? — Phân tách rõ ràng giữa Máy bạn và Cloud"
+      title="6. Dữ liệu của bạn ở đâu? Tách biệt rõ giữa Máy bạn và Cloud"
       subtitle="Dila không nhúng khoá API của nhà cung cấp model trong app; mọi yêu cầu đi qua một cổng duy nhất có đo hạn mức"
       footerLeft={DECK_FOOTER}
       footerRight="7 / 13"
@@ -562,7 +562,7 @@ export function DilaDeck08Everywhere() {
     {
       title: 'App Desktop',
       tag: 'Người dùng phổ thông',
-      desc: 'Mở app là chat và giao việc ngay, giao diện tiếng Việt trực quan, không cần biết terminal hay dòng lệnh.',
+      desc: 'Mở app là chat và giao việc ngay bằng tiếng Việt, không cần biết terminal hay dòng lệnh.',
       color: '#1D4ED8',
     },
     {
@@ -582,7 +582,7 @@ export function DilaDeck08Everywhere() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="7. Dùng ở đâu cũng được — Một trí nhớ, một lịch sử, nhiều bề mặt"
+      title="7. Dùng ở đâu cũng được: Một trí nhớ, một lịch sử, nhiều bề mặt"
       subtitle="Toàn bộ 20 adapter kênh chat đã có sẵn trong mã nguồn lõi (không hứa kênh chưa tích hợp)"
       footerLeft={DECK_FOOTER}
       footerRight="8 / 13"
@@ -645,7 +645,7 @@ export function DilaDeck09Extensible() {
     },
     {
       name: 'Plugin (Rhai)',
-      desc: 'Viết hook tuỳ biến hành vi quy trình theo nhu cầu doanh nghiệp — không bao giờ vượt được cổng bảo mật.',
+      desc: 'Viết hook tuỳ biến hành vi quy trình theo nhu cầu doanh nghiệp. Không vượt được cổng bảo mật.',
       color: '#0D9488',
     },
     {
@@ -658,8 +658,8 @@ export function DilaDeck09Extensible() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="8. Mở rộng linh hoạt theo quy trình riêng của doanh nghiệp"
-      subtitle="Bốn cơ chế mở rộng sạch — mọi công cụ bên ngoài đều chịu chung cổng kiểm soát an toàn"
+      title="8. Mở rộng theo quy trình riêng của doanh nghiệp"
+      subtitle="Bốn cơ chế mở rộng: mọi công cụ bên ngoài đều chịu chung cổng kiểm soát an toàn"
       footerLeft={DECK_FOOTER}
       footerRight="9 / 13"
     >
@@ -707,7 +707,7 @@ export function DilaDeck10CaseStudy() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="9. Case study — Khung ghi nhận kết quả triển khai thực tế"
+      title="9. Case study: Khung ghi nhận kết quả triển khai thực tế"
       subtitle="Nguyên tắc minh bạch: không sử dụng số liệu giả định trên tài liệu trình bày khách hàng"
       footerLeft={DECK_FOOTER}
       footerRight="10 / 13"
@@ -764,7 +764,7 @@ export function DilaDeck11Pricing() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="10. Bảng giá minh bạch — Không phí ẩn, không tự gia hạn"
+      title="10. Bảng giá minh bạch: Không phí ẩn, không tự gia hạn"
       subtitle="Hạn mức tự động làm mới theo 3 cửa sổ: mỗi 5 giờ, mỗi tuần và mỗi tháng"
       footerLeft={DECK_FOOTER}
       footerRight="11 / 13"
@@ -802,7 +802,7 @@ export function DilaDeck11Pricing() {
 
         <div className="grid grid-cols-3 gap-4 mt-4">
           {[
-            ['Làm mới đều đặn', 'Hạn mức tự hồi theo chu kỳ 5 giờ, tuần và tháng — chặn vòng lặp lỗi.'],
+            ['Làm mới đều đặn', 'Hạn mức tự hồi theo chu kỳ 5 giờ, tuần và tháng, giúp chặn vòng lặp lỗi.'],
             ['Tính theo Request', 'Một tin nhắn của người dùng tính 1 request dù agent gọi model nhiều bước.'],
             ['Không tự gia hạn', 'Minh bạch hoàn toàn, không giữ thẻ và không phát sinh phí ngoài dự kiến.'],
           ].map(([title, desc]) => (
@@ -898,7 +898,7 @@ export function DilaDeck13StartAndContact() {
             ['Đơn vị phát triển', 'Công ty TNHH Công nghệ DSoft'],
             ['Website tải app', 'dila.like.ai.vn'],
             ['Email hỗ trợ', 'support@dsoft.ai.vn'],
-            ['Gói Enterprise', 'Gửi yêu cầu tại trang Bảng giá — phản hồi qua email hoặc điện thoại'],
+            ['Gói Enterprise', 'Gửi yêu cầu tại trang Bảng giá, phản hồi qua email hoặc điện thoại'],
           ].map(([k, v]) => (
             <div
               key={k}
@@ -991,8 +991,8 @@ export const DILA_DECK_SECTIONS = [
 ];
 
 export const DILA_DECK_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Bìa', shortTitle: 'Dila — Trợ lý AI chạy trên máy bạn', theme: 'dark', component: DilaDeck01Cover },
-  { pageNumber: 2, section: 'overview', sectionLabel: 'Vấn đề', shortTitle: '1. Vấn đề — Chatbot chỉ trả lời, không làm', theme: 'light', component: DilaDeck02Problem },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Bìa', shortTitle: 'Dila: Trợ lý AI chạy trên máy bạn', theme: 'dark', component: DilaDeck01Cover },
+  { pageNumber: 2, section: 'overview', sectionLabel: 'Vấn đề', shortTitle: '1. Vấn đề: Chatbot chỉ trả lời, không làm', theme: 'light', component: DilaDeck02Problem },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Giải pháp', shortTitle: '2. Giải pháp: Dila', theme: 'light', component: DilaDeck03Solution },
   { pageNumber: 4, section: 'overview', sectionLabel: 'Năng lực', shortTitle: '3. Dila làm được gì (6 nhóm việc)', theme: 'light', component: DilaDeck04Capabilities },
   { pageNumber: 5, section: 'security', sectionLabel: 'Kiểm soát', shortTitle: '4. Năm chế độ duyệt đổi ngay giữa phiên', theme: 'light', component: DilaDeck05FiveModes },

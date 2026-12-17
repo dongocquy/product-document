@@ -92,7 +92,7 @@ export function DgDeck02ThreeQuestions() {
     {
       num: '03',
       q: 'Xử lý xong lấy gì chứng minh?',
-      desc: 'Sau sự cố, đội bảo mật và kiểm toán cần bằng chứng nguyên gốc, lý do ra quyết định và lịch sử hành động không thể sửa lén — chỗ hầu hết công cụ chặn IP cơ bản đều bỏ trống.',
+      desc: 'Sau sự cố, đội bảo mật và kiểm toán cần bằng chứng nguyên gốc, lý do ra quyết định và lịch sử hành động không thể sửa lén, chỗ hầu hết công cụ chặn IP cơ bản đều bỏ trống.',
       grad: 'linear-gradient(90deg, #DC2626 0%, #E11D48 100%)',
       border: '#FCA5A5',
     },
@@ -137,7 +137,7 @@ export function DgDeck03Telemetry() {
     {
       num: '02',
       title: 'Toàn vẹn tệp (FIM) & Thư mục Upload',
-      desc: 'Theo dõi thay đổi hệ thống tệp và quét lại định kỳ — phát hiện ngay tệp thực thi hoặc PHP lạ vừa rơi vào thư mục upload kèm 10 dòng truy cập web gần nhất.',
+      desc: 'Theo dõi thay đổi hệ thống tệp và quét lại định kỳ, phát hiện ngay tệp thực thi hoặc PHP lạ vừa rơi vào thư mục upload kèm 10 dòng truy cập web gần nhất.',
       color: '#0284C7',
     },
     {
@@ -158,7 +158,7 @@ export function DgDeck03Telemetry() {
     <SlideFrameLight
       brand="dsoft"
       title="DOG đọc những gì đang thật sự xảy ra ngay trên máy chủ"
-      subtitle="Chạy trực tiếp tại chỗ — không có dữ liệu tự khai, không agent phụ và không dịch vụ đám mây chen giữa"
+      subtitle="Chạy trực tiếp tại chỗ: không có dữ liệu tự khai, không agent phụ và không dịch vụ đám mây chen giữa"
       footerLeft={DECK_FOOTER}
       footerRight="3 / 14"
     >
@@ -191,7 +191,7 @@ export function DgDeck04DeterministicTriage() {
     <SlideFrameLight
       brand="dsoft"
       title="Máy quyết định trước, mô hình ngôn ngữ diễn giải sau"
-      subtitle="Quyết định không phụ thuộc mạng hay nhà cung cấp AI — cùng một sự kiện luôn cho cùng một kết luận kiểm toán được"
+      subtitle="Quyết định không phụ thuộc mạng hay nhà cung cấp AI; cùng một sự kiện luôn cho cùng một kết luận kiểm toán được"
       footerLeft={DECK_FOOTER}
       footerRight="4 / 14"
     >
@@ -206,7 +206,7 @@ export function DgDeck04DeterministicTriage() {
               'Mức độ nghiêm trọng, lý do cụ thể và hành động đề xuất do code sinh ra.',
               'Dựa hoàn toàn vào dữ kiện đã lưu: CIDR quản trị, threat feed, lịch sử 14 ngày và mức phơi nhiễm cổng.',
               'Loại raw log khỏi đầu vào quyết định để chống prompt injection từ kẻ tấn công.',
-              'Hôm nay và tháng sau cho cùng một kết luận — kiểm toán và tái lập được 100%.',
+              'Hôm nay và tháng sau cho cùng một kết luận, kiểm toán và tái lập được 100%.',
             ].map((pt, i) => (
               <div key={pt} className="flex items-start gap-3">
                 <span className="font-mono text-xs font-extrabold text-[#1D4ED8] mt-1">0{i + 1}</span>
@@ -247,14 +247,14 @@ export function DgDeck05ThreeLayers() {
   const layers = [
     {
       num: '01',
-      title: 'GUARDRAIL CỨNG — KHÔNG TẮT ĐƯỢC BẰNG CẤU HÌNH',
+      title: 'GUARDRAIL CỨNG · KHÔNG TẮT ĐƯỢC BẰNG CẤU HÌNH',
       desc: 'Từ chối tuyệt đối chặn IP nội bộ, IP quản trị, loopback và IP đang giữ phiên SSH; bảo vệ PID hệ thống, PID của DOG và danh sách tệp nhạy cảm.',
       sleeve: '#1E3A8A',
       tag: 'Chạy trước & chạy lại lúc thi hành',
     },
     {
       num: '02',
-      title: 'POLICY BA MỨC — PHÂN RẠCH QUYỀN TỰ ĐỘNG',
+      title: 'POLICY BA MỨC · PHÂN RẠCH QUYỀN TỰ ĐỘNG',
       desc: 'Ba trạng thái rõ ràng: tự chạy (auto_execute), cần duyệt (require_approval) và từ chối (deny). Hỗ trợ chế độ dry_run xem trước không chạm hệ thống.',
       sleeve: '#0284C7',
       tag: 'Tool chưa khai báo mặc định cần duyệt',
@@ -313,7 +313,7 @@ export function DgDeck06McpTools() {
     <SlideFrameLight
       brand="dsoft"
       title="AI agent điều tra qua 48 công cụ MCP, nhưng không tự thi hành"
-      subtitle="Cùng một giao thức MCP chuẩn cho Claude, Cursor và agent nội bộ — tuyệt đối không có đường tắt bỏ qua duyệt"
+      subtitle="Cùng một giao thức MCP chuẩn cho Claude, Cursor và agent nội bộ; tuyệt đối không có đường tắt bỏ qua duyệt"
       footerLeft={DECK_FOOTER}
       footerRight="6 / 14"
     >
@@ -333,7 +333,7 @@ export function DgDeck06McpTools() {
             </ul>
           </div>
           <div className="mt-4 rounded-xl px-4 py-2.5 text-xs font-bold text-[#1E3A8A]" style={{ backgroundColor: '#EFF6FF' }}>
-            Token chỉ đọc tách riêng — gọi công cụ hành động bị từ chối POLICY_DENIED.
+            Token chỉ đọc tách riêng; gọi công cụ hành động bị từ chối POLICY_DENIED.
           </div>
         </div>
 
@@ -367,7 +367,7 @@ export function DgDeck07RollbackAudit() {
   const reversible = [
     ['Chặn IP firewall', 'ban_ip_firewall / ban_ips_batch', 'Lệnh gỡ unban_ip hoặc rollback_action'],
     ['Cách ly tệp nghi vấn', 'quarantine_file (lưu hash, owner, mtime)', 'restore_quarantined_file chuẩn từng byte'],
-    ['Khoá tài khoản', 'lock_system_user', 'unlock_system_user mở lại tức thì'],
+    ['Khoá tài khoản', 'lock_system_user', 'unlock_system_user mở lại ngay'],
     ['Giới hạn Nginx / Cô lập', 'rate_limit_ip_nginx · isolate_host_network', 'Xoá rule reload · release_host_isolation'],
   ];
 
@@ -375,7 +375,7 @@ export function DgDeck07RollbackAudit() {
     <SlideFrameLight
       brand="dsoft"
       title="Hành động có hậu quả đều hoàn tác được và để lại dấu vết bất biến"
-      subtitle="Bốn nhóm hành động có đường lùi trực tiếp đi kèm nhật ký kiểm toán nối chuỗi băm — sửa một dòng là lộ ngay"
+      subtitle="Bốn nhóm hành động có đường lùi trực tiếp đi kèm nhật ký kiểm toán nối chuỗi băm, sửa một dòng là lộ ngay"
       footerLeft={DECK_FOOTER}
       footerRight="7 / 14"
     >
@@ -407,7 +407,7 @@ export function DgDeck07RollbackAudit() {
           <div className="rounded-xl p-4" style={{ backgroundColor: '#FFF7ED', border: '1px solid #FDBA74' }}>
             <div className="text-xs font-extrabold text-[#9A3412] uppercase">Minh bạch hành động không hoàn tác được</div>
             <p className="mt-1.5 text-[13.2px] text-[#7C2D12] leading-relaxed">
-              Dừng tiến trình, xoá tệp và khởi động lại máy không thể lùi — hệ thống ghi rõ giới hạn này và luôn yêu cầu người duyệt.
+              Dừng tiến trình, xoá tệp và khởi động lại máy không thể lùi; hệ thống ghi rõ giới hạn này và luôn yêu cầu người duyệt.
             </p>
           </div>
         </div>
@@ -520,7 +520,7 @@ export function DgDeck10ContainerGuard() {
     <SlideFrameLight
       brand="dsoft"
       title="Máy chủ chạy container vẫn nhìn thấy rõ bên trong"
-      subtitle="DOG chạy trên host và đọc metadata qua Docker / Podman socket — không cần sửa workload hay cài agent vào container"
+      subtitle="DOG chạy trên host và đọc metadata qua Docker / Podman socket, không cần sửa workload hay cài agent vào container"
       footerLeft={DECK_FOOTER}
       footerRight="10 / 14"
     >
@@ -571,17 +571,17 @@ export function DgDeck10ContainerGuard() {
  */
 export function DgDeck11CisPosture() {
   const highlights = [
-    ['26 Tiêu chí CIS Level 1', 'Kiểm tra cấu hình bảo mật chuẩn Linux ở chế độ chỉ đọc — không chạy lệnh can thiệp hệ thống và không ghi đè tệp.', '#1D4ED8'],
+    ['26 Tiêu chí CIS Level 1', 'Kiểm tra cấu hình bảo mật chuẩn Linux ở chế độ chỉ đọc, không chạy lệnh can thiệp hệ thống và không ghi đè tệp.', '#1D4ED8'],
     ['Chấm điểm có trọng số · Xếp hạng A → E', 'Tổng hợp điểm theo mức nghiêm trọng giúp ban quản lý nắm nhanh tình trạng từng máy chủ và so sánh giữa các kỳ kiểm tra.', '#0D9488'],
     ['Kèm mã CIS & Hướng dẫn khắc phục', 'Mỗi tiêu chí chưa đạt đi kèm chính xác mã CIS tương ứng và bước khắc phục cụ thể cho quản trị viên.', '#EA580C'],
-    ['Xuất HTML tự chứa hoạt động offline', 'Không phụ thuộc CDN hay mạng ngoài, escape mọi đầu vào — gửi thẳng cho khách hàng hoặc đính kèm hồ sơ kiểm toán.', '#7C3AED'],
+    ['Xuất HTML tự chứa hoạt động offline', 'Không phụ thuộc CDN hay mạng ngoài, escape mọi đầu vào để gửi thẳng cho khách hàng hoặc đính kèm hồ sơ kiểm toán.', '#7C3AED'],
   ];
 
   return (
     <SlideFrameLight
       brand="dsoft"
       title="Báo cáo CIS Level 1 gửi thẳng cho khách hàng và kiểm toán"
-      subtitle="Không cần cài thêm scanner bên ngoài — chạy một lệnh duy nhất là có ngay báo cáo HTML tự chứa"
+      subtitle="Không cần cài thêm scanner bên ngoài: chạy một lệnh duy nhất là có ngay báo cáo HTML tự chứa"
       footerLeft={DECK_FOOTER}
       footerRight="11 / 14"
     >
@@ -606,7 +606,7 @@ export function DgDeck11CisPosture() {
 export function DgDeck12Lightweight() {
   const specs = [
     ['~17 MB', 'Binary Go tĩnh (CGO_ENABLED=0), không cần Java hay Node.js trên máy chủ'],
-    ['256 MB RAM', 'Trần bộ nhớ agent theo unit dịch vụ — VPS 1 GB RAM vẫn chạy mượt'],
+    ['256 MB RAM', 'Trần bộ nhớ agent theo unit dịch vụ, VPS 1 GB RAM vẫn chạy mượt'],
     ['SQLite WAL', 'Lưu trữ một file trên đĩa, giữ mặc định 90 ngày / trần 512 MB, không cần Elasticsearch'],
     ['amd64 & arm64', 'Hỗ trợ từ Debian, Ubuntu, RHEL, Rocky, Alma đến Alpine, SLES và Arch'],
   ];
@@ -615,7 +615,7 @@ export function DgDeck12Lightweight() {
     <SlideFrameLight
       brand="dsoft"
       title="Cài một lệnh, chạy trong 256 MB RAM, không cần hạ tầng cloud"
-      subtitle="Phân phối qua kho APT (.deb), RPM (.rpm) ký GPG, npm và mirror HTTPS — kèm SBOM CycloneDX và chữ ký cosign"
+      subtitle="Phân phối qua kho APT (.deb), RPM (.rpm) ký GPG, npm và mirror HTTPS, kèm SBOM CycloneDX và chữ ký cosign"
       footerLeft={DECK_FOOTER}
       footerRight="12 / 14"
     >
@@ -652,12 +652,12 @@ export function DgDeck13NonGoals() {
     {
       num: '02',
       title: 'Không phải XDR dạng SaaS, không có đội trực 24/7',
-      desc: 'Sản phẩm chạy tự chủ trên hạ tầng khách hàng để đội ngũ nội bộ hoặc đối tác tự vận hành — không đi kèm trung tâm SOC trực 24/7 từ nhà cung cấp.',
+      desc: 'Sản phẩm chạy tự chủ trên hạ tầng khách hàng để đội ngũ nội bộ hoặc đối tác tự vận hành, không đi kèm trung tâm SOC trực 24/7 từ nhà cung cấp.',
     },
     {
       num: '03',
       title: 'Không thay control panel (domain, mail, database)',
-      desc: 'DOmniGuard chỉ đọc cấu hình web server và xuất rule WAF vào thư mục riêng — việc cấp phát hosting, quản lý domain, email hay cơ sở dữ liệu vẫn hoàn toàn thuộc control panel.',
+      desc: 'DOmniGuard chỉ đọc cấu hình web server và xuất rule WAF vào thư mục riêng; việc cấp phát hosting, quản lý domain, email hay cơ sở dữ liệu vẫn hoàn toàn thuộc control panel.',
     },
   ];
 
@@ -665,7 +665,7 @@ export function DgDeck13NonGoals() {
     <SlideFrameLight
       brand="dsoft"
       title="Ranh giới minh bạch: DOG không làm những việc sau"
-      subtitle="Giữ sản phẩm gọn nhẹ và sắc bén ở đúng vai trò bảo vệ máy chủ Linux — tránh kỳ vọng sai ngay từ đầu"
+      subtitle="Giữ sản phẩm gọn nhẹ và sắc bén ở đúng vai trò bảo vệ máy chủ Linux để tránh kỳ vọng sai ngay từ đầu"
       footerLeft={DECK_FOOTER}
       footerRight="13 / 14"
     >
@@ -748,7 +748,7 @@ export const DOMNIGUARD_DECK_SECTIONS = [
 ];
 
 export const DOMNIGUARD_DECK_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — DOmniGuard v0.15.1', theme: 'dark', component: DgDeck01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: DOmniGuard v0.15.1', theme: 'dark', component: DgDeck01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Bài toán', shortTitle: '3 câu hỏi người trực không trả lời được', theme: 'light', component: DgDeck02ThreeQuestions },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Thu thập', shortTitle: 'DOG đọc dữ liệu thật trên máy chủ', theme: 'light', component: DgDeck03Telemetry },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Triage', shortTitle: 'Máy quyết định trước, AI diễn giải sau', theme: 'light', component: DgDeck04DeterministicTriage },

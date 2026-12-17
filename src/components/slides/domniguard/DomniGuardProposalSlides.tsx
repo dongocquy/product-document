@@ -19,7 +19,7 @@ export function DgProp01Cover() {
             Đề xuất Triển khai DOmniGuard
           </h1>
           <p className="mt-4" style={{ fontSize: '16.5px', color: '#CBD5E1', lineHeight: 1.55 }}>
-            Tài liệu chào thầu và thống nhất phạm vi cho tổ chức vận hành cụm máy chủ Linux chưa có SOC riêng — bắt đầu bằng giai đoạn chạy thử đo false positive trước khi mở rộng và bật chế độ thi hành.
+            Tài liệu chào thầu và thống nhất phạm vi cho tổ chức vận hành cụm máy chủ Linux chưa có SOC riêng, bắt đầu bằng giai đoạn chạy thử đo false positive trước khi mở rộng và bật chế độ thi hành.
           </p>
         </div>
 
@@ -53,7 +53,7 @@ export function DgProp01Cover() {
 export function DgProp02ContextAndKpis() {
   const kpis = [
     ['Thời gian có kết luận', 'Từ lúc sự kiện được ghi đến lúc có khối triage', 'Dưới 1 giây (theo đặc tả)'],
-    ['Tỷ lệ false positive', 'Số sự kiện benign / tổng sự kiện HIGH trở lên', '[cần điền] — đo thật trong tuần thử'],
+    ['Tỷ lệ false positive', 'Số sự kiện benign / tổng sự kiện HIGH trở lên', '[cần điền] (đo thật trong tuần thử)'],
     ['Tỷ lệ hành động hoàn tác', 'Số hành động có đường lùi / tổng hành động đã chạy', 'Ghi nhận đầy đủ, không đặt ngưỡng'],
     ['Tỷ lệ máy chủ đã cài', 'Số node online / tổng số máy chủ trong phạm vi', '100% trước khi nghiệm thu bàn giao'],
   ];
@@ -128,7 +128,7 @@ export function DgProp03Scope() {
   return (
     <SlideFrameLight
       brand="dsoft"
-      title="3. Phạm vi thực hiện — Trong phạm vi & Ngoài phạm vi"
+      title="3. Phạm vi thực hiện: Trong phạm vi & Ngoài phạm vi"
       subtitle="Phân định rõ ranh giới ngay từ đề xuất để tránh phát sinh hiểu nhầm trong quá trình triển khai"
       footerLeft={PROP_FOOTER}
       footerRight="3 / 10"
@@ -174,7 +174,7 @@ export function DgProp04Architecture() {
     <SlideFrameLight
       brand="dsoft"
       title="4. Kiến trúc triển khai (Một máy & Fleet Hub) và Yêu cầu hạ tầng"
-      subtitle="Node chủ động gọi ra Hub qua mTLS (:9443) — không mở cổng vào và phù hợp máy chủ đặt sau NAT"
+      subtitle="Node chủ động gọi ra Hub qua mTLS (:9443), không mở cổng vào và phù hợp máy chủ đặt sau NAT"
       footerLeft={PROP_FOOTER}
       footerRight="4 / 10"
     >
@@ -217,7 +217,7 @@ export function DgProp04Architecture() {
           <div className="rounded-2xl bg-white p-4" style={{ border: '1px solid #6EE7B7', borderTop: '5px solid #0D9488' }}>
             <div style={{ fontSize: '14.5px', fontWeight: 800, color: '#0F766E' }}>4.2 Mô hình Fleet Hub</div>
             <p style={{ fontSize: '12.8px', color: '#334155', marginTop: '4px', lineHeight: 1.45 }}>
-              Một Hub đặt tại <strong>[cần điền]</strong>, nhiều node gọi ra qua mTLS — không mở cổng inbound, không cần VPN.
+              Một Hub đặt tại <strong>[cần điền]</strong>, nhiều node gọi ra qua mTLS, không mở cổng inbound, không cần VPN.
             </p>
           </div>
           <div className="rounded-2xl bg-white p-4" style={{ border: '1px solid #FDBA74', borderTop: '5px solid #EA580C' }}>
@@ -353,7 +353,7 @@ export function DgProp07SlaAndCompliance() {
   return (
     <SlideFrameLight
       brand="dsoft"
-      title="8. Cam kết dịch vụ đề xuất (SLA) & 13. Bảo mật — Tuân thủ"
+      title="8. Cam kết dịch vụ đề xuất (SLA) & 13. Bảo mật & Tuân thủ"
       subtitle="Cam kết chỉ có hiệu lực sau khi hai bên thương lượng và ký kết; dữ liệu lưu hoàn toàn trên máy khách hàng"
       footerLeft={PROP_FOOTER}
       footerRight="7 / 10"
@@ -426,7 +426,7 @@ export function DgProp08Acceptance() {
     <SlideFrameLight
       brand="dsoft"
       title="9. Tiêu chí nghiệm thu bắt buộc theo 4 giai đoạn"
-      subtitle="Chọn lọc từ 32 tiêu chí nghiệm thu trong đặc tả — kiểm chứng trực tiếp trên máy khách mà không cần đọc mã nguồn"
+      subtitle="Chọn lọc từ 32 tiêu chí nghiệm thu trong đặc tả, kiểm chứng trực tiếp trên máy khách mà không cần đọc mã nguồn"
       footerLeft={PROP_FOOTER}
       footerRight="8 / 10"
     >
@@ -545,13 +545,13 @@ export const DOMNIGUARD_PROPOSAL_SECTIONS = [
 ];
 
 export const DOMNIGUARD_PROPOSAL_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — Đề xuất Triển khai DOmniGuard', theme: 'dark', component: DgProp01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: Đề xuất Triển khai DOmniGuard', theme: 'dark', component: DgProp01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Mục tiêu', shortTitle: '1 & 2. Bối cảnh & 4 Thước đo thành công', theme: 'light', component: DgProp02ContextAndKpis },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Phạm vi', shortTitle: '3. Trong phạm vi & Ngoài phạm vi', theme: 'light', component: DgProp03Scope },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Kiến trúc', shortTitle: '4. Kiến trúc Một máy / Fleet Hub & Hạ tầng', theme: 'light', component: DgProp04Architecture },
   { pageNumber: 5, section: 'demo', sectionLabel: 'Lộ trình', shortTitle: '5. Lộ trình 5 giai đoạn có điểm dừng', theme: 'light', component: DgProp05Roadmap },
   { pageNumber: 6, section: 'results', sectionLabel: 'Bàn giao', shortTitle: '6. Sáu bàn giao & 7. Mô hình chi phí', theme: 'light', component: DgProp06DeliverablesAndCost },
-  { pageNumber: 7, section: 'security', sectionLabel: 'SLA', shortTitle: '8. SLA đề xuất & 13. Bảo mật — Tuân thủ', theme: 'light', component: DgProp07SlaAndCompliance },
+  { pageNumber: 7, section: 'security', sectionLabel: 'SLA', shortTitle: '8. SLA đề xuất & 13. Bảo mật & Tuân thủ', theme: 'light', component: DgProp07SlaAndCompliance },
   { pageNumber: 8, section: 'security', sectionLabel: 'Nghiệm thu', shortTitle: '9. Tiêu chí nghiệm thu 4 giai đoạn', theme: 'light', component: DgProp08Acceptance },
   { pageNumber: 9, section: 'results', sectionLabel: 'RACI', shortTitle: '10. Ma trận phân công trách nhiệm RACI', theme: 'light', component: DgProp09Raci },
   { pageNumber: 10, section: 'results', sectionLabel: 'Rủi ro', shortTitle: '11. Sáu rủi ro & 12. Nguyên tắc hợp đồng', theme: 'dark', component: DgProp10RisksAndAssumptions },

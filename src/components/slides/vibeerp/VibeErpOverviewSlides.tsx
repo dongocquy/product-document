@@ -270,7 +270,7 @@ export function VeSlide02Problem() {
           className="text-center pt-3"
           style={{ fontSize: '15.5px', color: '#B43B24', fontWeight: 600 }}
         >
-          Vấn đề không nằm ở phần mềm cũ kém — mà ở khoảng cách giữa nhịp đổi nghiệp vụ và chu kỳ phát hành.
+          Vấn đề không nằm ở phần mềm cũ kém, mà ở khoảng cách giữa nhịp đổi nghiệp vụ và chu kỳ phát hành.
         </div>
       </div>
     </SlideFrameLight>
@@ -284,7 +284,7 @@ export function VeSlide03StudioAndMcp() {
   const highlights = [
     {
       num: '01',
-      title: 'Studio trực quan trên web',
+      title: 'Studio kéo thả trên web',
       desc: 'Người phụ trách mở Studio trên trình duyệt để tự tạo đối tượng, thêm trường, quan hệ và quy tắc nghiệp vụ.',
       color: '#1D4ED8',
     },
@@ -303,7 +303,7 @@ export function VeSlide03StudioAndMcp() {
     {
       num: '04',
       title: 'Có sẵn mẫu cấu hình để dán trực tiếp',
-      desc: 'Sẵn đoạn cấu hình MCP cùng câu lệnh mẫu để dán vào công cụ — không phải đọc tài liệu kỹ thuật phức tạp.',
+      desc: 'Sẵn đoạn cấu hình MCP cùng câu lệnh mẫu để dán vào công cụ, không phải đọc tài liệu kỹ thuật phức tạp.',
       color: '#EA580C',
     },
   ];
@@ -318,7 +318,7 @@ export function VeSlide03StudioAndMcp() {
     <SlideFrameLight
       brand="vibeerp"
       title="Anh chị tự dựng đối tượng nghiệp vụ, bằng Studio hoặc bằng AI Agent đang dùng"
-      subtitle="Hai cách dựng nghiệp vụ song song — Chủ động chỉnh trên Studio web hoặc nói tiếng Việt qua MCP"
+      subtitle="Hai cách dựng nghiệp vụ song song: chủ động chỉnh trên Studio web hoặc nói tiếng Việt qua MCP"
       footerRight="3 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -404,7 +404,7 @@ export function VeSlide04InstantScreens() {
   const layers = [
     {
       num: '01',
-      title: 'DANH SÁCH, CHI TIẾT & BẢNG CON CHA — CON',
+      title: 'DANH SÁCH, CHI TIẾT & BẢNG CON CHA - CON',
       desc: 'Tự động sinh trọn bộ màn hình quản lý danh sách, biểu mẫu nhập liệu chi tiết và bảng con (subgrid) nhiều dòng ngay sau khi lưu cấu hình.',
       sleeveBg: '#12265E',
       titleColor: '#12265E',
@@ -432,7 +432,7 @@ export function VeSlide04InstantScreens() {
     {
       num: '04',
       title: 'MỌI LẦN LƯU ĐỀU GHI NHẬT KÝ THAY ĐỔI',
-      desc: 'Lưu vết đầy đủ lịch sử chỉnh sửa theo người dùng và thời điểm — dựng buổi sáng, buổi chiều đã có màn hình nhập thử và sửa ngay trong buổi.',
+      desc: 'Lưu vết đầy đủ lịch sử chỉnh sửa theo người dùng và thời điểm; dựng buổi sáng, buổi chiều đã có màn hình nhập thử và sửa ngay trong buổi.',
       sleeveBg: '#0D9488',
       titleColor: '#0F766E',
       tagBg: '#0D9488',
@@ -444,7 +444,7 @@ export function VeSlide04InstantScreens() {
     <SlideFrameLight
       brand="vibeerp"
       title="Dựng xong là có màn hình dùng được ngay"
-      subtitle="Không phải chờ một dự án phát triển — Đối tượng dựng buổi sáng, buổi chiều đã nhập thử và đối chiếu"
+      subtitle="Không phải chờ một dự án phát triển: đối tượng dựng buổi sáng, buổi chiều đã nhập thử và đối chiếu"
       footerRight="4 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1 px-6">
@@ -545,7 +545,7 @@ export function VeSlide05ReadyTemplates() {
     },
     {
       num: '04',
-      name: 'Nhân sự — Tiền lương',
+      name: 'Nhân sự & Tiền lương',
       desc: 'Hồ sơ nhân sự, chấm công, bảng lương và phân quyền cột lương bảo mật.',
       accent: '#EA580C',
     },

@@ -9,7 +9,7 @@ export function VeSlide06AtomicLedger() {
     {
       step: '01',
       title: 'Tổng Nợ phải bằng tổng Có mới cho ghi sổ',
-      detail: 'Hệ thống kiểm tra cân đối Nợ — Có nghiêm ngặt ngay khi lưu; lệch một đồng lập tức từ chối ghi.',
+      detail: 'Hệ thống kiểm tra cân đối Nợ - Có ngay khi lưu; lệch một đồng lập tức từ chối ghi.',
       accent: '#1D4ED8',
     },
     {
@@ -36,7 +36,7 @@ export function VeSlide06AtomicLedger() {
     <SlideFrameLight
       brand="vibeerp"
       title="Ghi sổ nằm trong cùng một lần lưu, lệch một đồng là không ghi được"
-      subtitle="Đảm bảo toàn vẹn sổ cái tuyệt đối — Không lưu chứng từ thiếu dòng, không sửa tay trực tiếp trên sổ cái"
+      subtitle="Đảm bảo toàn vẹn sổ cái tuyệt đối: không lưu chứng từ thiếu dòng, không sửa tay trực tiếp trên sổ cái"
       footerRight="6 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -212,7 +212,7 @@ export function VeSlide07AccountingRegimes() {
     <SlideFrameLight
       brand="vibeerp"
       title="Chọn chế độ kế toán một lần, tài khoản và bút toán đi theo chế độ đó"
-      subtitle="Cùng một hệ thống và bộ chứng từ — Tự động điều chỉnh tài khoản ngầm định theo thông tư đã chọn"
+      subtitle="Cùng một hệ thống và bộ chứng từ, tự động điều chỉnh tài khoản ngầm định theo thông tư đã chọn"
       footerRight="7 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">
@@ -270,7 +270,7 @@ export function VeSlide07AccountingRegimes() {
         </div>
 
         <div className="text-center pt-3" style={{ fontSize: '15px', color: '#B43B24', fontWeight: 700 }}>
-          Thiết lập đúng chế độ ngay từ đầu — Không phải sửa tay từng bút toán về sau.
+          Thiết lập đúng chế độ ngay từ đầu để không phải sửa tay từng bút toán về sau.
         </div>
       </div>
     </SlideFrameLight>
@@ -293,7 +293,7 @@ export function VeSlide08FinancialReports() {
     <SlideFrameLight
       brand="vibeerp"
       title="B01 và B02 lấy thẳng từ sổ cái, không qua bảng tính trung gian"
-      subtitle="Đọc trực tiếp số dư & phát sinh trên sổ cái — Bộ thiết kế mẫu in kéo thả, xuất PDF/Excel, in mã vạch và QR"
+      subtitle="Đọc trực tiếp số dư & phát sinh trên sổ cái; bộ thiết kế mẫu in kéo thả, xuất PDF/Excel, in mã vạch và QR"
       footerRight="8 / 14"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -384,9 +384,9 @@ export function VeSlide08FinancialReports() {
                     ]}
                   />
                   <UseCaseSection
-                    title="Thiết kế kéo thả & In ấn linh hoạt"
+                    title="Thiết kế kéo thả & In ấn tùy chỉnh"
                     bullets={[
-                      'Bộ thiết kế mẫu in kéo thả trực quan, xuất PDF và Excel ngay',
+                      'Bộ thiết kế mẫu in kéo thả trên web, xuất PDF và Excel ngay',
                       'Font tiếng Việt nhúng sẵn, hỗ trợ in mã vạch và mã QR chuẩn mẫu',
                     ]}
                   />
@@ -434,7 +434,7 @@ export function VeSlide09RbacAudit() {
       desc: 'Bảo vệ số liệu các kỳ đã chốt, ngăn thay đổi hoặc hạch toán lùi ngày trái phép.',
     },
     {
-      title: 'Áp dụng cho cả API & AI — Không đường vòng',
+      title: 'Áp dụng cho cả API & AI, không đường vòng',
       desc: 'Không chỉ ẩn trên màn hình; mọi giới hạn được cưỡng chế tại tầng truy vấn dữ liệu.',
     },
   ];
@@ -443,7 +443,7 @@ export function VeSlide09RbacAudit() {
     <SlideFrameLight
       brand="vibeerp"
       title="Phân quyền xuống tới từng trường và từng nút bấm, không chỉ ẩn trên màn hình"
-      subtitle="Kiểm soát sâu theo chứng từ, trường, nút và menu — Lọc chi nhánh ngay trong truy vấn, áp cả API & AI"
+      subtitle="Kiểm soát sâu theo chứng từ, trường, nút và menu; lọc chi nhánh ngay trong truy vấn, áp cả API & AI"
       footerRight="9 / 14"
     >
       <div className="flex flex-col justify-between h-full py-1">

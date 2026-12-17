@@ -88,7 +88,7 @@ export function AgSlide11GpsReports() {
             color: '#1E3A8A',
           }}
         >
-          Dữ liệu đo trực tiếp từ GPS xe buggy trên sân — Làm cơ sở điều chỉnh giãn cách tee time chính xác.
+          Dữ liệu đo trực tiếp từ GPS xe buggy trên sân làm cơ sở điều chỉnh giãn cách tee time chính xác.
         </div>
       </div>
     </SlideFrameLight>
@@ -129,7 +129,7 @@ export function AgSlide12Permissions() {
   const governance = [
     {
       title: '8 Nhóm quyền chia theo đúng phần việc',
-      desc: 'Bật tắt linh hoạt từng module cho từng vai trò — không cấp quyền tràn lan theo chức danh chung chung.',
+      desc: 'Bật tắt từng module cho từng vai trò, không cấp quyền tràn lan theo chức danh chung chung.',
     },
     {
       title: 'Nhật ký kiểm toán mọi thay đổi quan trọng',
@@ -141,7 +141,7 @@ export function AgSlide12Permissions() {
     <SlideFrameLight
       brand="alogolf"
       title="Nhân viên mới chỉ thấy phần việc của mình"
-      subtitle="Tám nhóm quyền bật tắt theo từng module — Phân phạm vi rõ ràng kèm nhật ký kiểm toán mọi thay đổi"
+      subtitle="Tám nhóm quyền bật tắt theo từng module, phân phạm vi rõ ràng kèm nhật ký kiểm toán mọi thay đổi"
       footerRight="12 / 15"
     >
       <div className="flex flex-col justify-between h-full py-2">
@@ -230,7 +230,7 @@ export function AgSlide13GolferApp() {
     <SlideFrameLight
       brand="alogolf"
       title="Khách chơi xem lại vòng đấu và kết bạn trong app"
-      subtitle="Giữ chân nhóm khách chơi cố định quay lại tự nhiên — Chạy trên cùng tài khoản với lúc đặt sân"
+      subtitle="Giữ chân nhóm khách chơi cố định quay lại tự nhiên, chạy trên cùng tài khoản với lúc đặt sân"
       footerRight="13 / 15"
     >
       <div className="grid grid-cols-3 gap-8 items-stretch h-full pt-8 pb-4">
@@ -333,7 +333,7 @@ export function AgSlide14Prerequisites() {
       title: 'Zalo cần OA và mẫu tin được duyệt',
       status: 'Đồng hành đăng ký',
       detail:
-        'Mỗi sân cần tài khoản Zalo OA riêng và đăng ký duyệt mẫu tin ZNS trước với Zalo — đội ngũ AloGolf sẽ thực hiện cùng sân.',
+        'Mỗi sân cần tài khoản Zalo OA riêng và đăng ký duyệt mẫu tin ZNS trước với Zalo; đội ngũ AloGolf sẽ thực hiện cùng sân.',
     },
   ];
 
@@ -396,7 +396,7 @@ export function AgSlide14Prerequisites() {
             color: '#1E3A8A',
           }}
         >
-          Có thể triển khai cuốn chiếu: Chạy ngay đặt sân, check-in và thu tiền trước — gắn GPS xe buggy bổ sung sau.
+          Có thể triển khai cuốn chiếu: chạy ngay đặt sân, check-in và thu tiền trước, gắn GPS xe buggy bổ sung sau.
         </div>
       </div>
     </SlideFrameLight>
@@ -499,7 +499,7 @@ export function AgSlide15PilotProposal() {
           Công ty TNHH Công nghệ DSoft
         </div>
         <div style={{ fontSize: '13px', color: '#E2F1F5' }}>
-          Đủ 4 đầu mục — Tuần sau bắt đầu triển khai ngay
+          Đủ 4 đầu mục, tuần sau bắt đầu triển khai ngay
         </div>
       </div>
     </div>

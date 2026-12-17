@@ -115,7 +115,7 @@ export function VeBrochure02FirstWeek() {
       tag: 'Không qua lập trình',
       desc: 'Mở trình thiết kế trên web, thêm trường dữ liệu, đặt quan hệ cha con và viết công thức tính. Lưu xong là có ngay màn hình danh sách, màn hình chi tiết, biểu mẫu in và API để nhập liệu.',
       bullets: [
-        'Khai báo trực quan ngay trên trình duyệt',
+        'Khai báo trực tiếp trên trình duyệt',
         'Tự động sinh bảng DB, màn hình & API',
         'Thử nghiệm và chỉnh sửa ngay trong buổi',
       ],
@@ -216,7 +216,7 @@ export function VeBrochure03Delivered() {
     {
       num: '01',
       title: '87 đối tượng & 28 báo cáo sẵn',
-      desc: 'Dựng sẵn trên nền metadata đồng nhất — mở rộng trường, quan hệ và biểu mẫu mà không phá vỡ cấu trúc lõi.',
+      desc: 'Dựng sẵn trên nền metadata đồng nhất, mở rộng trường, quan hệ và biểu mẫu mà không phá vỡ cấu trúc lõi.',
       color: '#1D4ED8',
     },
     {
@@ -240,7 +240,7 @@ export function VeBrochure03Delivered() {
     {
       num: '05',
       title: 'Phân quyền tới từng trường & nút bấm',
-      desc: 'Kiểm soát chi tiết theo vai trò, trường dữ liệu và thao tác — cưỡng chế đồng nhất cả khi gọi API và khi AI truy vấn.',
+      desc: 'Kiểm soát chi tiết theo vai trò, trường dữ liệu và thao tác, cưỡng chế đồng nhất cả khi gọi API và khi AI truy vấn.',
       color: '#EA580C',
     },
     {
@@ -319,7 +319,7 @@ export function VeBrochure04Pricing() {
   return (
     <SlideFrameLight
       brand="vibeerp"
-      title="Bảng giá minh bạch — Cloud & On-Premise"
+      title="Bảng giá minh bạch: Cloud & On-Premise"
       subtitle="Bắt đầu miễn phí 3 tháng trên dữ liệu thật rồi nâng cấp thuê bao cloud hoặc mua đứt license nội bộ"
       footerLeft={BROCHURE_FOOTER}
       footerRight="4 / 5"
@@ -400,7 +400,7 @@ export function VeBrochure05Contact() {
     {
       num: '03',
       title: 'Việc đang phải làm bằng Excel',
-      desc: 'Những báo cáo đang ghép tay hoặc bảng theo dõi rời rạc — chính là chỗ dựng thử ngay trong tuần đầu.',
+      desc: 'Những báo cáo đang ghép tay hoặc bảng theo dõi rời rạc chính là chỗ dựng thử ngay trong tuần đầu.',
     },
   ];
 
@@ -432,7 +432,7 @@ export function VeBrochure05Contact() {
             Đăng ký dùng thử ngay tại platform.vibeerp.com
           </h1>
           <p className="mt-4" style={{ fontSize: '15.5px', color: '#CBD5E1', lineHeight: 1.55 }}>
-            Bắt đầu miễn phí 3 tháng với Cloud Free trên dữ liệu thật — không cần thẻ thanh toán.
+            Bắt đầu miễn phí 3 tháng với Cloud Free trên dữ liệu thật, không cần thẻ thanh toán.
           </p>
 
           <div
@@ -500,7 +500,7 @@ export const VIBEERP_BROCHURE_SECTIONS = [
 ];
 
 export const VIBEERP_BROCHURE_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa — VibeERP Brochure', theme: 'dark', component: VeBrochure01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Bìa: VibeERP Brochure', theme: 'dark', component: VeBrochure01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Tuần đầu', shortTitle: '3 việc làm được ngay trong tuần đầu', theme: 'light', component: VeBrochure02FirstWeek },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Bản giao', shortTitle: '8 năng lực đã có trong bản giao', theme: 'light', component: VeBrochure03Delivered },
   { pageNumber: 4, section: 'results', sectionLabel: 'Bảng giá', shortTitle: 'Bảng giá 6 gói Cloud & On-Premise', theme: 'light', component: VeBrochure04Pricing },

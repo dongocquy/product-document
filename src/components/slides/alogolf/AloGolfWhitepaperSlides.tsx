@@ -51,7 +51,7 @@ export function AgWp01Cover() {
           style={{ fontSize: '17px', color: '#CBD5E1', lineHeight: 1.55 }}
         >
           Phần lớn sân golf Việt Nam quản nhịp chơi bằng bộ đàm và kinh nghiệm của marshal. AloGolf
-          đo nhịp chơi bằng vị trí xe buggy qua ba mốc tee, fairway, green — biến cảm giác thành dữ
+          đo nhịp chơi bằng vị trí xe buggy qua ba mốc tee, fairway, green, biến cảm giác thành dữ
           liệu trả lời chính xác: hố nào tắc, khung giờ nào chậm, flight nào cần can thiệp ngay.
         </p>
 
@@ -94,7 +94,7 @@ export function AgWp02MoneyAndManualFlaws() {
     },
     {
       title: 'Người ghi bận đúng lúc cần nhất',
-      desc: 'Vào giờ cao điểm, người ghi sổ chính là người đang phải chạy đi xử lý sự cố — dữ liệu bị khuyết đúng khung giờ nóng.',
+      desc: 'Vào giờ cao điểm, người ghi sổ chính là người đang phải chạy đi xử lý sự cố nên dữ liệu bị khuyết đúng khung giờ nóng.',
     },
     {
       title: 'Không đối chiếu được dữ liệu',
@@ -117,11 +117,11 @@ export function AgWp02MoneyAndManualFlaws() {
         >
           <div className="space-y-4">
             <h2 style={{ fontSize: '19px', fontWeight: 800, color: '#1E3A8A' }}>
-              1. Không chỉ trải nghiệm — là công suất bán tee time
+              1. Không chỉ trải nghiệm, đây là công suất bán tee time
             </h2>
             <p style={{ fontSize: '14.5px', color: '#334155', lineHeight: 1.52 }}>
               Mỗi khung giờ chỉ có số chỗ cố định. Sân thường đối phó bằng ba cách: giãn tee time,
-              tăng giá giờ cao điểm, hoặc thêm marshal — cả ba đều là cách chấp nhận vấn đề thay vì
+              tăng giá giờ cao điểm, hoặc thêm marshal. Cả ba đều là cách chấp nhận vấn đề thay vì
               nhìn thấy nguyên nhân gốc.
             </p>
             <div className="rounded-xl p-4" style={{ backgroundColor: '#EFF6FF', border: '1px solid #93C5FD' }}>
@@ -130,12 +130,12 @@ export function AgWp02MoneyAndManualFlaws() {
               </div>
               <p style={{ fontSize: '13.5px', color: '#334155', marginTop: '5px', lineHeight: 1.45 }}>
                 Marshal đi một vòng sân mất 15–20 phút. Giữa hai lần đi không ai biết flight nào
-                đang tắc — khi phát hiện thì đã quá muộn để điều chỉnh trong ngày.
+                đang tắc; khi phát hiện thì đã quá muộn để điều chỉnh trong ngày.
               </p>
             </div>
           </div>
           <div style={{ fontSize: '13.5px', fontWeight: 700, color: '#B43B24' }}>
-            Sân không thiếu nỗ lực — sân thiếu dữ liệu thời gian thực theo từng hố.
+            Sân không thiếu nỗ lực; sân thiếu dữ liệu thời gian thực theo từng hố.
           </div>
         </div>
 
@@ -217,13 +217,13 @@ export function AgWp03FourStepMeasurement() {
           <div className="rounded-xl p-4" style={{ backgroundColor: '#EFF6FF', border: '1px solid #60A5FA' }}>
             <div style={{ fontSize: '15px', fontWeight: 800, color: '#1E3A8A' }}>Thời gian chờ ở Tee cao</div>
             <p style={{ fontSize: '13.4px', color: '#334155', marginTop: '4px', lineHeight: 1.42 }}>
-              Nguyên nhân đến từ lịch phát bóng quá dày — cần điều chỉnh khoảng cách tee time theo khung giờ.
+              Nguyên nhân đến từ lịch phát bóng quá dày, cần điều chỉnh khoảng cách tee time theo khung giờ.
             </p>
           </div>
           <div className="rounded-xl p-4" style={{ backgroundColor: '#F0FDF4', border: '1px solid #4ADE80' }}>
             <div style={{ fontSize: '15px', fontWeight: 800, color: '#166534' }}>Thời gian chơi trong Hố lâu</div>
             <p style={{ fontSize: '13.4px', color: '#334155', marginTop: '4px', lineHeight: 1.42 }}>
-              Nguyên nhân do hố khó, caddie chậm hoặc nhóm khách chơi chậm — nếu chỉ đo tổng thời gian vòng hai nguyên nhân này sẽ trộn lẫn.
+              Nguyên nhân do hố khó, caddie chậm hoặc nhóm khách chơi chậm; nếu chỉ đo tổng thời gian vòng hai nguyên nhân này sẽ trộn lẫn.
             </p>
           </div>
         </div>
@@ -273,7 +273,7 @@ export function AgWp04StatesAndThresholds() {
               Chốt ngưỡng cùng Marshal trước khi bật
             </div>
             <p style={{ fontSize: '13.8px', color: '#334155', marginTop: '8px', lineHeight: 1.5 }}>
-              Sân đồi núi có thể cần ngưỡng rộng hơn sân đồng bằng. Sân chỉnh được tự do — điều quan
+              Sân đồi núi có thể cần ngưỡng rộng hơn sân đồng bằng. Sân chỉnh được tự do; điều quan
               trọng là thống nhất trước với đội marshal, không bật rồi mới giải thích.
             </p>
           </div>
@@ -298,8 +298,8 @@ export function AgWp04StatesAndThresholds() {
 export function AgWp05AnalyticsQuestions() {
   const questions = [
     'Hố nào có thời gian chơi trung bình cao nhất, và cao vào khung giờ nào?',
-    'Tỷ lệ flight bỏ qua fairway ở hố nào — dấu hiệu hố quá dài hoặc thiết kế chặng chưa hợp lý?',
-    'Thời gian chuyển giữa hai hố nào dài bất thường — dấu hiệu thiếu đường hoặc tắc cục bộ?',
+    'Tỷ lệ flight bỏ qua fairway ở hố nào (dấu hiệu hố quá dài hoặc thiết kế chặng chưa hợp lý)?',
+    'Thời gian chuyển giữa hai hố nào dài bất thường (dấu hiệu thiếu đường hoặc tắc cục bộ)?',
     'Khung giờ nào có tỷ lệ chậm cao nhất để điều chỉnh khoảng cách tee time?',
     'Flight nào chậm thường xuyên để làm việc mang tính hỗ trợ với caddie hoặc khách?',
   ];
@@ -371,7 +371,7 @@ export function AgWp06HardestParts() {
     {
       num: '02',
       title: 'Hiệu chỉnh vùng thực địa',
-      desc: 'Polygon tee, fairway, green phải vẽ khớp địa hình thật. Vẽ sai khiến xe ở green bị tính là fairway — bắt buộc có người ra sân đo, không làm từ văn phòng.',
+      desc: 'Polygon tee, fairway, green phải vẽ khớp địa hình thật. Vẽ sai khiến xe ở green bị tính là fairway, nên bắt buộc có người ra sân đo thay vì làm từ văn phòng.',
       accent: '#0D9488',
     },
     {
@@ -441,7 +441,7 @@ export function AgWp07ConnectingOperations() {
     },
     {
       title: 'Nối với Đội ngũ Caddie',
-      desc: 'Phát hiện flight chậm có đi kèm caddie mới hay caddie đang quá tải ca — dùng dữ liệu để đào tạo và điều phối công bằng, không dùng để phạt.',
+      desc: 'Phát hiện flight chậm có đi kèm caddie mới hay caddie đang quá tải ca; dùng dữ liệu để đào tạo và điều phối công bằng, không dùng để phạt.',
       color: '#0D9488',
     },
     {
@@ -506,7 +506,7 @@ export function AgWp08KnownLimits() {
     {
       num: '02',
       title: 'Thiết bị hỏng, pin yếu & mất sóng',
-      desc: 'Xe hỏng, cạn pin hoặc khuất sóng đều làm khuyết telemetry — cần quy trình kiểm tra thiết bị đầu ngày và ghi nhận xe mất tín hiệu.',
+      desc: 'Xe hỏng, cạn pin hoặc khuất sóng đều làm khuyết telemetry, cần quy trình kiểm tra thiết bị đầu ngày và ghi nhận xe mất tín hiệu.',
     },
     {
       num: '03',
@@ -570,7 +570,7 @@ export function AgWp09TwelveWeekEval() {
     <SlideFrameLight
       brand="alogolf"
       title="9. Cách đánh giá sau 12 tuần đầu: Đo 4 chỉ số trước khi tối ưu"
-      subtitle='Đừng đặt mục tiêu "giảm 20% thời gian vòng" ngay từ đầu — Hãy chuẩn hóa độ tin cậy dữ liệu trước'
+      subtitle='Đừng đặt mục tiêu "giảm 20% thời gian vòng" ngay từ đầu; hãy chuẩn hóa độ tin cậy dữ liệu trước'
       footerLeft={WP_FOOTER}
       footerRight="9 / 10"
     >
@@ -609,7 +609,7 @@ export function AgWp09TwelveWeekEval() {
           className="rounded-xl px-6 py-3.5 text-center"
           style={{ backgroundColor: '#EFF6FF', border: '1px solid #60A5FA', fontSize: '14.5px', fontWeight: 700, color: '#1E3A8A' }}
         >
-          Khi bốn chỉ số này ổn định, mới bàn chuyện rút ngắn thời gian vòng — giảm trước khi đo chuẩn không phân biệt được cải tiến hay may mắn.
+          Khi bốn chỉ số này ổn định, mới bàn chuyện rút ngắn thời gian vòng; giảm trước khi đo chuẩn không phân biệt được cải tiến hay may mắn.
         </div>
       </div>
     </SlideFrameLight>
@@ -645,7 +645,7 @@ export function AgWp10ConclusionAndSources() {
               lineHeight: 1.2,
             }}
           >
-            Cảm nhận biết hôm nay chậm — Chỉ số mới biết chậm ở đâu và sửa cái gì
+            Cảm nhận biết hôm nay chậm; chỉ số mới biết chậm ở đâu và sửa cái gì
           </h1>
           <p className="mt-3 max-w-4xl" style={{ fontSize: '15.5px', color: '#CBD5E1', lineHeight: 1.5 }}>
             Ba điều kiện để đo được: <strong>thiết bị đủ, vùng đúng, người trực tin bảng</strong>.

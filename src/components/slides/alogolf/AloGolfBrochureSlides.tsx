@@ -206,7 +206,7 @@ export function AgBrochure03DeliveredScope() {
     <SlideFrameLight
       brand="alogolf"
       title="Đã có đầy đủ trong bản giao AloGolf"
-      subtitle="10 nhóm năng lực hoàn chỉnh — Phủ trọn vận hành quầy, sân, caddie, tài chính và trải nghiệm golfer"
+      subtitle="10 nhóm năng lực hoàn chỉnh, phủ trọn vận hành quầy, sân, caddie, tài chính và trải nghiệm golfer"
       footerLeft={BROCHURE_FOOTER}
       footerRight="3 / 5"
     >
@@ -265,7 +265,7 @@ export function AgBrochure04Prerequisites() {
     <SlideFrameLight
       brand="alogolf"
       title="Điều kiện hạ tầng & tích hợp để vận hành"
-      subtitle="Nêu rõ 4 điều kiện đầu vào để sân chuẩn bị trước — Có thể triển khai theo lộ trình từng phần"
+      subtitle="Nêu rõ 4 điều kiện đầu vào để sân chuẩn bị trước; có thể triển khai theo lộ trình từng phần"
       footerLeft={BROCHURE_FOOTER}
       footerRight="4 / 5"
     >

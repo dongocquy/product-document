@@ -40,7 +40,7 @@ export function DilaWp01Cover() {
         </h2>
 
         <p className="mt-5" style={{ fontSize: '15.5px', color: '#CBD5E1', maxWidth: '840px', lineHeight: 1.55 }}>
-          Lập luận dựa trên thiết kế thực tế của Dila Build 0.0.741 và phân tích kỹ thuật — không chèn số liệu thị trường chưa kiểm chứng.
+          Lập luận dựa trên thiết kế thực tế của Dila Build 0.0.741 và phân tích kỹ thuật, không chèn số liệu thị trường chưa kiểm chứng.
         </p>
       </div>
     </SlideFrameDark>
@@ -62,7 +62,7 @@ export function DilaWp02SummaryAndShift() {
     <SlideFrameLight
       brand="dila"
       title="Tóm tắt điều hành (4 luận điểm) & 1. Từ trả lời đến hành động"
-      subtitle="Câu trả lời sai thì người dùng đọc rồi bỏ qua — nhưng một hành động sai thì đã thực sự xảy ra trên đĩa"
+      subtitle="Câu trả lời sai thì người dùng đọc rồi bỏ qua. Một hành động sai thì đã xảy ra trên đĩa"
       footerLeft={WP_FOOTER}
       footerRight="2 / 10"
     >
@@ -112,8 +112,8 @@ export function DilaWp03FailureModes() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="2. Năm kiểu sự cố của agent — Phân loại theo nguyên nhân"
-      subtitle="Model giỏi hơn chỉ giảm xác suất chứ không đưa rủi ro về 0 — hệ thống phải bền với lỗi của model"
+      title="2. Năm kiểu sự cố của agent: Phân loại theo nguyên nhân"
+      subtitle="Model giỏi hơn chỉ giảm xác suất chứ không đưa rủi ro về 0. Hệ thống phải bền với lỗi của model"
       footerLeft={WP_FOOTER}
       footerRight="3 / 10"
     >
@@ -153,18 +153,18 @@ export function DilaWp04ExecutionAndTiers() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="3. Bốn nguyên tắc thiết kế — (3.1) Tầng thực thi & (3.2) Phân tầng rủi ro"
-      subtitle="Dặn model bằng prompt chỉ là lời nhắn — rào chắn thật phải nằm giữa quyết định của model và hành động trên máy"
+      title="3. Bốn nguyên tắc thiết kế: (3.1) Tầng thực thi & (3.2) Phân tầng rủi ro"
+      subtitle="Dặn model bằng prompt chỉ là lời nhắn. Rào chắn thật phải nằm giữa quyết định của model và hành động trên máy"
       footerLeft={WP_FOOTER}
       footerRight="4 / 10"
     >
       <div className="flex flex-col justify-between h-full py-1">
         <div className="rounded-2xl bg-white p-5" style={{ border: '1px solid #93C5FD', borderLeft: '6px solid #1D4ED8' }}>
           <div style={{ fontSize: '15.5px', fontWeight: 800, color: '#1E3A8A' }}>
-            3.1 Kiểm soát ở tầng thực thi — Không có công cụ nào đi tắt
+            3.1 Kiểm soát ở tầng thực thi: Không có công cụ nào đi tắt
           </div>
           <p className="mt-1.5" style={{ fontSize: '14px', color: '#334155', lineHeight: 1.5 }}>
-            Mọi lời gọi công cụ — bao gồm cả Google Drive, Email lẫn công cụ MCP bên ngoài — đều phải đi qua một cổng duy nhất quyết định <strong>cho qua</strong>, <strong>hỏi người dùng</strong> hoặc <strong>chặn</strong>. Model không có đường vòng.
+            Mọi lời gọi công cụ (gồm Google Drive, Email và công cụ MCP bên ngoài) đều phải đi qua một cổng duy nhất quyết định <strong>cho qua</strong>, <strong>hỏi người dùng</strong> hoặc <strong>chặn</strong>. Model không có đường vòng.
           </p>
         </div>
 
@@ -215,7 +215,7 @@ export function DilaWp05HardBlockAndCards() {
             </p>
           </div>
           <div className="mt-4 rounded-xl px-4 py-3 bg-red-50 text-red-900 text-xs font-semibold leading-relaxed">
-            <strong>Trade-off minh bạch:</strong> Danh sách cố định không bắt hết mọi lệnh phá huỷ — nó là lưới đáy, không thay thế các tầng kiểm soát phía trên.
+            <strong>Trade-off minh bạch:</strong> Danh sách cố định không bắt hết mọi lệnh phá huỷ. Đây là lưới đáy, không thay thế các tầng kiểm soát phía trên.
           </div>
         </div>
 
@@ -258,7 +258,7 @@ export function DilaWp06InjectionAndSandbox() {
               <div className="rounded-xl p-3.5 bg-purple-50/70 border border-purple-200">
                 <div className="text-sm font-extrabold text-purple-900">1. Nội dung ngoài là dữ liệu thuần</div>
                 <p className="text-xs text-slate-700 mt-1 leading-relaxed">
-                  Trang web, email, tài liệu được tách biệt là dữ liệu, không phải chỉ thị — nhưng không coi lời nhắc này là rào chắn duy nhất.
+                  Trang web, email, tài liệu được tách biệt là dữ liệu, không phải chỉ thị, nhưng hệ thống không coi lời nhắc này là rào chắn duy nhất.
                 </p>
               </div>
               <div className="rounded-xl p-3.5 bg-purple-50/70 border border-purple-200">
@@ -296,7 +296,7 @@ export function DilaWp07DataArchitecture() {
   return (
     <SlideFrameLight
       brand="dila"
-      title="6. Dữ liệu ở đâu? — Minh bạch ranh giới giữa Máy người dùng & Cloud"
+      title="6. Dữ liệu ở đâu? Minh bạch ranh giới giữa Máy người dùng & Cloud"
       subtitle="Nói rõ phần dữ liệu ở lại cục bộ và phần văn bản buộc phải đi qua relay để gọi model AI"
       footerLeft={WP_FOOTER}
       footerRight="7 / 10"
@@ -345,7 +345,7 @@ export function DilaWp08QuotaAsSafety() {
     <SlideFrameLight
       brand="dila"
       title="7. Hạn mức như một lớp an toàn chống vòng lặp lỗi"
-      subtitle="Hạn mức không chỉ là chuyện thương mại — nó chặn vòng lặp lỗi của agent trước khi đốt hàng triệu token"
+      subtitle="Hạn mức không dừng ở chuyện thương mại. Nó chặn vòng lặp lỗi của agent trước khi đốt hàng triệu token"
       footerLeft={WP_FOOTER}
       footerRight="8 / 10"
     >
@@ -366,7 +366,7 @@ export function DilaWp08QuotaAsSafety() {
           {
             num: '03',
             title: 'Chạm trần minh bạch, không mất bài',
-            desc: 'Khi chạm trần, hệ thống báo rõ chạm trần nào (window_5h, week, month…) và chính xác giờ mở lại — kết quả đang làm dở vẫn được giữ nguyên.',
+            desc: 'Khi chạm trần, hệ thống báo rõ chạm trần nào (window_5h, week, month…) và chính xác giờ mở lại. Kết quả đang làm dở vẫn được giữ nguyên.',
             color: '#059669',
           },
         ].map((c) => (
@@ -398,7 +398,7 @@ export function DilaWp08QuotaAsSafety() {
  */
 export function DilaWp09LimitsAndChecklist() {
   const limits = [
-    'Model vẫn có thể sai — việc quan trọng luôn cần người đọc lại kết quả.',
+    'Model vẫn có thể sai. Việc quan trọng luôn cần người đọc lại kết quả.',
     'Sự mệt mỏi khi duyệt (approval fatigue) chỉ giảm được, chưa thể xoá bỏ hoàn toàn.',
     'Danh sách cấm tuyệt đối là hữu hạn (bắt các lệnh phá huỷ đã biết).',
     'Chưa có chứng nhận bảo mật bên thứ ba và chưa công bố pentest độc lập [CẦN BỔ SUNG].',
@@ -469,7 +469,7 @@ export function DilaWp10Conclusion() {
           10. Kết luận · Công ty TNHH Công nghệ DSoft
         </span>
         <h1 className="mt-2" style={{ fontFamily: '"Plus Jakarta Sans", "Be Vietnam Pro", sans-serif', fontSize: '40px', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.18, maxWidth: '1020px' }}>
-          Giá trị của agent nằm ở việc làm thay — Niềm tin nằm ở quyền biết, dừng và sửa được
+          Giá trị của agent nằm ở việc làm thay. Niềm tin nằm ở quyền biết, dừng và sửa được
         </h1>
         <p className="mt-3" style={{ fontSize: '16px', color: '#CBD5E1', maxWidth: '960px', lineHeight: 1.55 }}>
           Hai điều này không đối nghịch nếu kiểm soát được đặt đúng chỗ: ở tầng thực thi, đọc được bởi người dùng phổ thông và áp dụng đồng đều cho mọi công cụ.

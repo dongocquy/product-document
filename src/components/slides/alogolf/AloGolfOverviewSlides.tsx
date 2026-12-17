@@ -200,7 +200,7 @@ export function AgSlide02Problem() {
     <SlideFrameLight
       brand="alogolf"
       title="Giờ cao điểm, không ai biết flight nào đang tắc"
-      subtitle="Không sân nào thiếu việc — Chỉ thiếu một nơi nhìn được toàn cảnh cùng lúc từ lễ tân ra đến từng hố"
+      subtitle="Không sân nào thiếu việc, chỉ thiếu một nơi nhìn được toàn cảnh cùng lúc từ lễ tân ra đến từng hố"
       footerRight="2 / 15"
     >
       <div className="flex flex-col justify-between h-full py-1">
@@ -299,7 +299,7 @@ export function AgSlide03UnifiedJourney() {
     {
       num: '04',
       title: 'CHẶNG 4 · RA VỀ THANH TOÁN MỘT LẦN, ĐỦ CHỨNG TỪ',
-      desc: 'Gom phí sân, xe, caddie, nhà hàng và tủ đồ về đúng lượt chơi — số cuối ngày tự khớp, xuất VAT và đối soát từng giao dịch.',
+      desc: 'Gom phí sân, xe, caddie, nhà hàng và tủ đồ về đúng lượt chơi; số cuối ngày tự khớp, xuất VAT và đối soát từng giao dịch.',
       sleeveBg: '#0D9488',
       titleColor: '#0F766E',
       tagBg: '#0D9488',
@@ -311,7 +311,7 @@ export function AgSlide03UnifiedJourney() {
     <SlideFrameLight
       brand="alogolf"
       title="Từ lúc khách đặt sân đến lúc ra về nằm trong một hệ thống"
-      subtitle="Gộp bốn chặng đang rời rạc thành một dòng dữ liệu liền mạch — Không phải dò lại lượt trả hay còn nợ"
+      subtitle="Gộp bốn chặng đang rời rạc thành một dòng dữ liệu liền mạch, không phải dò lại lượt trả hay còn nợ"
       footerRight="3 / 15"
     >
       <div className="flex flex-col justify-between h-full py-1 px-6">
@@ -407,7 +407,7 @@ export function AgSlide04BookingPayment() {
     },
     {
       num: '02',
-      title: 'Bảng giá linh hoạt theo khung giờ & ngày',
+      title: 'Bảng giá tùy chỉnh theo khung giờ & ngày',
       desc: 'Tự áp dụng giá ngày thường, cuối tuần, giờ sáng sớm hay khung twilight buổi chiều.',
       color: '#0284C7',
     },
@@ -420,7 +420,7 @@ export function AgSlide04BookingPayment() {
     {
       num: '04',
       title: 'Hết chỗ tự động vào danh sách chờ',
-      desc: 'Không bỏ lỡ khách giờ đẹp — có slot hủy là hệ thống hỗ trợ xếp khách từ waitlist ngay.',
+      desc: 'Không bỏ lỡ khách giờ đẹp: có slot hủy là hệ thống hỗ trợ xếp khách từ waitlist ngay.',
       color: '#EA580C',
     },
   ];
@@ -429,7 +429,7 @@ export function AgSlide04BookingPayment() {
     <SlideFrameLight
       brand="alogolf"
       title="Khách tự chọn giờ đánh và trả tiền trước khi ra sân"
-      subtitle="Giải phóng điện thoại cho quầy lễ tân — Vẫn giữ trọn 3 hình thức thu tiền quen thuộc của sân"
+      subtitle="Giải phóng điện thoại cho quầy lễ tân, vẫn giữ trọn 3 hình thức thu tiền quen thuộc của sân"
       footerRight="4 / 15"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">
@@ -532,7 +532,7 @@ export function AgSlide05ZaloOa() {
     <SlideFrameLight
       brand="alogolf"
       title="Xác nhận và nhắc giờ ra sân qua Zalo, khách không phải gọi lại"
-      subtitle="Gửi trực tiếp qua Zalo OA riêng của từng sân — Kèm mã QR, giờ tee, số hố và lịch nhắc check-in tự động"
+      subtitle="Gửi trực tiếp qua Zalo OA riêng của từng sân, kèm mã QR, giờ tee, số hố và lịch nhắc check-in tự động"
       footerRight="5 / 15"
     >
       <div className="grid grid-cols-12 gap-7 items-center h-full">

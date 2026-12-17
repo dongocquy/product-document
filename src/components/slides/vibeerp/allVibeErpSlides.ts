@@ -28,7 +28,7 @@ export const VIBEERP_SECTIONS: { id: string; label: string; startSlide: number }
 ];
 
 export const ALL_VIBEERP_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Trang bìa — VibeERP', theme: 'dark', component: VeSlide01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Trang bìa · VibeERP', theme: 'dark', component: VeSlide01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Phần mềm đóng gói chậm hơn nghiệp vụ', theme: 'light', component: VeSlide02Problem },
   { pageNumber: 3, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Tự dựng bằng Studio hoặc AI Agent (MCP)', theme: 'light', component: VeSlide03StudioAndMcp },
   { pageNumber: 4, section: 'overview', sectionLabel: 'Tổng quan', shortTitle: 'Dựng xong là có màn hình dùng ngay', theme: 'light', component: VeSlide04InstantScreens },

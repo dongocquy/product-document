@@ -405,7 +405,7 @@ export function AgDatasheet06PacePipeline() {
           className="rounded-xl px-5 py-3 text-center"
           style={{ backgroundColor: '#FEF3C7', border: '1px solid #F59E0B', fontSize: '13.5px', fontWeight: 700, color: '#9A3412' }}
         >
-          Chỉ service Pace được ghi checkpoint; Realtime chỉ vận chuyển, không tính lại trạng thái — giữ dữ liệu hai bên không bao giờ lệch khi có sự cố.
+          Chỉ service Pace được ghi checkpoint; Realtime chỉ vận chuyển, không tính lại trạng thái, giữ dữ liệu hai bên không bao giờ lệch khi có sự cố.
         </div>
       </div>
     </SlideFrameLight>
@@ -456,7 +456,7 @@ export function AgDatasheet07Security() {
         >
           <strong>Minh bạch đánh giá bảo mật:</strong> Chưa có chứng nhận bảo mật độc lập. Báo cáo
           đánh giá OWASP (<span className="font-mono">2026-08-24-security-audit-owasp.md</span>) là
-          bản nội bộ tháng 8/2026; một số mục đã sửa sau đó nhưng chưa có báo cáo đóng lại — không
+          bản nội bộ tháng 8/2026; một số mục đã sửa sau đó nhưng chưa có báo cáo đóng lại, không
           dùng như giấy chứng nhận độc lập.
         </div>
       </div>
@@ -530,7 +530,7 @@ export function AgDatasheet09IntegrationsAndLimits() {
   ];
 
   const limits = [
-    'Production đang chạy 1 replica mỗi service trên 1 node manager — chưa có bằng chứng chịu tải nhiều node.',
+    'Production đang chạy 1 replica mỗi service trên 1 node manager, chưa có bằng chứng chịu tải nhiều node.',
     'Chưa có benchmark tải công bố; số route và số model không phải chỉ số hiệu năng.',
     'App khách & caddie dùng Expo/RN; phần quản trị chạy trên trình duyệt, chưa có app quản lý riêng.',
     'Thanh toán chỉ hỗ trợ PayOS và SePay; chưa nối hóa đơn điện tử.',

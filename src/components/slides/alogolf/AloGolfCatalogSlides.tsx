@@ -601,7 +601,7 @@ export function AgCatalog07InCoursePace() {
           <div className="rounded-2xl bg-white p-5 flex-1 flex flex-col justify-between" style={{ border: '1px solid #CBD5E1' }}>
             <div>
               <div style={{ fontSize: '16.5px', fontWeight: 800, color: '#1E3A8A' }}>
-                3.1 Nhịp chơi — 6 trạng thái theo thời gian thực
+                3.1 Nhịp chơi · 6 trạng thái theo thời gian thực
               </div>
               <p style={{ fontSize: '13.2px', color: '#475569', marginTop: '4px' }}>
                 GPS xe buggy gửi vị trí qua MQTT → xác định hố &amp; chặng (tee, fairway, green).
@@ -646,7 +646,7 @@ export function AgCatalog07InCoursePace() {
                 3.2 Bấm giờ cú đánh (Shot Timer)
               </div>
               <p style={{ fontSize: '14.5px', color: '#334155', lineHeight: 1.55 }}>
-                Sân có thể bật linh hoạt các mốc bấm giờ riêng cho caddie ngay trên ứng dụng di động:
+                Sân có thể bật tắt các mốc bấm giờ riêng cho caddie ngay trên ứng dụng di động:
               </p>
               <div className="space-y-3">
                 {[
@@ -698,7 +698,7 @@ export function AgCatalog08IntegrationsAndLimits() {
     'Chưa tích hợp cổng thanh toán ngoài PayOS và SePay.',
     'Chưa có chức năng chấm công vân tay.',
     'Chưa kết nối phát hành hóa đơn điện tử.',
-    'Bảng giá không công bố cố định trong repo — báo giá theo quy mô sân.',
+    'Bảng giá không công bố cố định trong repo, báo giá theo quy mô sân.',
   ];
 
   return (

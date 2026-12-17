@@ -36,7 +36,7 @@ export function VeProp01Cover() {
             Đề xuất Giải pháp VibeERP
           </h1>
           <p className="mt-4" style={{ fontSize: '17px', color: '#CBD5E1', lineHeight: 1.55 }}>
-            Phạm vi triển khai 3 gói linh hoạt (Kế toán · Kế toán + Bán hàng · Toàn bộ), kiến trúc Cloud / On-Premise, lộ trình 12 tuần có chạy song song, chi phí minh bạch và 5 tiêu chí nghiệm thu rõ ràng.
+            Phạm vi triển khai 3 gói (Kế toán · Kế toán + Bán hàng · Toàn bộ), kiến trúc Cloud / On-Premise, lộ trình 12 tuần có chạy song song, chi phí minh bạch và 5 tiêu chí nghiệm thu rõ ràng.
           </p>
         </div>
 
@@ -113,7 +113,7 @@ export function VeProp02SurveyContext() {
     <SlideFrameLight
       brand="vibeerp"
       title="1. Bối cảnh tiếp nhận từ buổi khảo sát đầu tiên"
-      subtitle="Điền ngắn gọn sau buổi làm việc đầu tiên — mỗi dòng là một điểm nghẽn tốn thời gian hoặc con số đang phải ghép tay"
+      subtitle="Điền ngắn gọn sau buổi làm việc đầu tiên: mỗi dòng là một điểm nghẽn tốn thời gian hoặc con số đang phải ghép tay"
       footerLeft={PROP_FOOTER}
       footerRight="2 / 10"
     >
@@ -162,7 +162,7 @@ export function VeProp03ScopePackages() {
     <SlideFrameLight
       brand="vibeerp"
       title="2. Phạm vi đề xuất theo 3 gói đầu tư (Gói B phổ biến nhất)"
-      subtitle="Gói B thường được lựa chọn khi khối kế toán và bán hàng — kho cùng tham gia triển khai đồng bộ"
+      subtitle="Gói B thường được lựa chọn khi khối kế toán và bán hàng, kho cùng tham gia triển khai đồng bộ"
       footerLeft={PROP_FOOTER}
       footerRight="3 / 10"
     >
@@ -215,7 +215,7 @@ export function VeProp04Architecture() {
     <SlideFrameLight
       brand="vibeerp"
       title="3. Kiến trúc triển khai đề xuất (Một tenant · Một PostgreSQL)"
-      subtitle="Toàn bộ đối tượng khai báo bằng metadata — không cần dựng thêm microservice rời rạc cho từng phân hệ nghiệp vụ"
+      subtitle="Toàn bộ đối tượng khai báo bằng metadata, không cần dựng thêm microservice rời rạc cho từng phân hệ nghiệp vụ"
       footerLeft={PROP_FOOTER}
       footerRight="4 / 10"
     >
@@ -287,7 +287,7 @@ export function VeProp04Architecture() {
           >
             <div style={{ fontSize: '16px', fontWeight: 800, color: '#0F766E' }}>Phương án B · On-Premise</div>
             <p style={{ fontSize: '13.5px', color: '#334155', marginTop: '8px', lineHeight: 1.5 }}>
-              Chạy bằng <span className="font-mono font-bold">docker compose</span> ngay trên server nội bộ của khách. License key gắn thiết bị, chỉ mở kết nối outbound HTTPS để xác thực license — dữ liệu không rời khỏi mạng nội bộ.
+              Chạy bằng <span className="font-mono font-bold">docker compose</span> ngay trên server nội bộ của khách. License key gắn thiết bị, chỉ mở kết nối outbound HTTPS để xác thực license; dữ liệu không rời khỏi mạng nội bộ.
             </p>
           </div>
         </div>
@@ -534,7 +534,7 @@ export function VeProp08Responsibilities() {
     <SlideFrameLight
       brand="vibeerp"
       title="7. Phân định trách nhiệm hai bên trong quá trình triển khai"
-      subtitle="Phối hợp chặt chẽ giữa đội kỹ thuật VibeERP và đầu mối nghiệp vụ doanh nghiệp để đảm bảo đúng mốc 12 tuần"
+      subtitle="Phối hợp trực tiếp giữa đội kỹ thuật VibeERP và đầu mối nghiệp vụ doanh nghiệp để đảm bảo đúng mốc 12 tuần"
       footerLeft={PROP_FOOTER}
       footerRight="8 / 10"
     >
@@ -698,7 +698,7 @@ export const VIBEERP_PROPOSAL_SECTIONS = [
 ];
 
 export const VIBEERP_PROPOSAL_SLIDES: SlideDefinition[] = [
-  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa — Đề xuất Giải pháp VibeERP', theme: 'dark', component: VeProp01Cover },
+  { pageNumber: 1, section: 'overview', sectionLabel: 'Trang bìa', shortTitle: 'Bìa: Đề xuất Giải pháp VibeERP', theme: 'dark', component: VeProp01Cover },
   { pageNumber: 2, section: 'overview', sectionLabel: 'Khảo sát', shortTitle: '1. Bối cảnh tiếp nhận từ buổi khảo sát', theme: 'light', component: VeProp02SurveyContext },
   { pageNumber: 3, section: 'architecture', sectionLabel: 'Phạm vi', shortTitle: '2. Phạm vi 3 gói A / B / C & Ngoài phạm vi', theme: 'light', component: VeProp03ScopePackages },
   { pageNumber: 4, section: 'architecture', sectionLabel: 'Kiến trúc', shortTitle: '3. Kiến trúc đề xuất Cloud & On-Premise', theme: 'light', component: VeProp04Architecture },

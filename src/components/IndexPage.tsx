@@ -160,7 +160,7 @@ export function IndexPage() {
                             key={doc.slug}
                             type="button"
                             onClick={() => setSelectedDoc(doc)}
-                            title={`${doc.title} (${doc.pageCount} trang) — Bấm để xem QR & chia sẻ`}
+                            title={`${doc.title} (${doc.pageCount} trang): bấm để xem QR & chia sẻ`}
                             className="inline-flex items-center gap-1 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-800/90 hover:bg-sky-600 text-slate-200 hover:text-white border border-slate-700 hover:border-sky-500 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-500"
                           >
                             <span>{doc.docTypeLabel}</span>
